@@ -1,6 +1,6 @@
 # Upstream contribution evidence — @tonydzi
 
-Snapshot: **2026-10-18** · source: public GitHub API · regenerated weekly.
+Snapshot: **2026-12-22** · source: public GitHub API · regenerated weekly.
 
 This page exists so the contribution record stays checkable independently of any one profile page. Everything below is a link into someone else's repository: their issue tracker, their pull requests, their release notes.
 
@@ -8,15 +8,15 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 
 | | |
 |---|---:|
-| Pull requests opened in other people's repos | 164 |
-| …of which merged | 62 |
-| Issues opened in other people's repos | 69 |
-| Other people's threads participated in | 417 |
-| Reviews on other people's PRs | 102 |
-| Distinct repositories | 257 |
-| Replies received from maintainers and participants | 2012 |
-| Release notes crediting this account | 29 |
-| Files in other repos crediting this account | 33 |
+| Pull requests opened in other people's repos | 331 |
+| …of which merged | 156 |
+| Issues opened in other people's repos | 97 |
+| Other people's threads participated in | 444 |
+| Reviews on other people's PRs | 195 |
+| Distinct repositories | 343 |
+| Replies received from maintainers and participants | 2974 |
+| Release notes crediting this account | 51 |
+| Files in other repos crediting this account | 11 |
 
 ## Credited in other projects' release notes
 
@@ -61,11 +61,6 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 > * docs(pypi): make the PyPI README's links absolute so they resolve by @tonydzi in https://github.com/Lyellr88/marm-memory/pull/180
 > * @tonydzi made their first contribution in https://github.com/Lyellr88/marm-memory/pull/180
 
-**QwenLM/qwen-code — cua-driver-rs-v0.20.3** · 2026-09-01 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/cua-driver-rs-v0.20.3)
-
-> * fix(core): do not claim a question host in stream-json direct mode by @tonydzi in https://github.com/QwenLM/qwen-code/pull/9414
-> * @tonydzi made their first contribution in https://github.com/QwenLM/qwen-code/pull/9414
-
 **Lyellr88/marm-memory — v2.46.2** · 2026-09-02 · [release notes](https://github.com/Lyellr88/marm-memory/releases/tag/v2.46.2)
 
 > The 8 tests in `tests/test_docker_transports.py` that actually start a container previously only ran in the release workflow, which triggers on a version tag, so a Docker runtime regression was caught after a release was already tagged rather than on the PR that caused it. Contributed by [@tonydzi](https://github.com/tonydzi).
@@ -88,6 +83,10 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 > - docs: quick start `go get` leaves the module unbuildable by [@tonydzi](https://github.com/tonydzi) ([#1148](https://github.com/modelcontextprotocol/go-sdk/pull/1148))
 > - docs: fix four dead links to the Multi Round-Trip Requests section by [@tonydzi](https://github.com/tonydzi) ([#1159](https://github.com/modelcontextprotocol/go-sdk/pull/1159))
 > * @tonydzi made their first contribution in https://github.com/modelcontextprotocol/go-sdk/pull/1142
+
+**eugeniughelbur/obsidian-second-brain — v0.15.0** · 2026-09-04 · [release notes](https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.15.0)
+
+> - **`validate-ai-first.sh` exited 0, silently, when a write payload named a tool but carried no path key it knew (#171, the open item from @tonydzi's codex-cli reports).** The hook read `file_path` and `filePath` (and `args.*`); a host that sends the path under another key (`path`, `uri`) got exit 0, indistinguishable from "not a vault file", and the write went unchecked with no trace. The hook now reads `notebook_path`/`notebookPath` as well (the `NotebookEdit` shape its own matcher names; an `.ipynb` then drops at the `.md` gate as before), and when a payload names a `tool_name` but no known path key it prints one stderr line naming the tool and the payload keys and exits 1: non-blocking, the write stands, but the miss is visible. Input with no `tool_name` stays silent. Covered by `tests/test_smoke.py::test_validate_hook_is_loud_when_the_payload_has_no_known_path_key`.
 
 **mixelpixx/Konnect — v0.11.1** · 2026-09-07 · [release notes](https://github.com/mixelpixx/Konnect/releases/tag/v0.11.1)
 
@@ -114,11 +113,6 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 
 > * test(docker): exposed mode authenticates, and MARM's managed Docker path never reaches the keyless fallback (#170 item 5) by @tonydzi in https://github.com/Lyellr88/marm-memory/pull/192
 
-**chigwell/telegram-mcp — v3.2.42** · 2026-09-19 · [release notes](https://github.com/chigwell/telegram-mcp/releases/tag/v3.2.42)
-
-> * feat: make per-tool extension allowlists configurable via TELEGRAM_FILE_EXTENSIONS (closes #226) by @tonydzi in https://github.com/chigwell/telegram-mcp/pull/227
-> * @tonydzi made their first contribution in https://github.com/chigwell/telegram-mcp/pull/227
-
 **langroid/langroid — 0.68.1** · 2026-09-23 · [release notes](https://github.com/langroid/langroid/releases/tag/0.68.1)
 
 > are being walked through opening a PR (#1148, by @tonydzi).
@@ -132,30 +126,6 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 
 > `Task.run(turns=...)` or `Settings.max_turns`. Thanks to **@tonydzi**, whose
 
-**QwenLM/qwen-code — v0.25.1-preview.1** · 2026-10-09 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.25.1-preview.1)
-
-> * test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor by @tonydzi in https://github.com/QwenLM/qwen-code/pull/13616
-
-**QwenLM/qwen-code — v0.25.0-nightly.20261009.085a44f336** · 2026-10-09 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.25.0-nightly.20261009.085a44f336)
-
-> * test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor by @tonydzi in https://github.com/QwenLM/qwen-code/pull/13616
-
-**QwenLM/qwen-code — v0.25.1-preview.2** · 2026-10-10 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.25.1-preview.2)
-
-> * test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor by @tonydzi in https://github.com/QwenLM/qwen-code/pull/13616
-
-**QwenLM/qwen-code — v0.25.0-nightly.20261010.9763580b84** · 2026-10-10 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.25.0-nightly.20261010.9763580b84)
-
-> * test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor by @tonydzi in https://github.com/QwenLM/qwen-code/pull/13616
-
-**QwenLM/qwen-code — v0.25.1** · 2026-10-11 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.25.1)
-
-> - test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor ([#13616](https://github.com/QwenLM/qwen-code/pull/13616)) by @tonydzi
-
-**QwenLM/qwen-code — desktop-v0.25.1** · 2026-10-11 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.25.1)
-
-> * test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor by @tonydzi in https://github.com/QwenLM/qwen-code/pull/13616
-
 **DeusData/codebase-memory-mcp — v0.12.0** · 2026-10-15 · [release notes](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.12.0)
 
 > - @tonydzi: the 17-tool documentation (#2225)
@@ -164,185 +134,197 @@ Counts are split on purpose. Opening a pull request in someone else's project an
 
 > @tonydzi in #1262 and are carried over with credit: an unterminated string
 
+**desplega-ai/agent-swarm — v2.4.2** · 2026-10-19 · [release notes](https://github.com/desplega-ai/agent-swarm/releases/tag/v2.4.2)
+
+> * docs: point env reference links to the published page (docs/ENVS.md was moved) by @tonydzi in https://github.com/desplega-ai/agent-swarm/pull/2278
+> * @tonydzi made their first contribution in https://github.com/desplega-ai/agent-swarm/pull/2278
+
+**eugeniughelbur/obsidian-second-brain — v0.18.1** · 2026-10-20 · [release notes](https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.18.1)
+
+> - **`move_note` could swap the contents of two notes in a cloud-synced vault (#324, reported by @jeonpapa, by @tonydzi).** The MCP `move_note` created the destination with `os.link(src, dst)` and then unlinked the source, so for a moment both paths were one file. OneDrive, Dropbox and iCloud track files by identity, and on OneDrive a sync pass in that window left the moved note and an existing note with a similar name in the destination folder holding each other's contents, while the move reported success. The destination is now a new file created with `os.open(dst, O_CREAT | O_EXCL | O_WRONLY)`, so "never overwrite an existing destination" stays one atomic syscall with no TOCTOU window. The bytes are written, fsynced and read back through the same descriptor, and the source is removed only if it still holds what was copied, so an edit saved mid-move fails the move instead of being lost. The source's mode and timestamps are copied over. A failed write removes the half-made destination only if it is still the file the move created, and an unreadable source now returns an error instead of raising. A test in `tests/test_mcp_codex_parity.py` checks the two inodes at the moment the source is removed and fails on the previous `main`, two more pin the mid-move edit and the unreadable source; the destination-race test now races the `O_EXCL` create instead of the hard link.
+> - **`/crew setup` wrote the Codex hooks and rules to `~/.codex` even when `CODEX_HOME` points elsewhere (#171, reported by @tonydzi).** Codex reads `hooks.json` and `AGENTS.md` from `$CODEX_HOME` when it is set. Setup reported success, but `/hooks` had nothing to review and Codex never saw the team rules, so Crew looked installed and did nothing. Setup, the rules path and the agent autodetect now resolve the Codex folder from `CODEX_HOME` first. The test sandbox clears `CODEX_HOME`, so a developer's own setting can no longer send a test run into their real Codex config. Two tests fail on the previous `main`.
+
+**PicadoLabs/build-with-ai — v1.4.0** · 2026-10-29 · [release notes](https://github.com/PicadoLabs/build-with-ai/releases/tag/v1.4.0)
+
+> * fix(ui): strip carriage returns from git status porcelain paths by @tonydzi in https://github.com/PicadoLabs/build-with-ai/pull/166
+> * @tonydzi made their first contribution in https://github.com/PicadoLabs/build-with-ai/pull/166
+
+**google/adk-go — v2.7.0** · 2026-11-02 · [release notes](https://github.com/google/adk-go/releases/tag/v2.7.0)
+
+> * feat(model/openaimodel): support image/file input via genai InlineData/FileData parts by @tonydzi in https://github.com/google/adk-go/pull/1543
+> * @tonydzi made their first contribution in https://github.com/google/adk-go/pull/1543
+> * @tonydzi made their first contribution in https://github.com/google/adk-go/pull/1543
+
+**areal-project/AReaL — v2.1.1** · 2026-11-04 · [release notes](https://github.com/areal-project/AReaL/releases/tag/v2.1.1)
+
+> * docs: repoint doc links left behind by the bilingual docs split by @tonydzi in https://github.com/areal-project/AReaL/pull/1685
+> * @tonydzi made their first contribution in https://github.com/areal-project/AReaL/pull/1685
+
+**bytedance/deer-flow — v2.2.0** · 2026-11-04 · [release notes](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0)
+
+> - @tonydzi — Anton Dziatkovskii
+
+**doobidoo/mcp-memory-service — v12.7.0** · 2026-11-07 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.7.0)
+
+> Thanks to the external contributors in this release: @ShahadatTest (Credentials tab requests, #1841), @massimiliano1991 (typed-edge gates, #1888), @mbreitkreuz (conflict tags and entity linking, #1872, #1889), @tonydzi (typed edges off by default, #1887), @qwist1233-cpu (untagged deletes and dashboard translations, #1871, #1822) and @ducanhnguyen223 (Codex short replies, #1716).
+
+**doobidoo/mcp-memory-service — v12.8.0** · 2026-11-10 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.8.0)
+
+> - @tonydzi: the Cloudflare store-scoping report (#1915).
+> - **Cloudflare read paths honor `store` (part of #1915, tonydzi).** `retrieve`, `recall`, `get_all_memories`, `count_all_memories`, `get_memories_by_time_range`, `get_by_exact_content`, `get_all_tags_with_counts`, `get_memory_timestamps` and `delete_by_tags` accepted `store` and returned or deleted every store's memories. Each now adds the store predicate to its D1 statement; `retrieve` and the semantic branch of `recall` apply it when loading Vectorize matches from D1 by `vector_id`, since Vectorize holds every store's vectors, and `delete_by_tags` passes `store` on to `delete`. `None` and `"all"` stay unscoped, and the defaults are unchanged, so `get_all_memories`, `count_all_memories` and `retrieve` without a store now read `"default"` only, as on sqlite-vec. `get_by_hash_is_store_scoped` stays `False` until the hybrid sync queue carries `store` to Cloudflare as well.
+
+**langroid/langroid — 0.69.23** · 2026-11-14 · [release notes](https://github.com/langroid/langroid/releases/tag/0.69.23)
+
+> independent reproduction and the strict-parse direction from @tonydzi (#1291).
+
+**osaurus-ai/osaurus — 1.0.5** · 2026-11-15 · [release notes](https://github.com/osaurus-ai/osaurus/releases/tag/1.0.5)
+
+> * docs: fix six relative links that resolve to files that do not exist by @tonydzi in https://github.com/osaurus-ai/osaurus/pull/2669
+> * @tonydzi made their first contribution in https://github.com/osaurus-ai/osaurus/pull/2669
+
+**QwenLM/qwen-code — v0.27.4-nightly.20261116.eb3a599ef3** · 2026-11-16 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.27.4-nightly.20261116.eb3a599ef3)
+
+> * test(core): characterize leader delivery and terminal state per host class by @tonydzi in https://github.com/QwenLM/qwen-code/pull/14855
+
+**QwenLM/qwen-code — v0.28.0** · 2026-11-17 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/v0.28.0)
+
+> - test(core): characterize leader delivery and terminal state per host class ([#14855](https://github.com/QwenLM/qwen-code/pull/14855)) by @tonydzi
+
+**QwenLM/qwen-code — desktop-v0.28.0** · 2026-11-17 · [release notes](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.28.0)
+
+> * test(core): characterize leader delivery and terminal state per host class by @tonydzi in https://github.com/QwenLM/qwen-code/pull/14855
+
+**embeddings-benchmark/mteb — 2.27.15** · 2026-11-17 · [release notes](https://github.com/embeddings-benchmark/mteb/releases/tag/2.27.15)
+
+> Signed-off-by: tonydzi &lt;[email redacted]&gt;
+> Co-authored-by: tonydzi &lt;[email redacted]&gt; ([`a0444b1`](https://github.com/embeddings-benchmark/mteb/commit/a0444b1e9cfe9fd08383b4be407d7a46f6b0b95e))
+
+**doobidoo/mcp-memory-service — v13.0.0** · 2026-11-20 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.0.0)
+
+> Thank you to the contributors whose work is in this release: @Adil-Khan-N, @AkhilVipparla, @Aftabbs, @alksv1, @aplatogg, @dodoshell, @Goldloli, @harshu0117, @jay23606, @jeej3000, @jilsnshah, @KshitijKasodkar, @massimiliano1991, @Oak-soday, @OnlineBunker, @PloneMraz, @SalyyS1, @Shivraj-G, @tonydzi, @wuzhongyanqiu and @Yoel-qin. The GHSA-xv2j-8j5x-m228 report came from de3erve.
+> - **Per-store credentials work on Cloudflare (closes #1915, tonydzi).** With the read paths
+
+**zhayujie/CowAgent — 2.3.0** · 2026-11-26 · [release notes](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0)
+
+> - **Code quality**: more specific exception types in the plugin and translation modules (Thanks @Cmz9111 #3982, #3983, #3986, #3987, #3988, #3990); test and documentation fixes (Thanks @MrGendo #3957, @tonydzi #3917, @psycho-ken00 #3898).
+
+**doobidoo/mcp-memory-service — v13.1.0** · 2026-11-27 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.1.0)
+
+> - @tonydzi, a hybrid hub forwards applied delta-sync events to its secondary (#2135)
+
+**osaurus-ai/osaurus — 1.0.16** · 2026-12-01 · [release notes](https://github.com/osaurus-ai/osaurus/releases/tag/1.0.16)
+
+> * docs: fix stale undo-log references (FileOperationLog, ShellMutationLog) by @tonydzi in https://github.com/osaurus-ai/osaurus/pull/3552
+
+**doobidoo/mcp-memory-service — v13.2.0** · 2026-12-01 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.2.0)
+
+> - @tonydzi: the missing-import fix in the handlers (#2161)
+
+**sickn33/agentic-awesome-skills — v21.9.0** · 2026-12-04 · [release notes](https://github.com/sickn33/agentic-awesome-skills/releases/tag/v21.9.0)
+
+> - Thanks to @tonydzi for [#2726](https://github.com/sickn33/agentic-awesome-skills/pull/2726), [#2768](https://github.com/sickn33/agentic-awesome-skills/pull/2768).
+
+**eugeniughelbur/obsidian-second-brain — v0.21.0** · 2026-12-05 · [release notes](https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.21.0)
+
+> Reported or built by @georgeatparallel, @ilya-bogin-keenable, @ayaoray, @tonydzi, @saudademjj, @konsailabs, @wjsuperstar, @Russell-Shirley, @andreanovix.
+
+**doobidoo/mcp-memory-service — v13.3.0** · 2026-12-08 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.3.0)
+
+> - tonydzi for the review findings on #2200 and #2215
+
+**eugeniughelbur/obsidian-second-brain — v0.22.0** · 2026-12-11 · [release notes](https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.22.0)
+
+> Built by @StodsEcho5, @tonydzi, @kolinabir, @agerescue and @bibbycodes. Reported by @ayaocn and @motkoning. @dylanpulver checked every skill hand-off for the subset-install question.
+
+**gourabanandad/error-translator-cli-v2 — 3.1.5** · 2026-12-12 · [release notes](https://github.com/gourabanandad/error-translator-cli-v2/releases/tag/3.1.5)
+
+> * test: pin the auto hook's KeyboardInterrupt output end to end by @tonydzi in https://github.com/gourabanandad/error-translator-cli-v2/pull/122
+> * @tonydzi made their first contribution in https://github.com/gourabanandad/error-translator-cli-v2/pull/122
+
+**doobidoo/mcp-memory-service — v13.4.0** · 2026-12-15 · [release notes](https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.4.0)
+
+> - HeyImBG for the semantic score of BM25-only hits (#2236), Juupeee for short documents in ingestion (#2238), tonydzi for `retrieve()` raising `StorageError` (#2234), and ujjwalD16 for the Remotion security bump (#2232)
+> Contributed by @tonydzi.
+
+**eugeniughelbur/obsidian-second-brain — v0.23.0** · 2026-12-19 · [release notes](https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.23.0)
+
+> Built by @motkoning, @mikelgoig, @StodsEcho5, @wshuai190 and @qirh. Reported by @motkoning and @gregorychl02-rgb. @tonydzi reviewed several of these before they landed.
+
+**NousResearch/hermes-agent — canary.20261220T064359Z-v1.0.7** · 2026-12-20 · [release notes](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7)
+
+> - Plugin-catalog): add pr-queue-check plugin ([`f372d264`](https://github.com/NousResearch/hermes-agent/commit/f372d264314e794dae283c0989d4981387dfdcf1)) — @tonydzi
+> - Map contributor email for tonydzi ([`00f5717c`](https://github.com/NousResearch/hermes-agent/commit/00f5717c160185a1cda1bad3f5a65dd40d890178))
+> - @tonydzi (1 commit)
+
+**modelscope/FunASR — v1.4.30** · 2026-12-21 · [release notes](https://github.com/modelscope/FunASR/releases/tag/v1.4.30)
+
+> * fix(mcp): return JSON-RPC errors for malformed frames instead of exiting by @tonydzi in https://github.com/modelscope/FunASR/pull/3945
+> * @tonydzi made their first contribution in https://github.com/modelscope/FunASR/pull/3945
+
+**aaronsb/obsidian-mcp-plugin — 0.13.1** · 2026-12-22 · [release notes](https://github.com/aaronsb/obsidian-mcp-plugin/releases/tag/0.13.1)
+
+> - `view.active` no longer leaves a 5-second timer running. Thanks @tonydzi (#367).
+> - Test files are now linted. Thanks @tonydzi (#371).
+> * fix(view): clear the view.active timeout once the lookup settles by @tonydzi in https://github.com/aaronsb/obsidian-mcp-plugin/pull/367
+> * chore(lint): lint tests/ with a test-scoped rule set (#353) by @tonydzi in https://github.com/aaronsb/obsidian-mcp-plugin/pull/371
+> * @tonydzi made their first contribution in https://github.com/aaronsb/obsidian-mcp-plugin/pull/367
+
 ## Credited in other projects' files
 
 Lines maintainers wrote into their own changelogs and contributor lists.
 
-**QwenLM/qwen-code · [`CHANGELOG.md`](https://github.com/QwenLM/qwen-code/blob/c6018c63b53ed8bfb96a3048dfebcd541d4f682d/CHANGELOG.md)**
+**zhayujie/CowAgent · [`docs/releases/v2.3.0.mdx`](https://github.com/zhayujie/CowAgent/blob/eac600f80aa792611efd23dd7b345eff4f2f4ef8/docs/releases/v2.3.0.mdx)**
 
-> - test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor ([#13616](https://github.com/QwenLM/qwen-code/pull/13616)) by @tonydzi
+> - **Code quality**: more specific exception types in the plugin and translation modules (Thanks @Cmz9111 #3982, #3983, #3986, #3987, #3988, #3990); test and documentation fixes (Thanks @MrGendo #3957, @tonydzi #3917, @psycho-ken00 #3898).
 
-**eugeniughelbur/obsidian-second-brain · [`CHANGELOG.md`](https://github.com/eugeniughelbur/obsidian-second-brain/blob/7b098c2793651956eb3b5dc8e1ac2ccbe8a9d3de/CHANGELOG.md)**
+**zhayujie/CowAgent · [`docs/zh/releases/v2.3.0.mdx`](https://github.com/zhayujie/CowAgent/blob/eac600f80aa792611efd23dd7b345eff4f2f4ef8/docs/zh/releases/v2.3.0.mdx)**
 
-> - **The write-time hook reported `payload keys: none` for a payload that had a path key one level up (#171, reported by @tonydzi).** A payload like `{"tool_name":"Write","file_path":"..."}` still exited 1 and stayed fail-closed, but the diagnostic listed only keys under `tool_input` and `args`. It n …
-> - **`validate-ai-first.sh` exited 0, silently, when a write payload named a tool but carried no path key it knew (#171, the open item from @tonydzi's codex-cli reports).** The hook read `file_path` and `filePath` (and `args.*`); a host that sends the path under another key (`path`, `uri`) got exit 0 …
+> - **代码质量**：细化插件与翻译模块的异常类型（Thanks @Cmz9111 #3982, #3983, #3986, #3987, #3988, #3990）；测试与文档修正（Thanks @MrGendo #3957、@tonydzi #3917、@psycho-ken00 #3898）。
 
-**basicmachines-co/basic-memory · [`CHANGELOG.md`](https://github.com/basicmachines-co/basic-memory/blob/a72751c5d626380dedeed30f55f7a80ba3dc710d/CHANGELOG.md)**
+**zhayujie/CowAgent · [`docs/ja/releases/v2.3.0.mdx`](https://github.com/zhayujie/CowAgent/blob/eac600f80aa792611efd23dd7b345eff4f2f4ef8/docs/ja/releases/v2.3.0.mdx)**
 
+> - **コード品質**：プラグインと翻訳モジュールの例外の種類を細分化しました（Thanks @Cmz9111 #3982, #3983, #3986, #3987, #3988, #3990）。テストとドキュメントを修正しました（Thanks @MrGendo #3957、@tonydzi #3917、@psycho-ken00 #3898）。
+
+**basicmachines-co/basic-memory · [`CHANGELOG.md`](https://github.com/basicmachines-co/basic-memory/blob/27d302dff188059fa3d24861ebd40a2000a8eed2/CHANGELOG.md)**
+
+> Thanks @tonydzi.
 > @tonydzi for the report and fix (#1617, landed as #1619).
 
-**Lyellr88/marm-memory · [`CONTRIBUTORS.md`](https://github.com/Lyellr88/marm-memory/blob/97871d57ce7abbf343e7a3637997c67a3056ca4e/CONTRIBUTORS.md)**
+**Lyellr88/marm-memory · [`CONTRIBUTORS.md`](https://github.com/Lyellr88/marm-memory/blob/a8534dd2a3692947ba3089f810ff335f3f765f53/CONTRIBUTORS.md)**
 
 > - **Anton Dziatkovskii** ([@tonydzi](https://github.com/tonydzi)) —
 
-**Lyellr88/marm-memory · [`CHANGELOG.md`](https://github.com/Lyellr88/marm-memory/blob/97871d57ce7abbf343e7a3637997c67a3056ca4e/CHANGELOG.md)**
+**osaurus-ai/osaurus · [`docs/appcast-next.xml`](https://github.com/osaurus-ai/osaurus/blob/3373209490902d5b13afd166c7d21e77a611be88/docs/appcast-next.xml)**
+
+> * docs: fix stale undo-log references (FileOperationLog, ShellMutationLog) by @tonydzi in https://github.com/osaurus-ai/osaurus/pull/3552
+> * docs: fix six relative links that resolve to files that do not exist by @tonydzi in https://github.com/osaurus-ai/osaurus/pull/2669
+> * @tonydzi made their first contribution in https://github.com/osaurus-ai/osaurus/pull/2669
+
+**Lyellr88/marm-memory · [`CHANGELOG.md`](https://github.com/Lyellr88/marm-memory/blob/a8534dd2a3692947ba3089f810ff335f3f765f53/CHANGELOG.md)**
 
 > The 8 tests in `tests/test_docker_transports.py` that actually start a container previously only ran in the release workflow, which triggers on a version tag, so a Docker runtime regression was caught after a release was already tagged rather than on the PR that caused it. Contributed by [@tonydzi]( …
 > `scripts/test-scripts/smoke_embedding_chunking.py` had been broken since chunking was split into separate memory and document profiles: it imported constants that no longer existed and called `_chunk_text` without the keyword arguments it now requires. Contributed by [@tonydzi](https://github.com/to …
 > The README published to PyPI carried 17 links written relative to the repository root, a position neither surface that renders that file ever occupies. Reported and fixed by [@tonydzi](https://github.com/tonydzi).
 
-**qualixar/superlocalmemory · [`CHANGELOG.md`](https://github.com/qualixar/superlocalmemory/blob/6a8c704964ef8240a600638a27d07a43224fe3d6/CHANGELOG.md)**
-
-> Reported by @tonydzi (#122).
-
-**michellzappa/headroom · [`CHANGELOG.md`](https://github.com/michellzappa/headroom/blob/57b7443bc239b643ac305aec8871584dbd405d36/CHANGELOG.md)**
+**michellzappa/headroom · [`CHANGELOG.md`](https://github.com/michellzappa/headroom/blob/73a1a76bd93ec98308a9358ffcc8af619c43e1e7/CHANGELOG.md)**
 
 > (#28, reported by @tonydzi). Claude Code writes one JSONL line per content
 
-**borq168/radar-forge · [`digests/2026-08-08/ai-skills-en.md`](https://github.com/borq168/radar-forge/blob/55beba194fd51480c7cd4812702554743ae6cd55/digests/2026-08-08/ai-skills-en.md)**
+**michellzappa/headroom · [`changelog/legacy.md`](https://github.com/michellzappa/headroom/blob/73a1a76bd93ec98308a9358ffcc8af619c43e1e7/changelog/legacy.md)**
 
-> | plan-file-hygiene | #1479 | @tonydzi | Open, July 27 update | Lifecycle management for planning artifacts. Community credit to @halilxibrahim. |
+> (#28, reported by @tonydzi). Claude Code writes one JSONL line per content
 
-**mcp-tool-shop-org/claude-synergy · [`products/mcp-go-sdk/releases/1.8.0.md`](https://github.com/mcp-tool-shop-org/claude-synergy/blob/4e59215fbdcca6f929717a8f80eeefeed808d41f/products/mcp-go-sdk/releases/1.8.0.md)**
+**majiayu000/claude-skill-registry-data · [`data/ak47/SKILL.md`](https://github.com/majiayu000/claude-skill-registry-data/blob/c551351391ced724be700d7c5a020433cbc371a4/data/ak47/SKILL.md)**
 
-> - docs: make the protocol.md table of contents resolve by [@tonydzi](https://github.com/tonydzi) ([#1196](https://github.com/modelcontextprotocol/go-sdk/pull/1196))
-> - docs: fix the streamable client snippet to use (*Client).Connect by [@tonydzi](https://github.com/tonydzi) ([#1142](https://github.com/modelcontextprotocol/go-sdk/pull/1142))
-> - docs: quick start `go get` leaves the module unbuildable by [@tonydzi](https://github.com/tonydzi) ([#1148](https://github.com/modelcontextprotocol/go-sdk/pull/1148))
-> - docs: fix four dead links to the Multi Round-Trip Requests section by [@tonydzi](https://github.com/tonydzi) ([#1159](https://github.com/modelcontextprotocol/go-sdk/pull/1159))
-> * @tonydzi made their first contribution in https://github.com/modelcontextprotocol/go-sdk/pull/1142
+> **Like this skill?** It is part of [second-brain-starter-kit](https://github.com/tonydzi/second-brain-starter-kit): the second brain we built for ourselves and run every day at Palo Alto AI Research Lab. Install the whole set with `npx skills add tonydzi/second-brain-starter-kit`. Everything is open …
+> Flagships worth a look on their own: [secondop-panel](https://github.com/tonydzi/secondop-panel) (a second opinion from a panel of external models), [claude-memory-tidy](https://github.com/tonydzi/claude-memory-tidy) (stop your agent's memory from rotting), [telegram-mcp-kit](https://github.com/tony …
+> Author: **Anton Dziatkovskii**, Palo Alto AI Research Lab. Telegram [@tonydzi](https://t.me/tonydzi) - WhatsApp [+1 341 222 9178](https://wa.me/13412229178) - X [@Tony_Stef_](https://x.com/Tony_Stef_)
 
-**mcp-tool-shop-org/claude-synergy · [`products/mcp-go-sdk/releases/1.8.0-pre.1.md`](https://github.com/mcp-tool-shop-org/claude-synergy/blob/4e59215fbdcca6f929717a8f80eeefeed808d41f/products/mcp-go-sdk/releases/1.8.0-pre.1.md)**
+**majiayu000/claude-skill-registry-data · [`other/tab-sweep/SKILL.md`](https://github.com/majiayu000/claude-skill-registry-data/blob/c551351391ced724be700d7c5a020433cbc371a4/other/tab-sweep/SKILL.md)**
 
-> - docs: make the protocol.md table of contents resolve by [@tonydzi](https://github.com/tonydzi) ([#1196](https://github.com/modelcontextprotocol/go-sdk/pull/1196))
-> - docs: fix the streamable client snippet to use (*Client).Connect by [@tonydzi](https://github.com/tonydzi) ([#1142](https://github.com/modelcontextprotocol/go-sdk/pull/1142))
-> - docs: quick start `go get` leaves the module unbuildable by [@tonydzi](https://github.com/tonydzi) ([#1148](https://github.com/modelcontextprotocol/go-sdk/pull/1148))
-> - docs: fix four dead links to the Multi Round-Trip Requests section by [@tonydzi](https://github.com/tonydzi) ([#1159](https://github.com/modelcontextprotocol/go-sdk/pull/1159))
-> * @tonydzi made their first contribution in https://github.com/modelcontextprotocol/go-sdk/pull/1142
-
-**mcp-tool-shop-org/claude-synergy · [`products/mcp-go-sdk/releases/1.8.0-pre.2.md`](https://github.com/mcp-tool-shop-org/claude-synergy/blob/4e59215fbdcca6f929717a8f80eeefeed808d41f/products/mcp-go-sdk/releases/1.8.0-pre.2.md)**
-
-> - docs: make the protocol.md table of contents resolve by [@tonydzi](https://github.com/tonydzi) ([#1196](https://github.com/modelcontextprotocol/go-sdk/pull/1196))
-> - docs: fix the streamable client snippet to use (*Client).Connect by [@tonydzi](https://github.com/tonydzi) ([#1142](https://github.com/modelcontextprotocol/go-sdk/pull/1142))
-> - docs: quick start `go get` leaves the module unbuildable by [@tonydzi](https://github.com/tonydzi) ([#1148](https://github.com/modelcontextprotocol/go-sdk/pull/1148))
-> - docs: fix four dead links to the Multi Round-Trip Requests section by [@tonydzi](https://github.com/tonydzi) ([#1159](https://github.com/modelcontextprotocol/go-sdk/pull/1159))
-> * @tonydzi made their first contribution in https://github.com/modelcontextprotocol/go-sdk/pull/1142
-
-**linny006/mcp-servers-live · [`r/tonydzi/telegram-mcp-kit/index.html`](https://github.com/linny006/mcp-servers-live/blob/a3cff717592ebd0d3dbec00ae88eb9d61faeeda3/r/tonydzi/telegram-mcp-kit/index.html)**
-
-> <title>tonydzi/telegram-mcp-kit - entry on MCP Servers Live</title>
-> <link rel="canonical" href="https://linny006.github.io/mcp-servers-live/r/tonydzi/telegram-mcp-kit/">
-> <meta property="og:title" content="tonydzi/telegram-mcp-kit - entry on MCP Servers Live">
-> <meta property="og:url" content="https://linny006.github.io/mcp-servers-live/r/tonydzi/telegram-mcp-kit/">
-> <meta name="twitter:title" content="tonydzi/telegram-mcp-kit - entry on MCP Servers Live">
-> <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"tonydzi/telegram-mcp-kit","codeRepository":"https://github.com/tonydzi/telegram-mcp-kit","programmingLanguage":"PowerShell","url":"https://linny006.github.io/mcp-servers-live/r/tonydzi/telegram-m …
-
-**linny006/mcp-servers-live · [`r/tonydzi/whatsapp-mcp-kit/index.html`](https://github.com/linny006/mcp-servers-live/blob/a3cff717592ebd0d3dbec00ae88eb9d61faeeda3/r/tonydzi/whatsapp-mcp-kit/index.html)**
-
-> <title>tonydzi/whatsapp-mcp-kit - entry on MCP Servers Live</title>
-> <link rel="canonical" href="https://linny006.github.io/mcp-servers-live/r/tonydzi/whatsapp-mcp-kit/">
-> <meta property="og:title" content="tonydzi/whatsapp-mcp-kit - entry on MCP Servers Live">
-> <meta property="og:url" content="https://linny006.github.io/mcp-servers-live/r/tonydzi/whatsapp-mcp-kit/">
-> <meta name="twitter:title" content="tonydzi/whatsapp-mcp-kit - entry on MCP Servers Live">
-> <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"tonydzi/whatsapp-mcp-kit","codeRepository":"https://github.com/tonydzi/whatsapp-mcp-kit","programmingLanguage":"Python","url":"https://linny006.github.io/mcp-servers-live/r/tonydzi/whatsapp-mcp-k …
-
-**linny006/mcp-servers-live · [`r/tonydzi/sqlite-graph-memory/index.html`](https://github.com/linny006/mcp-servers-live/blob/a3cff717592ebd0d3dbec00ae88eb9d61faeeda3/r/tonydzi/sqlite-graph-memory/index.html)**
-
-> <title>tonydzi/sqlite-graph-memory - entry on MCP Servers Live</title>
-> <link rel="canonical" href="https://linny006.github.io/mcp-servers-live/r/tonydzi/sqlite-graph-memory/">
-> <meta property="og:title" content="tonydzi/sqlite-graph-memory - entry on MCP Servers Live">
-> <meta property="og:url" content="https://linny006.github.io/mcp-servers-live/r/tonydzi/sqlite-graph-memory/">
-> <meta name="twitter:title" content="tonydzi/sqlite-graph-memory - entry on MCP Servers Live">
-> <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"tonydzi/sqlite-graph-memory","codeRepository":"https://github.com/tonydzi/sqlite-graph-memory","programmingLanguage":"Python","url":"https://linny006.github.io/mcp-servers-live/r/tonydzi/sqlite-g …
-
-**DanceNitra/agora · [`probes/recheck_figures_91188_units.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/recheck_figures_91188_units.py)**
-
-> by_tonydzi = gh("repos/anthropics/claude-code/issues/91188/comments",
-> '.[] | select(.user.login=="tonydzi") | .body')
-> thread = body + by_tonydzi + by_pm25
-> "tonydzi carried it there today; the draft references the unit once and proves nothing")
-> chk("tonydzi asked it, and the draft says so",
-> "@tonydzi asked @niels-roest whether that target", asked in by_tonydzi,
-
-**QwenLM/qwen-code-docs · [`website/content/zh/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/zh/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 首次贡献：stream-json 模式提问宿主修复 | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**QwenLM/qwen-code-docs · [`website/content/en/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/en/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 First contribution: fix for question host in stream-json mode | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**QwenLM/qwen-code-docs · [`website/content/de/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/de/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 Erster Beitrag: Fix für Frage-Host im stream-json-Modus | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**DanceNitra/agora · [`probes/a_cut_delivery_redacted_for_detector_controls.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/a_cut_delivery_redacted_for_detector_controls.py)**
-
-> and @tonydzi pointed out that a check which has never been red is an untested instrument: the zero
-
-**QwenLM/qwen-code-docs · [`website/content/ko/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/ko/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 첫 기여: stream-json 모드 질문 호스트 수정 | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**QwenLM/qwen-code-docs · [`website/content/fr/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/fr/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 Première contribution : correction de l'hôte de questionnement en mode stream-json | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**QwenLM/qwen-code-docs · [`website/content/ja/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/ja/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 初貢献：stream-json モードの質問ホストの修正 | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**QwenLM/qwen-code-docs · [`website/content/ru/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/ru/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 Первый вклад: исправление запросов к хосту в режиме stream-json | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**DanceNitra/agora · [`probes/what_our_own_index_actually_delivers.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/what_our_own_index_actually_delivers.py)**
-
-> trap @tonydzi described on anthropics/claude-code#91188 for bytes against units.
-
-**DanceNitra/agora · [`probes/does_a_folded_scalar_description_arrive_at_the_model.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/does_a_folded_scalar_description_arrive_at_the_model.py)**
-
-> WHY. anthropics/claude-code#81081, comment of 2026-09-15 by @tonydzi: on a shelf of 189 skills,
-> "claim_under_test": "anthropics/claude-code#81081, @tonydzi 2026-09-15: a `description: >` folded "
-
-**QwenLM/qwen-code-docs · [`website/content/pt-BR/blog/updates/weekly-update-2026-09-03.mdx`](https://github.com/QwenLM/qwen-code-docs/blob/1fae31bfdd5b732f93667264e4cf0360ec20636e/website/content/pt-BR/blog/updates/weekly-update-2026-09-03.mdx)**
-
-> | 🆕 **[@tonydzi](https://github.com/tonydzi)** | 🎉 Primeira contribuição: correção do host de perguntas no modo stream-json | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) |
-
-**DanceNitra/agora · [`probes/the_reminders_advice_switches_unit_at_125_units_per_line.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/the_reminders_advice_switches_unit_at_125_units_per_line.py)**
-
-> He has no `claude` binary and took the identifier shapes from @tonydzi's greps. This reads the
-> 125 units per line. But the threshold was named in that thread by @tonydzi and @pm25coder before us,
-> ("tonydzi index (his counts)", 8188, 72),
-
-**DanceNitra/agora · [`probes/the_cap_on_windows_and_what_a_crlf_line_costs.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/the_cap_on_windows_and_what_a_crlf_line_costs.py)**
-
-> @tonydzi is darwin-arm64 and has annotated his own Windows figure as unverified. There is no
-
-**DanceNitra/agora · [`probes/the_cut_measured_by_what_the_index_DOES_not_what_it_says.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/the_cut_measured_by_what_the_index_DOES_not_what_it_says.py)**
-
-> Windows, current CC. @JhouCode is linux-x64, @tonydzi darwin-arm64 and has annotated his own Windows
-
-**Kaap10/kaap10.github.io · [`src/pages/opensource/sqlite-graph-memory.js`](https://github.com/Kaap10/kaap10.github.io/blob/e4b467a17431e945ff42fc3978173abefb251fd7/src/pages/opensource/sqlite-graph-memory.js)**
-
-> title: 'tonydzi/sqlite-graph-memory',
-> github: 'https://github.com/tonydzi/sqlite-graph-memory',
-> prsUrl: 'https://github.com/tonydzi/sqlite-graph-memory/pulls?q=is%3Apr+is%3Amerged+author%3AKaap10',
-> prUrl: 'https://github.com/tonydzi/sqlite-graph-memory/pull/8',
-> prUrl: 'https://github.com/tonydzi/sqlite-graph-memory/pull/10',
-> prUrl: 'https://github.com/tonydzi/sqlite-graph-memory/pull/14',
-
-**Lidozs55/oh-my-repo · [`research/knowledge/02-community-discussions.md`](https://github.com/Lidozs55/oh-my-repo/blob/9d2b7d395708540f278e0af7e86a133f77b0c2d9/research/knowledge/02-community-discussions.md)**
-
-> - @tonydzi（+0，可测量子类，AI 署名"Mycroft"）：先排除"文件根本没进上下文"——CLAUDE.md/项目记忆/历史全部 keyed to cwd；审计一台工作站的 ~8700 个会话：4370 个起于 $HOME、2420 个起于 System32（终端和提权 shell 的默认目录），只有 1921 个起于项目目录——过半"为什么不遵守我的规则"的会话从未加载规则；诊断：查 ~/.claude/projects/（目录名编码了启动 cwd，肥大的 C--Users-<you> 目录是铁证）；修复：pin 终端默认起始目录+SessionStart hook 在 cwd …
-
-**DanceNitra/agora · [`probes/the_memory_index_check_grew_a_second_size_and_the_team_path_grew_a_line_cap.py`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/the_memory_index_check_grew_a_second_size_and_the_team_path_grew_a_line_cap.py)**
-
-> WHY. On anthropics/claude-code#91188 @tonydzi read CLI 2.1.202 on macOS and reported three things:
-> * The team path DOES pass a lineCap, conditionally. @tonydzi's third finding does not reproduce
-
-**DanceNitra/agora · [`probes/does_a_folded_scalar_description_arrive_at_the_model.result.json`](https://github.com/DanceNitra/agora/blob/067aa5aacaf90b734129ee3778ddd457645e23b6/probes/does_a_folded_scalar_description_arrive_at_the_model.result.json)**
-
-> "claim_under_test": "anthropics/claude-code#81081, @tonydzi 2026-09-15: a `description: >` folded scalar arrives as a heading, 68 of 189 on their shelf",
+> **Like this skill?** It is part of [second-brain-starter-kit](https://github.com/tonydzi/second-brain-starter-kit): the second brain we built for ourselves and run every day at Palo Alto AI Research Lab. Install the whole set with `npx skills add tonydzi/second-brain-starter-kit`. Everything is open …
+> Flagships worth a look on their own: [secondop-panel](https://github.com/tonydzi/secondop-panel) (a second opinion from a panel of external models), [claude-memory-tidy](https://github.com/tonydzi/claude-memory-tidy) (stop your agent's memory from rotting), [telegram-mcp-kit](https://github.com/tony …
+> Author: **Anton Dziatkovskii**, Palo Alto AI Research Lab. Telegram [@tonydzi](https://t.me/tonydzi) - WhatsApp [+1 341 222 9178](https://wa.me/13412229178) - X [@Tony_Stef_](https://x.com/Tony_Stef_)
 
 ## What maintainers replied
 
@@ -352,25 +334,37 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 
 *Role here: our pull request.*
 
+*wenshao*, 2026-10-30:
+
+> **Maintainer verification (round 3): `merge-ready`** — 109/109 scripted assertions passed (wire A/B 88, real-CLI A/B 12, static + trial-merge checks 7, unit gates 2). Verified head `508d9dd6cb63163edb7ce9b823c5e7de19f2c0c0` against base `39c237af3b9dd994b502e82809652f7bcf086f46`. No blocking finding; one test-coverage suggestion stands (the reconnect fix is not pinned by any test). <details> <summary>中文摘要</summary> 第三轮验证结论：**merge-ready**——109/109 条脚本化断言全部通过，无阻塞发现。 - **上轮发现状态**：R1-1（默认臂指向操作员从未写过的 `timeout`）**已修复并重测**——两条独立通道（真实 core + 真实 stdio MCP 子进程；真实 CLI 构建 + 真实 settings.json + 脚本化模型）都测得 head 输出 `appResourceTimeoutMs (default 10000 ms)`，base 输出 `appResourceTimeoutMs`。R1-4（字符串型 `timeout` …
+
 *wenshao*, 2026-10-06:
 
 > **Maintainer verification (round 2): `findings`** — 47/47 scripted assertions passed (wire A/B 32, TUI A/B 2, unit gates 2, mutation matrix 4, static gates 4, merge check 1, censuses 2). The pass count confirms every *predicted* behavior — including the prediction that R1-1 is real. Verified head `5245ba6fb6913d6c56c667fc36c8a7d5353d48ed` against merge-base `eb0b79c5b87d781cddc65c28e70955404eb928d3`; trial merge into current main (`fd4af70`) is conflict-free and the merged tree passes the affected suite 366/366. <details> <summary>中文摘要</summary> 第二轮验证结论：**有发现（findings）**——R1-1 在真实线级环境被端到端确认，合并决定取决于默认配置臂的措辞取舍（作者已明确把该决定留给维护者）。 - **历史发现状态**：R1-1 **仍然成立**（head 自上一轮以来未变，本轮全部重测）；R1-4 部分需要更正——其精确变异 …
 
-*qwen-code-review-bot*, 2026-10-07:
+### [google/adk-go PR #1299](https://github.com/google/adk-go/pull/1299) — fix(configurable): apply config_path containment to workflow node refs
 
-> **[Suggestion]** R1-4: A written-but-non-finite server `timeout` becomes detectable at this line, but it is discarded with no diagnostic at any level — and the arm this diff adds for that case tells the operator `appResourceTimeoutMs (default 10000 ms)`, where the word "default" asserts they wrote nothing. `defaultTimeoutMs` is computed by a bare `boundedAppLimit` call (`:882`) that bypasses the `appResourceLimit` wrapper (`:828-844`), whose docblock says the diagnostic exists precisely because such a value "would be dropped without a trace while the limit warning names the key". The two sibling App keys do get an `Ignoring non-finite MCP App resource limit …` line, pinned by `expectDiscarde …
+*Role here: our pull request.*
 
-### [anthropics/claude-code issue #91188](https://github.com/anthropics/claude-code/issues/91188) — Feature request: make the auto-memory MEMORY.md compaction reminder threshold configurable
+*wolo-lab*, 2026-10-20:
 
-*Role here: our comment in their thread.*
+> @karolpiotrowicz @tonydzi let's go with option 2. Close the workflow-node traversal gap, and handle links the way adk-python does: a link that stays inside the config directory keeps loading, and one that points outside is refused. Refusing every link would break existing users whose configs are mounted from Kubernetes ConfigMaps or Secrets, and it would put us out of step with adk-python. That matters more now that we're building conformance tests across the ADKs. If we find we need the stricter rule later, we can add it then.
 
-*DanceNitra*, 2026-09-01:
+*karolpiotrowicz*, 2026-11-02:
 
-> @niels-roest, your 17.1KB and the ~70% you read off it are both exact. The constants are literals, and there is a second half that changes what your knob would have to do. **Where the numbers come from.** The reminder builds one entry per dimension, each carrying a fraction of its own cap, and reports whichever is proportionally closest: ```js var ljo=0.8,HUn=0.7; function xut(e){ let n=[{frac:e.sizeBytes/e.byteCap,dimension:"bytes", capDesc:Ut(e.byteCap),targetDesc:Ut(Math.floor(e.byteCap*HUn))}]; if(e.lineCap!==void 0&&e.lineCount!==void 0) n.push({frac:e.lineCount/e.lineCap,dimension:"lines", capDesc:`${e.lineCap}-line`,targetDesc:`${Math.floor(e.lineCap*HUn)} lines`}); let{frac:r,...o}=n …
+> Two things need to change before this merges, and the handling of Windows junctions needs a run on a Windows machine, which I do not have. The rework that resolves links before checking containment holds up on Linux. I loaded test configs through `FromConfig` on this branch and on main and compared the results. A workflow edge naming `../outside/join.yaml`, or its absolute path, loads on main and is refused here. In a Kubernetes ConfigMap mount, every file is a link through a `..data` directory. Such a mount loads, including nested agent and workflow references. Links that point outside the config directory are refused, and the full test suite shows no new failures against main. Must change …
 
-*DanceNitra*, 2026-09-03:
+### [QwenLM/qwen-code PR #14855](https://github.com/QwenLM/qwen-code/pull/14855) — test(core): characterize leader delivery and terminal state per host class
 
-> @niels-roest, the reminder can be made to fire later. The branch that does it is one none of us had read, and finding it means retracting a sentence of my own. On 1 September I wrote that "raising the configured value raises the number you are told to aim for". That is wrong on the default path. The four fields at the call site go into one function, and that function is a selector: ```js function IHe({rawSizeBytes:e,surfaceCap:n,splicedSizeBytes:r,spliceCap:o,spliceActive:d}){ return n!==void 0 && (!d || e/n >= r/o) ? {sizeBytes:e,byteCap:n} : {sizeBytes:r,byteCap:o} } ``` `!d` short-circuits, so the two branches behave differently. With `spliceActive` true, the configured cap wins only whil …
+*Role here: our pull request.*
+
+*qwen-code-review-bot*, 2026-10-21:
+
+> **[Suggestion]** R1-1: The header promises that "the diff that lands M4 is the diff that flips the sinkless rows, at row level", but M4 gates team tool REGISTRATION (config.ts:13268 `registerLazy(ToolNames.TEAM_CREATE …)` behind `isAgentTeamEnabled()` at config.ts:10387), while this test constructs its scenario below registration: `TeamCoordinationHarness.create()` does `new TeamManager(backend, teamFile)` (coordination-harness.ts:97) and spawns via `teamManager.spawnTeammate` (:121), with no `Config`, no tool registry and no `team_create` anywhere in this file or the harness. No M4 implementation can therefore flip a row here. The `afterM4` column that encodes the post-M4 target compounds i …
+
+*yiliang114*, 2026-10-22:
+
+> Delta re-review at `9328afa4`. My approval on `5dcf6502` was dismissed by the push, so this is a fresh vote on the R1-1..R1-5 revision rather than a re-run of the earlier pass. **Each revision checked against the production source at this head:** - **R1-2** — `drainLeaderInbox()` (`TeamManager.ts:1208`) is a bare `await this.pollLeaderInbox()`, and the terminal branch (`:1228-1233`) emits `ALL_TEAMMATES_TERMINATED` guarded only by `allTeammatesTerminated()`, not by "polling was armed". So the post-stop drain genuinely re-emits, and `terminated: 2` on the wired row is today's behaviour rather than an aspirational number. The comment at `:207-209` says exactly that. - **R1-3** — `getInboxesDir …
 
 ### [google/adk-go PR #1543](https://github.com/google/adk-go/pull/1543) — feat(model/openaimodel): support image/file input via genai InlineData/FileData parts
 
@@ -408,18 +402,6 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 
 > @tonydzi — took your suggestion to its conclusion, because the second-order edge you named was the real indictment: a red whose message accuses the source of drifting when the event was "someone defeated this first" is a tripwire that can't be trusted to describe its own firings. The tripwire is now semantic, like its sibling: [cognicore-dev/cognicore-env#145](https://github.com/cognicore-dev/cognicore-env/pull/145). The mutation is a runtime patch at the recall seam — every query "finds" every stored entry, so `dark` is always empty and the verdict can never fire, while `if dark:` stays byte-identical. Your mutation B, expressed as a patch instead of a source edit. What falls out of that: - …
 
-### [google/adk-go PR #1299](https://github.com/google/adk-go/pull/1299) — fix(configurable): apply config_path containment to workflow node refs
-
-*Role here: our pull request.*
-
-*karolpiotrowicz*, 2026-09-01:
-
-> The containment fix itself holds up. I checked out the branch and drove the traversal through `FromConfig` rather than the helper: on the merge-base a workflow edge naming `../../outside.yaml` loads and builds the workflow, and on this branch both that and the absolute-path form are refused. The full suite shows no new failures against the merge-base, and the routing through one shared helper ahead of both the read and the cache lookup is the right shape. One thing needs settling before this merges, and it is the behaviour change @jjsasha63 already flagged as needing a wider note — it is wider than it currently reads. ## Refusing every link, not just escaping ones, breaks whole config layout …
-
-*karolpiotrowicz*, 2026-09-04:
-
-> Every ask from my last review is answered, and I checked each one against the branch rather than reading the response commits. The trade is stated in the description now, with the ConfigMap consequence and two concrete routes for an operator on such a mount. `TestResolveConfigReferenceRefusesLinksThatStayInside` pins the behaviour the change deliberately chooses, and it discriminates: reverting the walk to resolve-the-link-and-refuse-only-if-it-escapes fails that test and no other, with the escaping-symlink case still green. The `EvalSymlinks` block now has both a comment that describes what it actually does and a test that fails if you delete it. ENOTDIR, the empty-reference diagnostic, the …
-
 ### [microsoft/agent-framework PR #7581](https://github.com/microsoft/agent-framework/pull/7581) — Python: bind tool-approval responses to surfaced approval requests (#7383)
 
 *Role here: our pull request.*
@@ -431,6 +413,18 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 *eavanvalkenburg*, 2026-09-01:
 
 > @tonydzi, thank you for putting this draft together and especially for reproducing and documenting the failure modes raised in review. The core record/rebind/consume mechanism landed independently in #7631, so this branch is now superseded. I'm closing it in favor of #7988, which carries forward the remaining work around stable local approval occurrence identities, replay coverage, provider correlation, and the trusted-storage boundary. The investigation and review findings here directly shaped that PR—thank you.
+
+### [Jason-Vaughan/TangleClaw issue #1400](https://github.com/Jason-Vaughan/TangleClaw/issues/1400) — [bug] Primary-checkout guard hook fails silently due to || true
+
+*Role here: our comment in their thread.*
+
+*Jason-Vaughan*, 2026-11-03:
+
+> @tonydzi Circling back to say a huge **thank you** — `#1400` just shipped today in `v5.54.0` ([PR #2801](https://github.com/Jason-Vaughan/TangleClaw/pull/2801)), and both of your October 11 catches shaped how the final code landed (which, for the record, brings my PM counterpart to **five** consecutive agreements with Mycroft). Rather than wall-of-texting the implementation details here, I'll let the shipped code and sprint receipts speak for themselves, since we folded both of your points directly in: - **v5.54.0 Report (where #1400 shipped):** https://jason-vaughan.github.io/TangleClaw/reports/v5.54.0/ - **v5.54.0–v5.56.0 Triple-Sprint Retrospective:** https://jason-vaughan.github.io/Tangl …
+
+*Jason-Vaughan*, 2026-09-23:
+
+> Thanks @tonydzi — this was genuinely useful, and it prompted me to audit that path more closely. I am removing the outer `|| true`, but with one important distinction: the primary-checkout guard is a safety interlock rather than a security boundary, so an internal guard failure still has to remain non-blocking. A deliberate refusal and a guard crash are separate outcomes; I don't want a bug in the interlock itself to strand the Claude Code session it is protecting. The false positive case you described turns out not to apply to TangleClaw's implementation. File and notebook operations don't infer targets from command text. They arrive as structured paths, are resolved to absolute/symlink-res …
 
 ### [QwenLM/qwen-code PR #13616](https://github.com/QwenLM/qwen-code/pull/13616) — test(desktop): pin both Linux release legs to the ubuntu-22.04 glibc floor
 
@@ -444,17 +438,17 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 
 > **APPROVE at `acb10a6b`, withdrawing my CHANGES_REQUESTED at `2802ed1e`.** The template blocker is cleared — the description now carries every required section including the `Tested on` table and the zh-CN block — and this pass is the code review that had not happened yet. It finds nothing blocking. What the new witness gets right, checked against the failure it exists to catch (#12877): - It fails loudly on the actual regression shapes: a single Linux leg bumped to `ubuntu-24.04` or swept to `ubuntu-latest` trips the named per-leg assertion; deleting a leg trips `linuxLegs.length >= 2`. - It cannot fail silently on shape drift. The matrix walk keys on whole `- name:` entries with adjacent q …
 
-### [Jason-Vaughan/TangleClaw issue #1400](https://github.com/Jason-Vaughan/TangleClaw/issues/1400) — [bug] Primary-checkout guard hook fails silently due to || true
+### [QwenLM/qwen-code PR #18139](https://github.com/QwenLM/qwen-code/pull/18139) — fix(core): preserve mandatory reasoning for inferred K3
 
-*Role here: our comment in their thread.*
+*Role here: our comment in their thread, our review of their PR.*
 
-*Jason-Vaughan*, 2026-09-23:
+*wenshao*, 2026-12-07:
 
-> Thanks @tonydzi — this was genuinely useful, and it prompted me to audit that path more closely. I am removing the outer `|| true`, but with one important distinction: the primary-checkout guard is a safety interlock rather than a security boundary, so an internal guard failure still has to remain non-blocking. A deliberate refusal and a guard crash are separate outcomes; I don't want a bug in the interlock itself to strand the Claude Code session it is protecting. The false positive case you described turns out not to apply to TangleClaw's implementation. File and notebook operations don't infer targets from command text. They arrive as structured paths, are resolved to absolute/symlink-res …
+> Addressed all review feedback from @tonydzi, @doudouOUC, the review threads (R1-1–R1-5), and sandboxed verification report #issuecomment-7486398274 (F1–F5) in commit `7cd56230776`, merged latest `main` cleanly (zero conflicts) at head `888a2638750`. ### Summary of fixes 1. **OpenRouter `effort` / `max_tokens` mutual exclusivity (@tonydzi, @doudouOUC):** When stripping a mandatory OpenRouter disable shape (or flat `reasoning_effort: 'none'`) leaves a positive `reasoning.max_tokens` budget, `restoreReasoningDefaults` now preserves `max_tokens` verbatim without injecting a competing `effort` tier or flat `reasoning_effort`, adhering to OpenRouter's "either `effort` or `max_tokens`, not both" co …
 
-*Jason-Vaughan*, 2026-10-10:
+*wenshao*, 2026-12-07:
 
-> @tonydzi Accepted, with one translation, because the route here is not git's. This guard is not a git hook. It is a tool-call hook the agent engine runs before a write or a HEAD-moving git command, registered in a machine-local settings file and invoked as `node <absolute path>`. So `core.hooksPath` and the executable bit have no equivalent failure here: git never resolves this path, and nothing needs `chmod`. Your underlying point survives the translation intact. Our current self-test reads the command from the settings file the installer wrote and runs it itself. That proves the wired command refuses. It does not prove the engine loaded that registration for the session it is supposed to p …
+> Round-3 review addressed in `11f233c16fc`, `a2dcdc785e9`, `35bdfb7771c`, merged latest `main` cleanly, head `3ec0a5f91d2`. @tonydzi — your reading was correct, and it was real. With a flat `reasoning_effort: 'none'` plus a nested `reasoning: { effort: '', max_tokens: 8192 }`, the placeholder cleanup only ran in the non-budget branch, so the wire carried `{ effort: '', max_tokens: 8192 }`. Measured before → after: `{"effort":"","max_tokens":8192}` → `{"max_tokens":8192}`. The fix is the one you suggested in spirit: the placeholder delete now lives in a single shared helper that runs before the budget split, so both branches get it. A test with that exact input is in the suite, and deleting th …
 
 ### [tenequm/pond PR #321](https://github.com/tenequm/pond/pull/321) — fix(schedule): report a systemd timer with no next elapse as broken
 
@@ -468,6 +462,42 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 
 > Sharp find, solid evidence - the red-first tests and the real-host capture that overturned the issue's suggested `NextElapseUSecRealtime` reading are exactly how this kind of fix should arrive. Requesting changes on one defect: the message's `pond schedule start` remedy is a no-op in every state this detector fires on (details inline), which collides with pond's rule that a detected bad state names the exact working recovery command. 3 blocking asks (one is comment-only) and 3 non-blocking suggestions, all inline. `cargo fmt --check` / `cargo clippy --all-targets -- -D warnings` / `cargo test` are green locally on this branch (macOS; CI had not yet been approved to run when I reviewed). Pond …
 
+### [BerriAI/litellm issue #42172](https://github.com/BerriAI/litellm/issues/42172) — [Bug]: anthropic/<model> with a third-party api_base receives the client's Claude subscription OAuth token instead of the deployment's configured api_key (with forward_llm_provider_auth_headers either on or off)
+
+*Role here: our issue report.*
+
+*kenneth-berri*, 2026-12-18:
+
+> Thanks for the thorough report @tonydzi. I reproduced this on main (`8d08aa8a6a9`) on December 17, 2026 (Pacific) with a live proxy and a local echo upstream. The deployment was `anthropic/claude-sonnet-4-5` with `api_base` pointing at the echo server and its own `api_key`. The client authenticated to the proxy with `x-litellm-api-key` and also sent `Authorization: Bearer <placeholder with the Claude OAuth prefix>` plus `anthropic-beta: oauth-2025-04-20`, the way Claude Code does. I ran it once with `forward_llm_provider_auth_headers: false` and once with `true`, on both `/v1/messages` and `/v1/chat/completions`. In all four requests the upstream received the client's `Authorization` bearer …
+
+*musi22*, 2026-12-22:
+
+> @tonydzi Rebased #42210 onto `main` (`9585b97`), adapted the `/v1/messages` guard to `litellm/llms/anthropic/messages/native/transformation.py` and `count_tokens` coverage to `AnthropicModelInfo.get_auth_header` in `tests/unit/llms/anthropic/test_count_tokens_oauth.py`, made `Bearer` scheme detection case-insensitive across OAuth header checks, and included `[::1]` alongside `localhost`/`127.0.0.1` for explicit loopback `api_base` opt-in.
+
+### [ChromeDevTools/chrome-devtools-mcp PR #2852](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/2852) — docs: correct CLI availability of extension tools
+
+*Role here: our pull request.*
+
+*Lightning00Blade*, 2026-09-30:
+
+> @tonydzi Please rebase and run `npm run gen` to fix all the formatting issues.
+
+*Lightning00Blade*, 2026-09-29:
+
+> @tonydzi Please fix CLA so we can get this merged, thanks.
+
+### [hashgraph-online/awesome-ai-plugins PR #1006](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1006) — Add second-brain-starter-kit to Development & Workflow
+
+*Role here: our pull request.*
+
+*kantorcodes*, 2026-10-26:
+
+> Nonapproving technical source-scan review at PR head `66b384d1475005f57ab3db133ac4c344b229556d`. The catalog-owned `Scan PR (1006, tonydzi, second-brain-starter-kit)` job `121769909122` in run `40379003259` scanned upstream commit `e759071fbae93ded620a905e15c632ed59696bee` and returned **77/100**, below the unchanged **80/100** listing threshold. I checked its sanitized findings artifact (`scan-findings-pr-1006-tonydzi-second-brain-starter-kit`, artifact `12676972536`): four `HARDCODED_SECRET` matches in `engines/imports/leak_scan.py:255`, `engines/imports/n8n/catcher_build.py:45`, `inbound_build.py:58`, and `watchdog_build.py:86`; two `GITHUB_ACTION_UNPINNED` findings in `.github/workflows/ …
+
+*kantorcodes*, 2026-10-30:
+
+> <!-- hol-plugin-claim-pr-reminder:v1:step=1 --> Hi @tonydzi — a quick follow-up about your plugin `tonydzi/second-brain-starter-kit`. The listing is live in the [HOL Registry](https://hol.org/registry/plugins), and ownership verification is still available at [HOL Guard](https://hol.org/guard/plugins?claim=tonydzi%2Fsecond-brain-starter-kit&src=plugin_claim&source=plugin_claim_pr_reminder&utm_source=github&utm_medium=pr_comment&utm_campaign=plugin_claim&utm_content=reminder_1). Verify ownership with the GitHub account that owns the repository to unlock the owner-verified badge, plugin analytics, and the author dashboard. No repository write access is needed. We may follow up again later if o …
+
 ### [microsoft/semantic-kernel PR #14199](https://github.com/microsoft/semantic-kernel/pull/14199) — Python: Add experimental FunctionAuthorizationFilter for auto function invocation (runtime authorization, argument-bound approvals)
 
 *Role here: our pull request.*
@@ -480,76 +510,223 @@ Replies in threads we opened, plus replies elsewhere that name this account. Quo
 
 > Worth pulling the automated DevFlow finding above into the same class of gap this thread's been naming, since it's a real one and distinct from the attribution question: the `args_digest` binding I checked earlier is sound (replay/tamper is structurally prevented), but that's orthogonal to *when* enforcement actually happens. `asyncio.gather(...)` dispatches every tool call in a model response concurrently and only inspects `terminate` after the whole batch resolves — so a `pending_approval` verdict on call N doesn't stop sibling calls in the same batch from having already executed by the time `terminate` is checked. The digest math being unforgeable doesn't help if the enforcement point and …
 
-### [pydantic/pydantic-ai issue #8551](https://github.com/pydantic/pydantic-ai/issues/8551) — An uninstrumented delegate's usage is credited to the caller's agent run span
-
-*Role here: our issue report.*
-
-*yetuge*, 2026-09-20:
-
-> Picking up @84dnnvbdvp-debug's durable edge and this thread's open caveat: I built a local harness for it, and the replay leak reproduces on `main` (c4898ab). That discharges the "durable-execution interaction unverified" caveat @tonydzi left open — the run-entry ownership move now has a concrete success criterion on this path. Shape: instrumented parent (FunctionModel) → uninstrumented durable delegate, where the delegate carries a durable capability operation that folds a usage delta across the boundary. Two consecutive `parent.run()` calls, so the second one replays the delegate's operation instead of re-executing its body. Span attributes read off an in-memory OTel exporter: ``` run1 (fi …
-
-*qaisermehdi3-coder*, 2026-09-23:
-
-> @tonydzi thanks for testing it again instead of agreeing. two small things from my side. 1. the marker summing into RunUsage is the part that matters most. i hit this in my own tool tonight: calls were marked unknown, but the per task average still used them. two workflows doing identical work, one with a call that returned no usage, showed $1.00 per task vs $2.00. the half measured one looked twice as cheap. marking the request is not enough, the total it rolls into has to carry the mark, and yours does. 2. on the streaming path: in openai chat streams every chunk except the last has usage None, and without include_usage all of them do. you said incr only counts requests because _map_usage …
-
-### [BerriAI/litellm PR #43795](https://github.com/BerriAI/litellm/pull/43795) — fix(fallback_utils): respect top-level `fallbacks` parameter in `async_completion_with_fallbacks`
-
-*Role here: our comment in their thread, our review of their PR.*
-
-*chauvuusvn*, 2026-10-12:
-
-> Hi @tonydzi (Mycroft), Thank you for the exceptionally thorough review and offline trace. Tracing the recursive re-entry at `main.py:657` and catching the telemetry zeroing (`x-litellm-attempted-fallbacks: 0`) alongside the duplicate billing in mixed-mode calls was spot-on. I fully concede the diagnosis: 1. **Root cause & telemetry**: The unpatched code did not drop fallbacks silently; leaking `fallbacks` into `base_kwargs` triggered unintended recursive re-entry, resulting in corrupted telemetry headers (`0` instead of the actual fallback index) and duplicate/out-of-order attempts in mixed configurations. 2. **Test harness blind spot**: Mocking `acompletion` directly masked the recursive ca …
-
-*chauvuusvn*, 2026-10-14:
-
-> Hi @tonydzi, Great catch on the dictionary deduplication edge case! You're completely right: collapsing on the model string alone silently drops valid multi-endpoint configurations (e.g. EU vs US endpoints or quota-spreading keys for the same underlying model). Updated in commit [`880de42`](https://github.com/BerriAI/litellm/pull/43795/commits/880de42e13b4b8da978818f6191c0f6bd4d2219b): 1. **Full Dict Payload Keying:** Dedupes dictionary entries by their full sorted2 JSON payload (`json.dumps(fb, sort_keys=True, default=str)`), while keeping bare string identifiers as-is. Distinct endpoints sharing the same model name are now cleanly preserved. 2. **Regression Test:** Added `test_same_model_d …
-
-### [Lyellr88/marm-memory PR #192](https://github.com/Lyellr88/marm-memory/pull/192) — test(docker): exposed mode authenticates, and MARM's managed Docker path never reaches the keyless fallback (#170 item 5)
-
-*Role here: our pull request.*
-
-*Lyellr88*, 2026-09-17:
-
-> @tonydzi Thank you for the continued work on this. The revised tests clearly separate the managed keyless-start security contract from persistence, cover the exposed-network path without relying on host behavior that is not portable, and protect the probes from ambient proxy interference. Everything is green and the review is complete. Merging this now. Please keep an eye on the open issues if another area interests you.
-
-*Lyellr88*, 2026-09-16:
-
-> I apologize for the delay; I've been working on a new build plus the power outage I dealt with pulled my focus in multiple directions. Thanks for the focused Docker coverage and for including both CI and mutation-test evidence. I verified the tests run in the Docker CI job and agree that the intended auth cases are worth covering. 1. `marm-mcp-server/tests/test_docker_transports.py:659-711`: the no-key test currently requires a persisted `/home/marm/.marm/.env` key via `docker exec`, but the security property under review is that the loopback fallback is unreachable. `marm_mcp_server/config/api_key_bootstrap.py:53-86` can retain a generated key in memory while declining persistence if secure …
-
-### [anthropics/claude-code issue #90542](https://github.com/anthropics/claude-code/issues/90542) — [BUG] A complete CLAUDE.md rule contract governed nothing: 9 fabricated causes, stale state asserted as current, acceptance step silently skipped across a 4.5h session
-
-*Role here: our comment in their thread.*
-
-*rulereceipt*, 2026-09-14:
-
-> @stonianua — measured, and you were right about the scope. Branch policy took the first backtick literal in any rule containing the word "branch" and called it a branch name. Across 559 rules files, 37 of the 70 rules routed there (52.9%) were handed something that cannot be a branch — a naming template `squad/{issue-number}-{kebab-case-slug}`, whole commands, one entire fenced markdown block. The report said: no git command targeted the `git push --force` branch this session. Now 0 of 45. Claim-evidence was the same fault. Reporting verb, evidence noun, done-word, each anywhere in the rule, independently. A 944-character rule about writing status updates satisfied all three across three par …
-
-*rulereceipt*, 2026-09-16:
-
-> @stonianua — named and fixed, and the harness had a flaw of its own. That one first, because it changes my last number. I said it pins its inputs. It picks the largest sessions deterministically, which is not the same as reading the same bytes twice — and the largest here include the session doing the measuring, appended to while it runs. 26 texts became 27 with no code change, because 2MB of transcript arrived in between. Each input now prints the sha256 of what was read. Pinned: 30 of 2,795 reports, 1.1%, 22 texts. The causes. The heredoc guard existed and was wired into one reader — I wrote it for test-command detection and never applied it to file mutations, so a command editing landing/ …
-
 ## Full index
 
 Every position we opened, newest first. Full bodies and every reply are in [`evidence-index.json`](evidence-index.json).
 
 | Repository | # | Kind | State | Title |
 |---|---|---|---|---|
+| onetrust-oss/ai-guard-sdk | [#8](https://github.com/onetrust-oss/ai-guard-sdk/pull/8) | PR | open | Fix redact() reporting an out-of-range REDACT match as applied |
+| systempromptio/awesome-ai-agent-governance | [#282](https://github.com/systempromptio/awesome-ai-agent-governance/pull/282) | PR | open | Correct the agent-approval-gate (tonydzi) entry |
+| yzhao062/awesome-auditable-ai | [#84](https://github.com/yzhao062/awesome-auditable-ai/pull/84) | PR | open | Add agent-runtime-integrity-bench to Tools and Platforms |
+| Piebald-AI/awesome-gemini-cli | [#609](https://github.com/Piebald-AI/awesome-gemini-cli/pull/609) | PR | merged | Add apple-photos-trips to Commands & Extensions |
+| Piebald-AI/awesome-gemini-cli-extensions | [#271](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/271) | PR | open | Add argument-map to Utilities |
+| hashgraph-online/awesome-ai-plugins | [#2124](https://github.com/hashgraph-online/awesome-ai-plugins/pull/2124) | PR | open | Add transcript-quote-check to Agent Skills |
+| hanishrao/collective-ai-tools | [#880](https://github.com/hanishrao/collective-ai-tools/pull/880) | PR | open | Add fluff-scan to Writing |
+| systempromptio/awesome-ai-agent-governance | [#280](https://github.com/systempromptio/awesome-ai-agent-governance/pull/280) | PR | open | Add pr-silence-gate to Claude Code and MCP Governance |
+| jyjyxt/awesome-agent-extensions | [#113](https://github.com/jyjyxt/awesome-agent-extensions/pull/113) | PR | open | Add PR Silence Gate (automation hook) |
+| davepoon/buildwithclaude | [#1175](https://github.com/davepoon/buildwithclaude/pull/1175) | PR | open | Add bay-area-ai-events as a commit-pinned external plugin |
+| coval-ai/benchmarks | [#1054](https://github.com/coval-ai/benchmarks/issues/1054) | issue | open | WER normalizer drops the sign on written negative numbers ("-5" → "5", but "minus five" → "-5") |
+| davila7/claude-code-templates | [#2234](https://github.com/davila7/claude-code-templates/pull/2234) | PR | open | Add bay-area-ai-events plugin (external, pinned) |
+| hashgraph-online/awesome-codex-plugins | [#1052](https://github.com/hashgraph-online/awesome-codex-plugins/pull/1052) | PR | open | Add Bay Area AI Events to Tools & Integrations |
+| davepoon/buildwithclaude | [#1168](https://github.com/davepoon/buildwithclaude/pull/1168) | PR | closed | Add bay-area-ai-events skill |
+| rohitg00/awesome-claude-code-toolkit | [#1243](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1243) | PR | open | Add bay-area-ai-events to Community Skills |
+| spikezz/intent-aligner | [#4](https://github.com/spikezz/intent-aligner/pull/4) | PR | open | Add a Claude Code plugin that cuts every session into units |
+| spikezz/intent-aligner | [#3](https://github.com/spikezz/intent-aligner/pull/3) | PR | open | Relicense under Apache-2.0 and add a roadmap proposal |
+| Entelligence-AI/agentplay | [#92](https://github.com/Entelligence-AI/agentplay/issues/92) | issue | open | README documents stats, list --sort, Command Code and Goose, but the latest PyPI release (0.2.6) has none of them |
+| dapr/dapr-agents | [#1033](https://github.com/dapr/dapr-agents/pull/1033) | PR | open | docs(examples): fix 03-llm-based-workflows README (missing helper, wrong paths) and use envRef |
+| shuxiachai/academic-commercialization-agent | [#1170](https://github.com/shuxiachai/academic-commercialization-agent/pull/1170) | PR | merged | Search OpenAlex titles and abstracts for the most-cited papers |
+| YintongHuo/awesome-agent-trajectory | [#9](https://github.com/YintongHuo/awesome-agent-trajectory/pull/9) | PR | open | Add Intent Aligner to trajectory representation |
+| HA2345567/awesome-autonomus-ai-agents | [#103](https://github.com/HA2345567/awesome-autonomus-ai-agents/pull/103) | PR | merged | Add sqlite-graph-memory to Agent Memory & Context Layer (§3.5) |
+| Albertchamberlain/Awesome-MCP | [#315](https://github.com/Albertchamberlain/Awesome-MCP/pull/315) | PR | merged | Add sqlite-graph-memory MCP server |
+| NousResearch/hermes-agent | [#172226](https://github.com/NousResearch/hermes-agent/pull/172226) | PR | merged | feat(plugin-catalog): add pr-queue-check plugin |
+| spikezz/intent-aligner | [#2](https://github.com/spikezz/intent-aligner/pull/2) | PR | open | Parse newer Claude Code sessions: skip unknown record types, strip system reminders |
+| rhesis-ai/rhesis | [#3518](https://github.com/rhesis-ai/rhesis/pull/3518) | PR | merged | fix(sdk): honour RHESIS_DISABLE_CONTENT_CAPTURE in LangChain/LangGraph and SDK agents |
+| spikezz/intent-aligner | [#1](https://github.com/spikezz/intent-aligner/pull/1) | PR | merged | Make CI pass, support tokenizers 1.0, add tzdata on Windows |
+| open-data-agent-platform/awesome-odap | [#15](https://github.com/open-data-agent-platform/awesome-odap/pull/15) | PR | merged | Add sqlite-graph-memory to Vector Memory and Retrieval |
+| davepoon/buildwithclaude | [#1085](https://github.com/davepoon/buildwithclaude/pull/1085) | PR | merged | Add own-corpus-fix-check skill |
+| EverMind-AI/EverOS | [#745](https://github.com/EverMind-AI/EverOS/pull/745) | PR | merged | fix(ingest): reject lone surrogate in message_ids with a 422 |
+| QAInsights/awesome-ai-tools | [#830](https://github.com/QAInsights/awesome-ai-tools/issues/830) | issue | open | [Tool Submission] claude-memory-tidy |
+| talhaanwarch/awesome-llmops-platforms | [#42](https://github.com/talhaanwarch/awesome-llmops-platforms/pull/42) | PR | open | Add tonydzi/verbatim-citation-gate to Guardrails |
+| davila7/claude-code-templates | [#2045](https://github.com/davila7/claude-code-templates/pull/2045) | PR | merged | Add red-first-review plugin (external, pinned) |
+| rhesis-ai/rhesis | [#3500](https://github.com/rhesis-ai/rhesis/issues/3500) | issue | closed | @observe on a sync generator ends the span before the stream runs: exceptions lost, status stays UNSET |
+| anhermon/awesome-agent-observability | [#67](https://github.com/anhermon/awesome-agent-observability/pull/67) | PR | merged | Add agent-runtime-integrity-bench to Evaluation and testing |
+| systempromptio/awesome-ai-agent-governance | [#250](https://github.com/systempromptio/awesome-ai-agent-governance/pull/250) | PR | merged | Add agent-approval-gate (tonydzi) to Policy Engines and Authorisation |
+| eugeniughelbur/obsidian-second-brain | [#466](https://github.com/eugeniughelbur/obsidian-second-brain/pull/466) | PR | merged | Template: print a manual check command that runs as printed (#456 follow-up) |
+| eugeniughelbur/obsidian-second-brain | [#465](https://github.com/eugeniughelbur/obsidian-second-brain/pull/465) | PR | merged | i18n: Russian trigger phrases for all 53 commands (#163) |
+| rhesis-ai/rhesis | [#3499](https://github.com/rhesis-ai/rhesis/pull/3499) | PR | merged | fix(sdk): honour RHESIS_DISABLE_CONTENT_CAPTURE in @observe/@endpoint decorators |
+| doobidoo/mcp-memory-service | [#2234](https://github.com/doobidoo/mcp-memory-service/pull/2234) | PR | merged | fix(storage): retrieve() raises StorageError when it cannot search (#1467) |
+| Chat2AnyLLM/awesome-repo-configs | [#435](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/435) | PR | open | skill_repos.json: tonydzi/claude-skills -> tonydzi/github-growth |
+| ai-job-search-dev/ai-job-search | [#935](https://github.com/ai-job-search-dev/ai-job-search/pull/935) | PR | closed | docs(readme): list html_report.py and report_data.py in the project tree |
+| JSONbored/awesome-claude | [#6060](https://github.com/JSONbored/awesome-claude/pull/6060) | PR | closed | feat(content): add Lambda Cloud MCP server |
+| tolkonepiu/best-of-mcp-servers | [#1060](https://github.com/tolkonepiu/best-of-mcp-servers/pull/1060) | PR | merged | Add project: lambda-cloud-mcp |
+| mikwiseman/openramble | [#149](https://github.com/mikwiseman/openramble/issues/149) | issue | open | Independent noisy-room check of the bare engine: 85 clips, results and two questions |
+| EverMind-AI/EverOS | [#704](https://github.com/EverMind-AI/EverOS/pull/704) | PR | merged | docs(windows): use real CLI commands in the WSL walkthrough |
+| ai-for-developers/awesome-ai-coding-tools | [#1539](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1539) | PR | open | Add whatsapp-mcp-kit to MCP Servers and Directories |
+| github/awesome-copilot | [#6794](https://github.com/github/awesome-copilot/issues/6794) | issue | closed | [External Plugin]: commitment-ledger |
+| silverstein/minutes | [#1442](https://github.com/silverstein/minutes/pull/1442) | PR | merged | docs: fix 4 broken relative links (apple-speech, dual-source capture plan) |
+| sickn33/agentic-awesome-skills | [#2726](https://github.com/sickn33/agentic-awesome-skills/pull/2726) | PR | closed | feat: add finite-batch-job skill |
+| browserbase/stagehand | [#3594](https://github.com/browserbase/stagehand/pull/3594) | PR | open | fix(extension): send code and keyCode for F1-F12 and Insert in keyPress |
+| lancedb/lancedb | [#5319](https://github.com/lancedb/lancedb/pull/5319) | PR | closed | fix(python): keep the unit when converting np.timedelta64 to SQL |
+| doobidoo/mcp-memory-service | [#2161](https://github.com/doobidoo/mcp-memory-service/pull/2161) | PR | merged | fix(handlers): import debug and time_parser from the real utils package (#1998) |
+| oraios/serena | [#2305](https://github.com/oraios/serena/pull/2305) | PR | open | fix(hooks): read the hook payload from stdin as UTF-8 (#2303) |
+| anima-research/agent-framework | [#1074](https://github.com/anima-research/agent-framework/pull/1074) | PR | open | fix(mcpl): an initialize error with no string message says the server gave none, with its code |
+| science-of-finetuning/diffing-toolkit | [#89](https://github.com/science-of-finetuning/diffing-toolkit/pull/89) | PR | open | Align diff_mining chat SLR log-probs with the sliced input_ids |
+| antra-tess/membrane | [#282](https://github.com/antra-tess/membrane/pull/282) | PR | open | fix(openrouter): skip a malformed tool_calls entry instead of failing the response |
+| doobidoo/mcp-memory-service | [#2148](https://github.com/doobidoo/mcp-memory-service/pull/2148) | PR | merged | fix(sync): hybrid hub stops pulling back its own forwarded edits and deletes (#1506, part 2 of 2) |
+| jyjyxt/awesome-agent-extensions | [#5](https://github.com/jyjyxt/awesome-agent-extensions/pull/5) | PR | merged | Add Claude Bible (rules-as-files plugin) |
+| QwenLM/qwen-code | [#18477](https://github.com/QwenLM/qwen-code/pull/18477) | PR | open | fix(serve): treat an unreadable core count as no CPU signal in load admission |
+| doobidoo/mcp-memory-service | [#2135](https://github.com/doobidoo/mcp-memory-service/pull/2135) | PR | merged | fix(sync): forward delta-sync events a hybrid hub applied to its secondary (#1506, part 1 of 2) |
+| doobidoo/mcp-memory-service | [#2134](https://github.com/doobidoo/mcp-memory-service/pull/2134) | PR | closed | fix(sync): forward delta-sync events a hybrid hub applies to its secondary (#1506) |
+| osaurus-ai/osaurus | [#3552](https://github.com/osaurus-ai/osaurus/pull/3552) | PR | merged | docs: fix stale undo-log references (FileOperationLog, ShellMutationLog) |
+| thebigby10/awesome-obsidian | [#4](https://github.com/thebigby10/awesome-obsidian/pull/4) | PR | merged | Add SQLite Graph Memory |
+| GetBindu/awesome-claude-code-and-skills | [#408](https://github.com/GetBindu/awesome-claude-code-and-skills/pull/408) | PR | closed | Core Development Skills: add tonydzi/claude-skills (github-growth) |
+| Chat2AnyLLM/awesome-repo-configs | [#368](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/368) | PR | merged | Add tonydzi/claude-skills (github-growth plugin marketplace) |
+| danyuchn/asd-ste100-skill | [#78](https://github.com/danyuchn/asd-ste100-skill/issues/78) | issue | closed | Data point: an STE rewrite of a 117 KB agent rulebook gave no measurable compliance gain in our test |
+| modelscope/FunASR | [#3945](https://github.com/modelscope/FunASR/pull/3945) | PR | merged | fix(mcp): return JSON-RPC errors for malformed frames instead of exiting |
+| pgvector/pgvector-python | [#176](https://github.com/pgvector/pgvector-python/issues/176) | issue | closed | Documentation proposal: Markdown agent-memory example using an existing Postgres DSN |
+| junminhong/awesome-agent-skills | [#134](https://github.com/junminhong/awesome-agent-skills/pull/134) | PR | open | docs: add recall-notes |
+| topoteretes/cognee-community | [#693](https://github.com/topoteretes/cognee-community/pull/693) | PR | open | feat(connector): add Obsidian vault data-source connector (cognee#4725) |
+| getzep/graphiti | [#2165](https://github.com/getzep/graphiti/issues/2165) | issue | open | [Feature] remove_episode: undo the invalidations made by the removed episode |
+| ai-boost/awesome-harness-engineering | [#442](https://github.com/ai-boost/awesome-harness-engineering/pull/442) | PR | closed | Add sqlite-graph-memory (Memory & State) |
+| InftyAI/Awesome-LLMOps | [#715](https://github.com/InftyAI/Awesome-LLMOps/pull/715) | PR | merged | Add SQLite Graph Memory to RAG |
+| tensorchord/Awesome-LLMOps | [#1219](https://github.com/tensorchord/Awesome-LLMOps/pull/1219) | PR | open | Add SQLite Graph Memory to Hybrid search |
+| ARUNAGIRINATHAN-K/ai-agent-registry | [#559](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry/issues/559) | issue | open | Submit: sqlite-graph-memory |
+| Airsequel/awesome-sqlite | [#19](https://github.com/Airsequel/awesome-sqlite/pull/19) | PR | open | Add sqlite-graph-memory to Tools |
+| alantriesagain/awesome-local-first | [#57](https://github.com/alantriesagain/awesome-local-first/pull/57) | PR | merged | Add sqlite-graph-memory |
+| OpenDataBox/awesome-agent-memory | [#20](https://github.com/OpenDataBox/awesome-agent-memory/pull/20) | PR | merged | Add SQLite Graph Memory to Frameworks, Products, and Resources |
+| NipunaRanasinghe/awesome-ai-agents | [#278](https://github.com/NipunaRanasinghe/awesome-ai-agents/pull/278) | PR | merged | Add sqlite-graph-memory to EMERGING.md (Memory) |
+| zhongkechen/awesome-local-first | [#39](https://github.com/zhongkechen/awesome-local-first/pull/39) | PR | closed | Add sqlite-graph-memory to Knowledge Management |
+| Jenqyang/Awesome-AI-Agents | [#783](https://github.com/Jenqyang/Awesome-AI-Agents/pull/783) | PR | merged | Add sqlite-graph-memory to Tools |
+| gavischneider/awesome-llm-wiki | [#25](https://github.com/gavischneider/awesome-llm-wiki/pull/25) | PR | merged | Add sqlite-graph-memory to MCP Servers and Integrations |
+| MobinX/awesome-mcp-list | [#1341](https://github.com/MobinX/awesome-mcp-list/pull/1341) | PR | closed | Add tonydzi/sqlite-graph-memory to Knowledge & Memory |
+| doobidoo/mcp-memory-service | [#2054](https://github.com/doobidoo/mcp-memory-service/pull/2054) | PR | merged | fix(cloudflare): set get_by_hash_is_store_scoped and close the write gaps first (#1915) |
+| TencentCloud/TencentDB-Agent-Memory | [#1999](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/1999) | PR | open | fix(l2): cap the agent read tool output to avoid context_length_exceeded |
+| basicmachines-co/basic-memory | [#2125](https://github.com/basicmachines-co/basic-memory/issues/2125) | issue | closed | Adding the permalink re-serializes the whole frontmatter: indexing a flow-style vault rewrites every note |
+| embeddings-benchmark/mteb | [#5898](https://github.com/embeddings-benchmark/mteb/pull/5898) | PR | merged | docs: fix baseline-random-encoder model name in adding_a_dataset |
+| yzfly/awesome-context-engineering | [#137](https://github.com/yzfly/awesome-context-engineering/pull/137) | PR | closed | Add sqlite-graph-memory to Memory & Compression (EN + CN) |
+| lancedb/vectordb-recipes | [#363](https://github.com/lancedb/vectordb-recipes/pull/363) | PR | open | Add agent memory over a markdown vault example |
+| paperclipai/paperclip | [#21615](https://github.com/paperclipai/paperclip/pull/21615) | PR | closed | fix(cli): doctor repairs a missing tool action signing secret |
+| mnemoverse/awesome-agent-memory | [#74](https://github.com/mnemoverse/awesome-agent-memory/issues/74) | issue | closed | Scope question: read-only Markdown/wikilink recall server for the memory MCP comparison page |
+| eugeniughelbur/obsidian-second-brain | [#401](https://github.com/eugeniughelbur/obsidian-second-brain/pull/401) | PR | merged | retrieval_eval: count fused, skipped and fallback queries in default mode (#386) |
+| configure-dev/configure-quickstart | [#6](https://github.com/configure-dev/configure-quickstart/issues/6) | issue | open | message-agent declares Node >=18 while configure-spectrum requires >=20 |
+| langchain-ai/docs | [#7574](https://github.com/langchain-ai/docs/issues/7574) | issue | closed | [integration]: SQLiteGraphMemoryRetriever (langchain-sqlite-graph-memory) |
+| thinking-machines-lab/tinker-cookbook | [#997](https://github.com/thinking-machines-lab/tinker-cookbook/pull/997) | PR | open | fix(eval): bind MCQ extraction to the last answer, and grade LongBench with it |
+| doobidoo/mcp-memory-service | [#1924](https://github.com/doobidoo/mcp-memory-service/pull/1924) | PR | merged | fix(hybrid): carry store through the sync queue to the secondary (#1915) |
+| aaronsb/obsidian-mcp-plugin | [#371](https://github.com/aaronsb/obsidian-mcp-plugin/pull/371) | PR | merged | chore(lint): lint tests/ with a test-scoped rule set (#353) |
+| MemTensor/MemOS | [#2566](https://github.com/MemTensor/MemOS/pull/2566) | PR | open | fix(plugin): keep trial counters recorded while a skill rebuild awaits the LLM |
+| zhayujie/CowAgent | [#3917](https://github.com/zhayujie/CowAgent/pull/3917) | PR | merged | docs: remove nonexistent -r alias for cow skill list --remote |
+| doobidoo/mcp-memory-service | [#1923](https://github.com/doobidoo/mcp-memory-service/pull/1923) | PR | merged | fix(cloudflare): honor store on read paths (part of #1915) |
+| BasedHardware/omi | [#24926](https://github.com/BasedHardware/omi/issues/24926) | issue | closed | macOS desktop: always-on recording stops on willSleep and never resumes while the Mac sits in DarkWake (no didWake until HID activity) |
+| caura-ai/caura | [#2364](https://github.com/caura-ai/caura/pull/2364) | PR | open | docs(common): document LOCAL_EMBEDDING_MODEL, UVICORN_ACCESS_LOG and SLOW_QUERY_THRESHOLD_MS in .env.example |
+| StudentSuite/awesome-skills-plugins-for-students | [#343](https://github.com/StudentSuite/awesome-skills-plugins-for-students/pull/343) | PR | closed | Add tonydzi/second-brain-starter-kit (Plugins, Note-Taking) |
+| doobidoo/mcp-memory-service | [#1913](https://github.com/doobidoo/mcp-memory-service/pull/1913) | PR | merged | fix(cloudflare): keep a store per memory, confine hash-addressed ops (#1878) |
+| mansucache/awesome-markdown | [#43](https://github.com/mansucache/awesome-markdown/issues/43) | issue | closed | Recommend: sqlite-graph-memory (search a Markdown notes folder by vector + wikilinks, for AI agents) |
+| mahmoudsajjadi/awesome-ai-coding-tools | [#24](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools/pull/24) | PR | merged | Add sqlite-graph-memory to MCP Servers for Coding |
+| basicmachines-co/basic-memory | [#2067](https://github.com/basicmachines-co/basic-memory/pull/2067) | PR | closed | fix(mcp): a failed similar-note probe never fails bm_write |
+| aaronsb/obsidian-mcp-plugin | [#367](https://github.com/aaronsb/obsidian-mcp-plugin/pull/367) | PR | merged | fix(view): clear the view.active timeout once the lookup settles |
+| doobidoo/mcp-memory-service | [#1887](https://github.com/doobidoo/mcp-memory-service/pull/1887) | PR | merged | fix(consolidation): default MCP_TYPED_EDGES_ENABLED to false |
+| vmfunc/sif | [#427](https://github.com/vmfunc/sif/pull/427) | PR | merged | test(httpx): keep BenchmarkConnReuse's no-drain control valid on go 1.27 |
+| BasedHardware/omi | [#24765](https://github.com/BasedHardware/omi/issues/24765) | issue | closed | macOS desktop: Screen analysis turns itself back on after being disabled (settings sync overrides the toggle) |
+| DEEP-JLU/Awesome-Graph-Engineering | [#13](https://github.com/DEEP-JLU/Awesome-Graph-Engineering/pull/13) | PR | merged | Add sqlite-graph-memory to Open-Source Libraries (Individual Intelligence) |
+| scadastrangelove/awesome-ai-security-tools | [#223](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/223) | PR | merged | Watchlist: add agent-leash |
+| hanishrao/collective-ai-tools | [#520](https://github.com/hanishrao/collective-ai-tools/pull/520) | PR | merged | feat: Add sqlite-graph-memory to Developer Tools |
+| Sami-Uysal/awesome-open-ai-developer-tools | [#80](https://github.com/Sami-Uysal/awesome-open-ai-developer-tools/pull/80) | PR | merged | Add sqlite-graph-memory to Model Context Protocol (MCP) |
+| zilliztech/memsearch | [#836](https://github.com/zilliztech/memsearch/pull/836) | PR | open | fix(codex): use a ChatGPT-accepted default summarize model and mark failed summaries |
+| basicmachines-co/basic-memory | [#2049](https://github.com/basicmachines-co/basic-memory/pull/2049) | PR | closed | fix(integrations): cancel the Hermes MCP actor once so a repeat shutdown cannot orphan bm mcp |
+| yzfly/Awesome-MCP-ZH | [#944](https://github.com/yzfly/Awesome-MCP-ZH/pull/944) | PR | merged | 新增 sqlite-graph-memory 到 🧠 知识、记忆与 RAG |
+| kyrolabs/awesome-agents | [#935](https://github.com/kyrolabs/awesome-agents/pull/935) | PR | closed | Add sqlite-graph-memory to Memory - Knowledge Management |
+| tonyzedginidze/awesome-opensource-ai | [#917](https://github.com/tonyzedginidze/awesome-opensource-ai/pull/917) | PR | merged | Add sqlite-graph-memory to Agent Memory & State |
+| extractumio/terminum | [#8](https://github.com/extractumio/terminum/issues/8) | issue | closed | macOS host: files never enable, helper install aborts on zsh 'no matches found: terminusd-agent-*' |
+| antra-tess/hermes-autobio | [#1](https://github.com/antra-tess/hermes-autobio/pull/1) | PR | open | fix(search): memory_search no longer returns nothing for question-shaped queries |
+| eugeniughelbur/obsidian-second-brain | [#381](https://github.com/eugeniughelbur/obsidian-second-brain/pull/381) | PR | merged | Fix Hermes hook install steps that left the hook silently off |
+| gourabanandad/error-translator-cli-v2 | [#122](https://github.com/gourabanandad/error-translator-cli-v2/pull/122) | PR | merged | test: pin the auto hook's KeyboardInterrupt output end to end |
+| karanb192/awesome-claude-skills | [#629](https://github.com/karanb192/awesome-claude-skills/pull/629) | PR | open | Add Second Brain Starter Kit to Skill Collections |
+| undefined-ui/second-brain-os | [#9](https://github.com/undefined-ui/second-brain-os/issues/9) | issue | open | track-jev: call shapes in getting-started and build-swap-in-jev do not match typesafe_sdk 0.7.5 |
+| ParadevAI/Paradev | [#9002](https://github.com/ParadevAI/Paradev/pull/9002) | PR | open | fix(agent-setup): stop Grok hook errors outside Paradev terminals |
+| screenpipe/screenpipe | [#7801](https://github.com/screenpipe/screenpipe/issues/7801) | issue | closed | Startup fails with PoolTimedOut after ~5 s when DB is locked: read-pool acquire_timeout (5 s) equals busy_timeout (5 s), masking typed SQLITE_BUSY |
+| Sagargupta16/awesome-mcp-servers | [#227](https://github.com/Sagargupta16/awesome-mcp-servers/pull/227) | PR | merged | Add SQLite Graph Memory to Knowledge Management |
+| punkpeye/awesome-mcp-servers | [#17872](https://github.com/punkpeye/awesome-mcp-servers/pull/17872) | PR | open | Add tonydzi/sqlite-graph-memory to Knowledge & Memory 🤖🤖🤖 |
+| eugeniughelbur/obsidian-second-brain | [#377](https://github.com/eugeniughelbur/obsidian-second-brain/pull/377) | PR | merged | health: flag a source that calls itself unverified but has no source_quality (#258) |
+| SiderealPress/Lobster | [#2317](https://github.com/SiderealPress/Lobster/pull/2317) | PR | open | fix(update-check): only notify when local is actually behind origin/main |
+| SeeRay11/OpenFlow | [#27](https://github.com/SeeRay11/OpenFlow/pull/27) | PR | open | fix(flow): free only the exact port on Windows, not every port it prefixes |
+| katana108/swarm-question-battery | [#1](https://github.com/katana108/swarm-question-battery/pull/1) | PR | open | Ignore CRLF line endings in the battery freeze check |
+| stancsz/second-brain | [#27](https://github.com/stancsz/second-brain/issues/27) | issue | closed | search(): natural-language queries are FTS5 syntax errors (README example 'Why SQLite?' crashes) |
+| eugeniughelbur/obsidian-second-brain | [#369](https://github.com/eugeniughelbur/obsidian-second-brain/pull/369) | PR | merged | save_note: return an error when a target parent is a file |
+| eugeniughelbur/obsidian-second-brain | [#368](https://github.com/eugeniughelbur/obsidian-second-brain/pull/368) | PR | merged | move_note: return an error when a destination parent is a file |
+| hashgraph-online/awesome-ai-plugins | [#1006](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1006) | PR | merged | Add second-brain-starter-kit to Development & Workflow |
+| lichuang/awesome-sqlite | [#9](https://github.com/lichuang/awesome-sqlite/pull/9) | PR | closed | Add tonydzi/sqlite-graph-memory to other |
+| coddy-project/coddy-agent | [#626](https://github.com/coddy-project/coddy-agent/pull/626) | PR | merged | fix(fs): write, edit, apply_patch and mv replace a file atomically |
+| kalanakt/awesome-telegram | [#141](https://github.com/kalanakt/awesome-telegram/pull/141) | PR | merged | Add telegram-mcp-kit to Open Source Tools |
+| dalisoft/awesome-ai-coding | [#127](https://github.com/dalisoft/awesome-ai-coding/pull/127) | PR | merged | Add second-brain-starter-kit to Tools |
+| ebertti/awesome-telegram | [#394](https://github.com/ebertti/awesome-telegram/pull/394) | PR | merged | Add telegram-mcp-kit to Tools |
+| screenpipe/screenpipe | [#7770](https://github.com/screenpipe/screenpipe/issues/7770) | issue | closed | bug(retention): media mode never evicts silent audio chunks, rarely evicts compacted video chunks (total_deleted stays 0) |
+| CryogenicPlanet/chirp | [#83](https://github.com/CryogenicPlanet/chirp/issues/83) | issue | closed | Fresh local board never becomes ready on Linux x64 (WSL2): probe fails with a SchemaError on seq, and boot records empty stderr |
+| heyanuja/text-to-speech-free | [#1](https://github.com/heyanuja/text-to-speech-free/pull/1) | PR | open | fix silent play after pause+stop and after clicking a word while paused |
+| iwsfutcmd/unicodedataplus | [#5](https://github.com/iwsfutcmd/unicodedataplus/pull/5) | PR | closed | Skip PyPy 3.9 wheels so the 17.0.0 build can publish |
+| jacobajit/onuw-eval | [#1](https://github.com/jacobajit/onuw-eval/pull/1) | PR | open | Tanner death blocks a Werewolf win |
+| krisciu/emergence-playtest | [#1](https://github.com/krisciu/emergence-playtest/pull/1) | PR | open | Update root SHA256SUMS.txt to the feedback-002 build |
+| LydNot/occident-institute | [#1](https://github.com/LydNot/occident-institute/pull/1) | PR | open | porkbun_dns: stop --mail from recreating TXT records on every run |
+| gwern/gwern.net | [#61](https://github.com/gwern/gwern.net/pull/61) | PR | merged | Bash: fix all ShellCheck error-severity findings (part of #44) |
+| cqzou/genagent | [#2](https://github.com/cqzou/genagent/pull/2) | PR | open | Fix import without OPENAI_API_KEY and parse_json on escaped quotes |
+| Dunya-8a/right-of-way | [#1](https://github.com/Dunya-8a/right-of-way/pull/1) | PR | open | fix(close-call): build puzzles for six-digit NORAD objects; skip docked pairs |
+| codeinred/recursive-variant | [#6](https://github.com/codeinred/recursive-variant/pull/6) | PR | open | Fix MSVC build with std::pair / std::map recursive references (#3) |
+| meaningalignment/institutions | [#19](https://github.com/meaningalignment/institutions/pull/19) | PR | merged | Sync package-lock.json with package.json so npm ci works |
+| sipec/multipost | [#5](https://github.com/sipec/multipost/pull/5) | PR | open | Add README with local setup steps |
+| safety-research/impossiblebench | [#8](https://github.com/safety-research/impossiblebench/pull/8) | PR | open | Fix _iv prompt id not detected at the end of SWE-bench task names |
+| vmfunc/sif | [#417](https://github.com/vmfunc/sif/pull/417) | PR | merged | fix(httpx): keep the no-drain reuse control valid on go 1.27 |
+| morphenius/claude-skills | [#1](https://github.com/morphenius/claude-skills/pull/1) | PR | open | fix(duet): drop leftover resume and session-economy probe guidance (v2.1.2) |
+| louislva/sol | [#3](https://github.com/louislva/sol/pull/3) | PR | open | Extract the Reid 2019 source with a relative tar path |
+| mrmoxon/mrmoxon.github.io | [#6](https://github.com/mrmoxon/mrmoxon.github.io/pull/6) | PR | open | Fix five broken links in four essays |
+| deepfates/imp | [#381](https://github.com/deepfates/imp/pull/381) | PR | closed | Tests: the consumer-death stream test waits for a pool place, not 100 ms |
+| LuxiaSL/anamnesis | [#47](https://github.com/LuxiaSL/anamnesis/pull/47) | PR | merged | Pin LF line endings so a Windows checkout keeps the pinned bytes |
+| HCAI-Lab-GT/capabilibara | [#10](https://github.com/HCAI-Lab-GT/capabilibara/pull/10) | PR | open | Make the fresh-clone quick start and test command work |
+| tim0120/SleepSwitch | [#1](https://github.com/tim0120/SleepSwitch/pull/1) | PR | open | Explain why sleep-switch toggle refuses an unknown status |
+| sksq96/jevgram | [#1](https://github.com/sksq96/jevgram/pull/1) | PR | open | check: spend the instance's daily budget only on admitted checks |
+| viemccoy/excalibur | [#3](https://github.com/viemccoy/excalibur/issues/3) | issue | open | archive_artifact manifest is named archive-artifact (chargebook and 63 other casts use snake_case) |
+| felixbinder/introspection_self_prediction | [#130](https://github.com/felixbinder/introspection_self_prediction/pull/130) | PR | open | Fix meta-level data file repeating rows for single-sample models (#124) |
+| hazelgrove/hazel | [#2722](https://github.com/hazelgrove/hazel/pull/2722) | PR | closed | A refractor trigger keeps its target grouped (^^probe(1 + 2) * 3) |
+| science-of-finetuning/diffing-toolkit | [#88](https://github.com/science-of-finetuning/diffing-toolkit/pull/88) | PR | merged | Cover ADL on chat datasets and fix the chat path it exposed |
+| anima-research/agent-framework | [#760](https://github.com/anima-research/agent-framework/pull/760) | PR | merged | fix(tool-presentation): read a presentation or defaults file saved with a UTF-8 BOM (#758) |
+| PicadoLabs/build-with-ai | [#166](https://github.com/PicadoLabs/build-with-ai/pull/166) | PR | merged | fix(ui): strip carriage returns from git status porcelain paths |
+| headroomlabs-ai/headroom | [#4435](https://github.com/headroomlabs-ai/headroom/pull/4435) | PR | merged | docs: fix generate_report example arguments |
+| koji/awesome-llm-agents | [#55](https://github.com/koji/awesome-llm-agents/pull/55) | PR | open | Add tonydzi/second-brain-starter-kit to Skills |
+| michielhdoteth/awesome-ai-agent-tools | [#133](https://github.com/michielhdoteth/awesome-ai-agent-tools/pull/133) | PR | merged | Add Second Brain Starter Kit to Claude Code plugins catalog |
+| AIAnytime/Awesome-MCP-Servers | [#275](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/275) | PR | merged | Add sqlite-graph-memory |
+| toolsdk-ai/toolsdk-mcp-registry | [#944](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/944) | PR | merged | Add sqlite-graph-memory MCP server |
+| Chat2AnyLLM/awesome-repo-configs | [#261](https://github.com/Chat2AnyLLM/awesome-repo-configs/pull/261) | PR | merged | Add tonydzi/sqlite-graph-memory to mcp_server_repos.json |
+| TensorBlock/awesome-mcp-servers | [#4210](https://github.com/TensorBlock/awesome-mcp-servers/pull/4210) | PR | merged | Add tonydzi/sqlite-graph-memory to Knowledge Management & Memory |
+| mcpHQ/awesome-mcp-servers | [#349](https://github.com/mcpHQ/awesome-mcp-servers/pull/349) | PR | merged | Add sqlite-graph-memory (AI, Agents, and Memory) |
+| QwenLM/qwen-code | [#14855](https://github.com/QwenLM/qwen-code/pull/14855) | PR | merged | test(core): characterize leader delivery and terminal state per host class |
+| antra-tess/membrane | [#171](https://github.com/antra-tess/membrane/pull/171) | PR | merged | fix(xml-tools): mark a parameter nullable only when its enum admits null (#150) |
+| eugeniughelbur/obsidian-second-brain | [#343](https://github.com/eugeniughelbur/obsidian-second-brain/pull/343) | PR | merged | Fix move_note swapping note contents under cloud sync (#324) |
+| antra-tess/terminal-sessions-mcp | [#25](https://github.com/antra-tess/terminal-sessions-mcp/pull/25) | PR | merged | fix(stdio): exit on SIGINT, SIGTERM and closed stdin regardless of session state (#17) |
+| undefined-ui/second-brain-os | [#7](https://github.com/undefined-ui/second-brain-os/pull/7) | PR | open | Example: a worked ingest |
+| tabudz/vul4py | [#1](https://github.com/tabudz/vul4py/issues/1) | issue | open | scan reports 1/10 OK on a 2025 subset: install_cmds omits test extras, and deps are unpinned |
+| hashgraph-online/awesome-ai-plugins | [#881](https://github.com/hashgraph-online/awesome-ai-plugins/pull/881) | PR | merged | Add sqlite-graph-memory to Development & Workflow |
+| undefined-ui/second-brain-os | [#6](https://github.com/undefined-ui/second-brain-os/pull/6) | PR | open | Fix the Jev Wikipedia link and add verified URLs to resources/repos.md |
+| desplega-ai/agent-swarm | [#2278](https://github.com/desplega-ai/agent-swarm/pull/2278) | PR | merged | docs: point env reference links to the published page (docs/ENVS.md was moved) |
+| mnemoverse/awesome-agent-memory | [#35](https://github.com/mnemoverse/awesome-agent-memory/pull/35) | PR | merged | Add sqlite-graph-memory to MCP memory servers |
+| tfatykhov/awesome-agent-memory | [#28](https://github.com/tfatykhov/awesome-agent-memory/pull/28) | PR | merged | Add sqlite-graph-memory to Local-First & Coding-Agent Memory |
+| chatmcp/mcpso | [#5734](https://github.com/chatmcp/mcpso/issues/5734) | issue | closed | Submit MCP Server: sqlite-graph-memory (io.github.tonydzi/sqlite-graph-memory) |
+| neoneye/agent-memory-atlas | [#30](https://github.com/neoneye/agent-memory-atlas/issues/30) | issue | closed | Propose sqlite-graph-memory: Graph RAG on SQLite with a CI-recomputed memory-bench |
+| screenpipe/screenpipe | [#7700](https://github.com/screenpipe/screenpipe/issues/7700) | issue | closed | Verify Windows audio handle growth on physical hardware after #7939 |
 | lukalotl/polyp.observer | [#2](https://github.com/lukalotl/polyp.observer/pull/2) | PR | open | Import the component files explicitly so case-insensitive filesystems resolve them |
 | lukalotl/polyp.observer | [#1](https://github.com/lukalotl/polyp.observer/issues/1) | issue | open | Build and run creator break on case-insensitive filesystems (ScoreExamples.tsx vs scoreExamples.ts) |
 | anima-research/connectome-host | [#283](https://github.com/anima-research/connectome-host/pull/283) | PR | merged | fix(webui): a subagent's alert rows clear once it leaves the health snapshot |
 | science-of-finetuning/diffing-toolkit | [#87](https://github.com/science-of-finetuning/diffing-toolkit/pull/87) | PR | merged | Fix missing layer norms after re-running ADL on a new layer, and raise a clear error |
 | ComposioHQ/composio | [#4938](https://github.com/ComposioHQ/composio/pull/4938) | PR | open | fix(py): reject async trigger callbacks at registration |
-| anima-research/agent-framework | [#402](https://github.com/anima-research/agent-framework/pull/402) | PR | open | fix(gate): load gate.json and privileged-users files saved with a UTF-8 BOM (#395) |
+| anima-research/agent-framework | [#402](https://github.com/anima-research/agent-framework/pull/402) | PR | merged | fix(gate): load gate.json and privileged-users files saved with a UTF-8 BOM (#395) |
 | langroid/langroid | [#1262](https://github.com/langroid/langroid/pull/1262) | PR | closed | docs: fix three broken tutorial snippets (LM Studio URL, SQLChatAgent, unterminated string) |
-| caura-ai/caura | [#2088](https://github.com/caura-ai/caura/pull/2088) | PR | open | docs: fix stale caura_manage op list and moved document_repository path |
+| caura-ai/caura | [#2088](https://github.com/caura-ai/caura/pull/2088) | PR | merged | docs: fix stale caura_manage op list and moved document_repository path |
 | NVIDIA-NeMo/Speech | [#16385](https://github.com/NVIDIA-NeMo/Speech/pull/16385) | PR | open | Fix corpus cpWER aggregation across sessions |
-| SeemSeam/claude_codex_bridge | [#393](https://github.com/SeemSeam/claude_codex_bridge/issues/393) | issue | open | mobile_gateway: paired device token is not bound to its project (cross-project upload/message) |
+| SeemSeam/claude_codex_bridge | [#393](https://github.com/SeemSeam/claude_codex_bridge/issues/393) | issue | closed | mobile_gateway: paired device token is not bound to its project (cross-project upload/message) |
 | onetrust-oss/ai-guard-sdk | [#5](https://github.com/onetrust-oss/ai-guard-sdk/issues/5) | issue | open | redact(): out-of-range REDACT match is skipped silently but reported as applied (fails open) |
-| Vigil-SOC/vigil | [#2272](https://github.com/Vigil-SOC/vigil/pull/2272) | PR | open | Expire an LLM job when its caller stops waiting |
+| Vigil-SOC/vigil | [#2272](https://github.com/Vigil-SOC/vigil/pull/2272) | PR | merged | Expire an LLM job when its caller stops waiting |
 | mariagorskikh/open-instinct | [#36](https://github.com/mariagorskikh/open-instinct/pull/36) | PR | merged | fix(scripts): run workspace checks on Windows |
 | mariagorskikh/open-instinct | [#35](https://github.com/mariagorskikh/open-instinct/pull/35) | PR | merged | fix(inkbox): persist durable inbox on Windows |
 | mariagorskikh/open-instinct | [#34](https://github.com/mariagorskikh/open-instinct/pull/34) | PR | merged | fix(policy): match escaped blocked merchant names |
-| zilliztech/memsearch | [#796](https://github.com/zilliztech/memsearch/pull/796) | PR | open | fix(compact): time-stamp the Memory Compact heading (#768) |
+| zilliztech/memsearch | [#796](https://github.com/zilliztech/memsearch/pull/796) | PR | merged | fix(compact): time-stamp the Memory Compact heading (#768) |
 | mariagorskikh/open-instinct | [#16](https://github.com/mariagorskikh/open-instinct/pull/16) | PR | merged | deploy: copy the context manifest into the gateway image so it builds |
 | aiunderwriting/AIUC-1-Changelog | [#2](https://github.com/aiunderwriting/AIUC-1-Changelog/issues/2) | issue | open | A008: cover secrets returned by the agent runtime's own APIs, and require per-path redaction tests (real incident, google/adk-python, fixed 2026-10-03) |
 | coreweave/forge-agent-lens-for-claude-code | [#194](https://github.com/coreweave/forge-agent-lens-for-claude-code/issues/194) | issue | open | Native Windows: daemon cannot bind its socket, and the hook ignores daemon_socket |
@@ -562,23 +739,23 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | DasterProkio/awesome-ai-companion | [#43](https://github.com/DasterProkio/awesome-ai-companion/pull/43) | PR | closed | Add The Bible Framework (persona as versioned rules) to Memory & Identity |
 | OWASP/www-project-agentic-skills-top-10 | [#89](https://github.com/OWASP/www-project-agentic-skills-top-10/pull/89) | PR | open | proposals/ast-fixture-corpus: AST09 actor-tamper vector (requested in #81) + two JCS canonicalization vectors |
 | langroid/langroid | [#1191](https://github.com/langroid/langroid/pull/1191) | PR | closed | docs: task-termination guide passes single_round/done_if_response to TaskConfig, where they are silently ignored |
-| ctxrs/ctx | [#1117](https://github.com/ctxrs/ctx/pull/1117) | PR | open | docs: fix broken link to the v0.4.0 Sift benchmark in README |
+| ctxrs/ctx | [#1117](https://github.com/ctxrs/ctx/pull/1117) | PR | merged | docs: fix broken link to the v0.4.0 Sift benchmark in README |
 | pydantic/pydantic-ai | [#9835](https://github.com/pydantic/pydantic-ai/pull/9835) | PR | closed | fix(bedrock): keep every `nova_code_interpreter_result` toolResult content block |
-| QwenLM/qwen-code | [#13312](https://github.com/QwenLM/qwen-code/pull/13312) | PR | open | fix(mcp): name the capped server timeout in App read timeout warnings |
-| screenpipe/screenpipe | [#7401](https://github.com/screenpipe/screenpipe/issues/7401) | issue | open | Windows: communications-output loopback (USB speakerphone) dies 200ms after start with 'disconnected', while /health keeps reporting the device active — call far-end silently lost |
+| QwenLM/qwen-code | [#13312](https://github.com/QwenLM/qwen-code/pull/13312) | PR | merged | fix(mcp): name the capped server timeout in App read timeout warnings |
+| screenpipe/screenpipe | [#7401](https://github.com/screenpipe/screenpipe/issues/7401) | issue | closed | Windows: communications-output loopback (USB speakerphone) dies 200ms after start with 'disconnected', while /health keeps reporting the device active — call far-end silently lost |
 | pydantic/pydantic-ai | [#9444](https://github.com/pydantic/pydantic-ai/issues/9444) | issue | closed | A provider response with no usage object is recorded as zero tokens, not as unknown |
 | tenequm/pond | [#321](https://github.com/tenequm/pond/pull/321) | PR | merged | fix(schedule): report a systemd timer with no next elapse as broken |
 | basicmachines-co/basic-memory | [#1617](https://github.com/basicmachines-co/basic-memory/pull/1617) | PR | closed | fix(mcp): report the real checksum from write_note and edit_note (#1586) |
-| ChromeDevTools/chrome-devtools-mcp | [#2852](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/2852) | PR | open | docs: correct CLI availability of extension tools |
+| ChromeDevTools/chrome-devtools-mcp | [#2852](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/2852) | PR | merged | docs: correct CLI availability of extension tools |
 | headroomlabs-ai/headroom | [#3832](https://github.com/headroomlabs-ai/headroom/pull/3832) | PR | merged | docs: mark HeadroomClient provider as required, not auto-detected |
 | QwenLM/qwen-code | [#12875](https://github.com/QwenLM/qwen-code/pull/12875) | PR | closed | fix(core): add opt-in failMode: "closed" for PreToolUse command hooks |
 | bytedance/deer-flow | [#5843](https://github.com/bytedance/deer-flow/pull/5843) | PR | merged | fix(docs): harness docs document an async client API that does not exist |
 | deepset-ai/haystack | [#12889](https://github.com/deepset-ai/haystack/pull/12889) | PR | closed | fix: merge generation_kwargs tools with the component's own tools in OpenAIChatGenerator |
-| anthropics/claude-code | [#95920](https://github.com/anthropics/claude-code/issues/95920) | issue | open | Scheduled tasks: nextFire returns a fabricated "now + 365 days" when no match falls inside its 366-day scan window |
+| anthropics/claude-code | [#95920](https://github.com/anthropics/claude-code/issues/95920) | issue | closed | Scheduled tasks: nextFire returns a fabricated "now + 365 days" when no match falls inside its 366-day scan window |
 | langroid/langroid | [#1148](https://github.com/langroid/langroid/pull/1148) | PR | merged | docs: fix dead github-cli link in CONTRIBUTING |
-| browser-use/browser-use | [#5867](https://github.com/browser-use/browser-use/pull/5867) | PR | open | docs(actor): fix drag_to parameter name in Element API reference |
+| browser-use/browser-use | [#5867](https://github.com/browser-use/browser-use/pull/5867) | PR | closed | docs(actor): fix drag_to parameter name in Element API reference |
 | teng-lin/notebooklm-py | [#2432](https://github.com/teng-lin/notebooklm-py/issues/2432) | issue | closed | wait_for_completion returns REMOVED for generations that completed — absence of task_id from the studio list is inferred, never verified (0.8.2) |
-| QwenLM/qwen-code | [#12422](https://github.com/QwenLM/qwen-code/pull/12422) | PR | open | fix(acp): report max_tokens instead of end_turn on unresolved output truncation |
+| QwenLM/qwen-code | [#12422](https://github.com/QwenLM/qwen-code/pull/12422) | PR | closed | fix(acp): report max_tokens instead of end_turn on unresolved output truncation |
 | LambdaLabsML/the_lab.api | [#7](https://github.com/LambdaLabsML/the_lab.api/issues/7) | issue | open | optimization/test_project: baseline fails its own accuracy gate on 3 of 7 kernels |
 | LambdaLabsML/the_lab.api | [#6](https://github.com/LambdaLabsML/the_lab.api/pull/6) | PR | closed | fix(dashboard): install node dependencies before building |
 | LambdaLabsML/the_lab.api | [#5](https://github.com/LambdaLabsML/the_lab.api/pull/5) | PR | closed | fix(mcp): resolve the API port from runtime.json instead of assuming 8000 |
@@ -600,7 +777,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | NangoHQ/nango | [#7539](https://github.com/NangoHQ/nango/pull/7539) | PR | closed | feat(integrations): add support for deepseek |
 | NangoHQ/nango | [#7537](https://github.com/NangoHQ/nango/pull/7537) | PR | closed | feat(integrations): add support for mistral |
 | Kong/kong | [#14999](https://github.com/Kong/kong/pull/14999) | PR | open | fix(ai-proxy): keep empty anthropic tools array |
-| NangoHQ/nango | [#7533](https://github.com/NangoHQ/nango/pull/7533) | PR | open | feat(integrations): add support for lambda-cloud |
+| NangoHQ/nango | [#7533](https://github.com/NangoHQ/nango/pull/7533) | PR | closed | feat(integrations): add support for lambda-cloud |
 | NangoHQ/nango | [#7532](https://github.com/NangoHQ/nango/pull/7532) | PR | closed | feat(integrations): add support for openrouter |
 | nanbingxyz/5ire | [#437](https://github.com/nanbingxyz/5ire/issues/437) | issue | open | Hardening: main BrowserWindow uses webSecurity:false + nodeIntegration:true (Electron security defaults) |
 | openai/openai-agents-python | [#5026](https://github.com/openai/openai-agents-python/issues/5026) | issue | closed | Skills frontmatter parser mangles multi-line descriptions (folded >, literal \|, wrapped lines) in the skill index |
@@ -610,10 +787,10 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | mixelpixx/Konnect | [#505](https://github.com/mixelpixx/Konnect/pull/505) | PR | merged | fix(platform): discover KiCad's socket from metadata, never by connecting |
 | elgorro/aiquila | [#504](https://github.com/elgorro/aiquila/pull/504) | PR | merged | fix(mcp): treat Talk's 304 Not Modified as an empty result |
 | google/adk-go | [#1543](https://github.com/google/adk-go/pull/1543) | PR | merged | feat(model/openaimodel): support image/file input via genai InlineData/FileData parts |
-| osaurus-ai/osaurus | [#2669](https://github.com/osaurus-ai/osaurus/pull/2669) | PR | open | docs: fix six relative links that resolve to files that do not exist |
+| osaurus-ai/osaurus | [#2669](https://github.com/osaurus-ai/osaurus/pull/2669) | PR | merged | docs: fix six relative links that resolve to files that do not exist |
 | areal-project/AReaL | [#1685](https://github.com/areal-project/AReaL/pull/1685) | PR | merged | docs: repoint doc links left behind by the bilingual docs split |
 | zilliztech/memsearch | [#725](https://github.com/zilliztech/memsearch/pull/725) | PR | closed | feat(plugins): make the daily memory filename collision-safe on synced directories |
-| llvm/llvm-project | [#221677](https://github.com/llvm/llvm-project/pull/221677) | PR | open | [Github] Make code-format-helper --extensions ordering deterministic |
+| llvm/llvm-project | [#221677](https://github.com/llvm/llvm-project/pull/221677) | PR | closed | [Github] Make code-format-helper --extensions ordering deterministic |
 | vansh7nvc/Abstractify | [#69](https://github.com/vansh7nvc/Abstractify/pull/69) | PR | merged | feat(export): add RIS citation exporter for Zotero and Mendeley (#10) |
 | mixelpixx/Konnect | [#442](https://github.com/mixelpixx/Konnect/pull/442) | PR | merged | fix(platform): record each server and sweep dead records at startup |
 | mixelpixx/Konnect | [#439](https://github.com/mixelpixx/Konnect/pull/439) | PR | closed | fix(drc): name what owns each DRC report item (#413) |
@@ -625,7 +802,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | bobmatnyc/claude-mpm | [#961](https://github.com/bobmatnyc/claude-mpm/pull/961) | PR | closed | docs: trusty-memory and trusty-search are cargo crates, not uv tools |
 | mixelpixx/Konnect | [#416](https://github.com/mixelpixx/Konnect/pull/416) | PR | merged | fix(placement): stop scoring connector filter caps as decoupling defects |
 | Lyellr88/marm-memory | [#185](https://github.com/Lyellr88/marm-memory/pull/185) | PR | merged | test(docker): the healthcheck could never report unhealthy (#170 item 5) |
-| google/adk-python | [#6980](https://github.com/google/adk-python/issues/6980) | issue | open | AutoTracingPlugin rebinds what getmembers() returns, not what the class holds: @staticmethod becomes an instance method, @classmethod is never traced, base methods get pinned onto subclasses |
+| google/adk-python | [#6980](https://github.com/google/adk-python/issues/6980) | issue | closed | AutoTracingPlugin rebinds what getmembers() returns, not what the class holds: @staticmethod becomes an instance method, @classmethod is never traced, base methods get pinned onto subclasses |
 | microsoft/semantic-kernel | [#14355](https://github.com/microsoft/semantic-kernel/pull/14355) | PR | open | Python: document connector extras and optional dependency compatibility |
 | Lyellr88/marm-memory | [#183](https://github.com/Lyellr88/marm-memory/pull/183) | PR | merged | ci: build the image on PRs and run the docker-marked tests (#170 item 1) |
 | purarue/google_takeout_parser | [#97](https://github.com/purarue/google_takeout_parser/issues/97) | issue | open | html activity: file_dt is taken from the file's mtime, which does not survive copying (silent 1h offset) |
@@ -633,12 +810,12 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | knowsuchagency/mcp2cli | [#107](https://github.com/knowsuchagency/mcp2cli/pull/107) | PR | closed | docs: bake example used an npm package that does not exist |
 | runesleo/x-reader | [#25](https://github.com/runesleo/x-reader/pull/25) | PR | closed | docs: point Claude Code MCP setup at the file Claude Code reads |
 | topoteretes/cognee-community | [#170](https://github.com/topoteretes/cognee-community/pull/170) | PR | closed | feat(connector): Reddit data-source connector (cognee#4811) |
-| anthropics/claude-code | [#90962](https://github.com/anthropics/claude-code/issues/90962) | issue | open | [BUG] Windows: Write tool emits .ps1 without a BOM; PowerShell 5.1 parses it as ANSI and a mojibake quote kills the script - silently when scheduled (0x80070001, no log) |
+| anthropics/claude-code | [#90962](https://github.com/anthropics/claude-code/issues/90962) | issue | open | [BUG] Windows: Write of a new .ps1 with non-ASCII text emits no BOM; PowerShell 5.1 parses it as ANSI |
 | topoteretes/cognee-community | [#166](https://github.com/topoteretes/cognee-community/pull/166) | PR | closed | feat(connector): Telegram data-source connector (cognee#4730) |
 | topoteretes/cognee-community | [#165](https://github.com/topoteretes/cognee-community/pull/165) | PR | closed | feat(connector): Obsidian vault data-source connector (cognee#4725) |
 | getzep/graphiti | [#1810](https://github.com/getzep/graphiti/pull/1810) | PR | open | feat(mcp): surface ranker, scores, and invalidated-fact counts in search results (#1645) |
 | Lyellr88/marm-memory | [#181](https://github.com/Lyellr88/marm-memory/pull/181) | PR | merged | fix(scripts): repair smoke_embedding_chunking against the v2.14.0 chunk profiles |
-| anthropics/claude-code | [#90533](https://github.com/anthropics/claude-code/issues/90533) | issue | open | Scheduled tasks: one string fireAt (written by the app's own update_scheduled_task MCP) makes loadScheduledTasksFromDisk reject the whole registry — all routines silently stop |
+| anthropics/claude-code | [#90533](https://github.com/anthropics/claude-code/issues/90533) | issue | closed | Scheduled tasks: one string fireAt (written by the app's own update_scheduled_task MCP) makes loadScheduledTasksFromDisk reject the whole registry — all routines silently stop |
 | google/adk-python | [#6941](https://github.com/google/adk-python/issues/6941) | issue | closed | Session id is normalized on write but not on read: after bfeb04c a padded id creates a session that cannot be read, deleted, or re-created (in_memory and sqlite, incl. the adk web / adk run store) |
 | punkpeye/fastmcp | [#344](https://github.com/punkpeye/fastmcp/pull/344) | PR | merged | docs(oauth): the "Cannot find module" fix suggested a broken import |
 | Lyellr88/marm-memory | [#180](https://github.com/Lyellr88/marm-memory/pull/180) | PR | merged | docs(pypi): make the PyPI README's links absolute so they resolve |
@@ -648,12 +825,12 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | mex-memory/mex | [#148](https://github.com/mex-memory/mex/pull/148) | PR | closed | fix(cli): apply the documented `mex timeline --type` filter |
 | michellzappa/headroom | [#31](https://github.com/michellzappa/headroom/issues/31) | issue | closed | v2.0.8 leaves a systematic -3.2%: partial usage snapshots under one message.id (972 files, 969 of them subagents) |
 | huggingface/trl | [#6941](https://github.com/huggingface/trl/issues/6941) | issue | closed | publish.yml cannot tell a release bump from a dev bump — the v1.12.0 upload reproduces at v1.13 |
-| anthropics/claude-code | [#89840](https://github.com/anthropics/claude-code/issues/89840) | issue | open | [Design] Scheduled tasks are stored in two places and only one is disposable — the prompts survive a wipe, the schedule does not |
+| anthropics/claude-code | [#89840](https://github.com/anthropics/claude-code/issues/89840) | issue | closed | [Design] Scheduled tasks are stored in two places and only one is disposable — the prompts survive a wipe, the schedule does not |
 | Dicklesworthstone/post_compact_reminder | [#5](https://github.com/Dicklesworthstone/post_compact_reminder/issues/5) | issue | closed | data: what the reminder can't restore - 354-compaction measurements + a composable pre-compact block |
-| netresearch/retro-skill | [#78](https://github.com/netresearch/retro-skill/issues/78) | issue | closed | idea trade: end the retro by emitting a ready /compact paste-block (measurements attached) |
+| lufox-digital/retro-skill | [#78](https://github.com/lufox-digital/retro-skill/issues/78) | issue | closed | idea trade: end the retro by emitting a ready /compact paste-block (measurements attached) |
 | anthropics/claude-code | [#89797](https://github.com/anthropics/claude-code/issues/89797) | issue | open | [DATA] Compaction customization: 354-compaction measurement set + verified inline-block workaround (canon threads are locked) |
 | langchain-ai/langgraph | [#8722](https://github.com/langchain-ai/langgraph/issues/8722) | issue | open | Conformance detector counts an override-that-raises as an implementation: SqliteSaver scores NONE (0/3) |
-| anthropics/anthropic-sdk-typescript | [#1164](https://github.com/anthropics/anthropic-sdk-typescript/issues/1164) | issue | open | BetaMessageStream: compaction_delta coerces a null content into the literal string "null", and a null encrypted_content erases the established checkpoint |
+| anthropics/anthropic-sdk-typescript | [#1164](https://github.com/anthropics/anthropic-sdk-typescript/issues/1164) | issue | closed | BetaMessageStream: compaction_delta coerces a null content into the literal string "null", and a null encrypted_content erases the established checkpoint |
 | google/adk-python | [#6887](https://github.com/google/adk-python/issues/6887) | issue | closed | InMemorySessionService.create_session() checks for a duplicate id before trimming it, so a whitespace-padded id silently overwrites an existing session instead of raising AlreadyExistsError |
 | michellzappa/headroom | [#28](https://github.com/michellzappa/headroom/issues/28) | issue | closed | Claude token history counts one assistant message once per content block (x2.12 measured on a real log tree) |
 | modelcontextprotocol/go-sdk | [#1196](https://github.com/modelcontextprotocol/go-sdk/pull/1196) | PR | merged | docs: make the protocol.md table of contents resolve |
@@ -665,7 +842,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | qualixar/superlocalmemory | [#122](https://github.com/qualixar/superlocalmemory/pull/122) | PR | closed | docs: mcp-remote bridge install names a package that does not exist on npm |
 | TeleAI-UAGI/Awesome-Agent-Memory | [#83](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory/pull/83) | PR | merged | Add claude-memory-tidy to Emerging projects (Open-Source) |
 | agno-agi/agno | [#9610](https://github.com/agno-agi/agno/issues/9610) | issue | closed | [Bug] four cookbook imports do not resolve (vertexai Claude, agno.storage GCSJsonDb) |
-| evalstate/fast-agent | [#926](https://github.com/evalstate/fast-agent/pull/926) | PR | open | fix(mcp): route listen-channel messages through the shared ping tally |
+| evalstate/fast-agent | [#926](https://github.com/evalstate/fast-agent/pull/926) | PR | closed | fix(mcp): route listen-channel messages through the shared ping tally |
 | QwenLM/qwen-code | [#9414](https://github.com/QwenLM/qwen-code/pull/9414) | PR | merged | fix(core): do not claim a question host in stream-json direct mode |
 | UKGovernmentBEIS/inspect_ai | [#4924](https://github.com/UKGovernmentBEIS/inspect_ai/issues/4924) | issue | closed | Eval-level config is written back onto the Task object and leaks into the next eval of that object |
 | AlexMili/Awesome-MCP | [#168](https://github.com/AlexMili/Awesome-MCP/pull/168) | PR | merged | Add mcp-daemon-diet to Tools |
@@ -685,7 +862,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | agno-agi/agno | [#9570](https://github.com/agno-agi/agno/issues/9570) | issue | open | [Bug] MCPTools(cache_results=True) never hits the cache and leaves one file per call that nothing removes |
 | hesreallyhim/awesome-claude-code | [#2526](https://github.com/hesreallyhim/awesome-claude-code/issues/2526) | issue | open | [Resource]: Second Brain Starter Kit |
 | BytePioneer-AI/codex-host | [#17](https://github.com/BytePioneer-AI/codex-host/issues/17) | issue | closed | README claims MIT but there is no LICENSE file / README 声称 MIT，但仓库没有 LICENSE 文件 |
-| VoltAgent/awesome-agent-skills | [#896](https://github.com/VoltAgent/awesome-agent-skills/pull/896) | PR | closed | Add skill: tonydzi/second-brain-skills |
+| VoltAgent/claude-code-skills | [#896](https://github.com/VoltAgent/claude-code-skills/pull/896) | PR | closed | Add skill: tonydzi/second-brain-skills |
 | evalstate/fast-agent | [#918](https://github.com/evalstate/fast-agent/issues/918) | issue | closed | Documented install (uv tool install -U fast-agent-mcp) sticks at 0.9.30: 0.10.x pins a fastmcp-slim pre-release |
 | modelcontextprotocol/go-sdk | [#1159](https://github.com/modelcontextprotocol/go-sdk/pull/1159) | PR | merged | docs: fix four dead links to the Multi Round-Trip Requests section |
 | punkpeye/fastmcp | [#325](https://github.com/punkpeye/fastmcp/pull/325) | PR | merged | fix(edge): answer JSON-mode POSTs whose requests are never answered |
@@ -700,20 +877,20 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | cristicretu/diri | [#26](https://github.com/cristicretu/diri/pull/26) | PR | merged | ci: sample the stack when the skipped tests hang on a runner (#1) |
 | pydantic/pydantic-ai | [#7352](https://github.com/pydantic/pydantic-ai/pull/7352) | PR | closed | Add the missing `cerebras` optional group to `pydantic-ai-slim` |
 | GetBindu/awesome-claude-code-and-skills | [#147](https://github.com/GetBindu/awesome-claude-code-and-skills/pull/147) | PR | closed | Add claude-memory-tidy to Memory & Context Management |
-| google/adk-go | [#1299](https://github.com/google/adk-go/pull/1299) | PR | open | fix(configurable): apply config_path containment to workflow node refs |
+| google/adk-go | [#1299](https://github.com/google/adk-go/pull/1299) | PR | merged | fix(configurable): apply config_path containment to workflow node refs |
 | microsoft/agent-framework | [#7581](https://github.com/microsoft/agent-framework/pull/7581) | PR | closed | Python: bind tool-approval responses to surfaced approval requests (#7383) |
-| Kholomyanskiy/anss-standard | [#1](https://github.com/Kholomyanskiy/anss-standard/issues/1) | issue | open | Обратная связь по ANSS от команды, которая его взяла и не раскатала (с цифрами) |
+| Kholomyanskiy/anss-standard | [#1](https://github.com/Kholomyanskiy/anss-standard/issues/1) | issue | closed | Обратная связь по ANSS от команды, которая его взяла и не раскатала (с цифрами) |
 | ant-research/awesome-mllm-guardrails | [#5](https://github.com/ant-research/awesome-mllm-guardrails/pull/5) | PR | merged | Guardrail Frameworks: add verbatim-citation-gate (deterministic, fail-closed) |
 | WangRongsheng/awesome-LLM-resources | [#183](https://github.com/WangRongsheng/awesome-LLM-resources/pull/183) | PR | closed | Evaluation: add verbatim-citation-gate (deterministic citation check) |
 | jxzhangjhu/Awesome-LLM-RAG | [#45](https://github.com/jxzhangjhu/Awesome-LLM-RAG/pull/45) | PR | merged | RAG Evaluation: add verbatim-citation-gate (deterministic pre-filter) |
 | UKGovernmentBEIS/inspect_ai | [#4769](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4769) | PR | merged | fix(scorer): decide a grader panel by strict majority, not mode |
 | pydantic/logfire | [#2197](https://github.com/pydantic/logfire/pull/2197) | PR | merged | docs: drop install extras logfire does not have |
 | modelcontextprotocol/go-sdk | [#1148](https://github.com/modelcontextprotocol/go-sdk/pull/1148) | PR | merged | docs: quick start `go get` leaves the module unbuildable |
-| openai/openai-cookbook | [#2922](https://github.com/openai/openai-cookbook/issues/2922) | issue | open | [FEATURE] Recipe: gate research/agent output on proof-of-work (0 searches, 0 citations) before consuming it |
+| openai/openai-cookbook | [#2922](https://github.com/openai/openai-cookbook/issues/2922) | issue | closed | [FEATURE] Recipe: gate research/agent output on proof-of-work (0 searches, 0 citations) before consuming it |
 | google-gemini/cookbook | [#1314](https://github.com/google-gemini/cookbook/issues/1314) | issue | closed | Example request: handling free-tier 429s so a failed call degrades to "unverified", not to a pass |
 | letta-ai/trajectory | [#40](https://github.com/letta-ai/trajectory/issues/40) | issue | open | claude-code: resumed transcripts re-emit tool calls under a `__2` id, so the duplicate never collapses under record_id dedup |
 | pydantic/pydantic-ai | [#7133](https://github.com/pydantic/pydantic-ai/issues/7133) | issue | open | `cost_limit` silently stops covering part of a run when only some responses can be priced |
-| aloth/awesome-ai-agents | [#31](https://github.com/aloth/awesome-ai-agents/issues/31) | issue | open | Add agent-leash (LEASH-8) — asking first: 2 stars, below your bar |
+| aloth/awesome-ai-agents | [#31](https://github.com/aloth/awesome-ai-agents/issues/31) | issue | closed | Add agent-leash (LEASH-8) — asking first: 2 stars, below your bar |
 | LLMSecurity/awesome-agent-skills-security | [#47](https://github.com/LLMSecurity/awesome-agent-skills-security/pull/47) | PR | closed | Benchmarks: add agent-runtime-integrity-bench (silent state-integrity violations in agent runtimes) |
 | openai/openai-agents-python | [#4173](https://github.com/openai/openai-agents-python/pull/4173) | PR | closed | fix(trimmer): preview structured tool outputs from their text parts |
 | chigwell/telegram-mcp | [#181](https://github.com/chigwell/telegram-mcp/pull/181) | PR | closed | docs: document the MCP_TRANSPORT=sse shared server (fixes the 'one instance per agent' surprise in #50) |
@@ -746,14 +923,14 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | nibzard/awesome-agentic-patterns | [#122](https://github.com/nibzard/awesome-agentic-patterns/pull/122) | PR | merged | Add: dual-rail-message-delivery |
 | microsoft/semantic-kernel | [#14199](https://github.com/microsoft/semantic-kernel/pull/14199) | PR | closed | Python: Add experimental FunctionAuthorizationFilter for auto function invocation (runtime authorization, argument-bound approvals) |
 | anthropics/claude-cookbooks | [#799](https://github.com/anthropics/claude-cookbooks/pull/799) | PR | open | fix: convert remaining broken sre_bot_slack.py links in SRE cookbook |
-| anthropics/skills | [#1479](https://github.com/anthropics/skills/pull/1479) | PR | open | Add plan-file-hygiene skill (addresses #1417) |
+| anthropics/skills | [#1479](https://github.com/anthropics/skills/pull/1479) | PR | closed | Add plan-file-hygiene skill (addresses #1417) |
 | google-gemini/cookbook | [#1296](https://github.com/google-gemini/cookbook/pull/1296) | PR | merged | Add example: check citation faithfulness in RAG |
 | openai/openai-cookbook | [#2880](https://github.com/openai/openai-cookbook/pull/2880) | PR | open | Add cookbook: check citation faithfulness in RAG with a zero-token gate |
 | mistralai/cookbook | [#376](https://github.com/mistralai/cookbook/pull/376) | PR | closed | Add citation faithfulness check notebook (RAG) |
 | cohere-ai/cohere-developer-experience | [#783](https://github.com/cohere-ai/cohere-developer-experience/pull/783) | PR | closed | Add Citation Faithfulness Check notebook (RAG cookbook) |
 | QwenLM/Qwen-Agent | [#928](https://github.com/QwenLM/Qwen-Agent/pull/928) | PR | closed | feat(examples): deterministic guard against fabricated tool results (#737) |
 | deepset-ai/haystack | [#12142](https://github.com/deepset-ai/haystack/pull/12142) | PR | closed | feat: add CitationConsistencyChecker — deterministic, zero-token RAG citation validator |
-| huggingface/cookbook | [#366](https://github.com/huggingface/cookbook/pull/366) | PR | closed | Add self-verifying search agent recipe |
+| huggingface/cookbook | [#366](https://github.com/huggingface/cookbook/pull/366) | PR | open | Add self-verifying search agent recipe |
 | google/adk-python-community | [#173](https://github.com/google/adk-python-community/pull/173) | PR | closed | feat: add AuthorityRoutingPlugin for ADVISE/EXECUTE/DEFER/STOP tool authority |
 | google/adk-python-community | [#172](https://github.com/google/adk-python-community/pull/172) | PR | closed | feat(plugins): add AuthorityRoutingPlugin (ADVISE/EXECUTE/DEFER/STOP) |
 | google/adk-python-community | [#171](https://github.com/google/adk-python-community/issues/171) | issue | open | feat(plugins): add AuthorityRoutingPlugin — pre-execution authority posture (ADVISE/EXECUTE/DEFER/STOP) |
@@ -763,7 +940,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | anthropics/claude-cookbooks | [#789](https://github.com/anthropics/claude-cookbooks/pull/789) | PR | closed | feat(evals): citation-faithfulness evals — catching hallucinated support |
 | anthropics/claude-agent-sdk-demos | [#70](https://github.com/anthropics/claude-agent-sdk-demos/pull/70) | PR | closed | Add verified-ops-agent: Python demo of propose → adversarially verify → gated apply |
 | anthropics/claude-cookbooks | [#788](https://github.com/anthropics/claude-cookbooks/pull/788) | PR | closed | Add pipeline vs barrier sub-agent composition cookbook (addresses #721) |
-| anthropics/claude-cookbooks | [#787](https://github.com/anthropics/claude-cookbooks/pull/787) | PR | open | feat(agents): add authority routing pattern (ADVISE / EXECUTE / DEFER / STOP) |
+| anthropics/claude-cookbooks | [#787](https://github.com/anthropics/claude-cookbooks/pull/787) | PR | closed | feat(agents): add authority routing pattern (ADVISE / EXECUTE / DEFER / STOP) |
 | anthropics/claude-cookbooks | [#784](https://github.com/anthropics/claude-cookbooks/pull/784) | PR | closed | feat(agents): add multi-agent consensus & verification pattern |
 | anthropics/claude-cookbooks | [#778](https://github.com/anthropics/claude-cookbooks/pull/778) | PR | closed | feat(patterns/agents): coordinating agents that don't share memory (message-bus consensus + liveness) |
 | anthropics/claude-code | [#74055](https://github.com/anthropics/claude-code/issues/74055) | issue | closed | [BUG] Scheduler catch-up storm on restart: re-fires daily tasks and runs enabled:false tasks (ghost fires, lastRunAt not updated) |
@@ -772,14 +949,208 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 
 | Repository | # | Title |
 |---|---|---|
+| google/adk-go | [#3110](https://github.com/google/adk-go/pull/3110) | fix(model): send nullable as a JSON Schema null |
+| doobidoo/mcp-memory-service | [#2327](https://github.com/doobidoo/mcp-memory-service/pull/2327) | fix: macOS installer import of service_utils |
+| QwenLM/qwen-code | [#21833](https://github.com/QwenLM/qwen-code/pull/21833) | test(managed-agent): pin 32MiB compaction candidate reassembly cap |
+| doobidoo/mcp-memory-service | [#2309](https://github.com/doobidoo/mcp-memory-service/pull/2309) | feat(graph): record evidence on fixes edges and mark remedies in memory_explore |
+| mixelpixx/KiCAD-MCP-Server | [#716](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/716) | fix(ipc): set text size and stroke in add_text |
+| NousResearch/hermes-agent | [#173578](https://github.com/NousResearch/hermes-agent/issues/173578) | [Bug] Cron jitter can skip nine five-minute runs when grace_minutes overrides the cadence bound |
+| anthropics/claude-code | [#118930](https://github.com/anthropics/claude-code/issues/118930) | Subagents: add a cache breakpoint after the CLAUDE.md / memory block so parallel workers can share it |
+| shuxiachai/academic-commercialization-agent | [#1152](https://github.com/shuxiachai/academic-commercialization-agent/issues/1152) | Search titles and abstracts, not full text, when asking OpenAlex for a topic's most-cited papers |
+| anthropics/claude-code | [#118805](https://github.com/anthropics/claude-code/issues/118805) | Claude loses standing instructions in long sessions |
+| cristicretu/diri | [#1514](https://github.com/cristicretu/diri/pull/1514) | Odin: an agent can steer its child's running turn |
+| anthropics/claude-agent-sdk-python | [#1682](https://github.com/anthropics/claude-agent-sdk-python/pull/1682) | fix: pass through JSON Schema tool dicts that omit "properties" |
+| browser-use/browser-use | [#6723](https://github.com/browser-use/browser-use/issues/6723) | Glob pattern matching in allowed_domains crosses domain-label boundaries |
+| browser-use/browser-use | [#6722](https://github.com/browser-use/browser-use/issues/6722) | Full-URL allowed_domains patterns matched by unbounded string prefix |
+| anthropics/anthropic-sdk-python | [#2165](https://github.com/anthropics/anthropic-sdk-python/pull/2165) | fix(parse): handle prefixItems and boolean items in transform_schema |
+| anthropics/claude-agent-sdk-python | [#1673](https://github.com/anthropics/claude-agent-sdk-python/pull/1673) | fix(sessions): pick JSON string fields by position, not spacing |
+| volcengine/OpenViking | [#9521](https://github.com/volcengine/OpenViking/pull/9521) | fix(plugins): distinguish empty recall after retrieval errors from a clean miss |
+| eugeniughelbur/obsidian-second-brain | [#485](https://github.com/eugeniughelbur/obsidian-second-brain/pull/485) | Honor CLAUDE_CONFIG_DIR in the skill installer and the Cursor hooks script |
+| lancedb/lancedb | [#6026](https://github.com/lancedb/lancedb/issues/6026) | Rust RRFReranker accepts invalid k values and returns meaningless scores |
+| browser-use/browser-use | [#6709](https://github.com/browser-use/browser-use/issues/6709) | Bug: Cost estimation incorrectly falls back to the requested model's price for a different model sharing the same prefix |
+| openai/openai-agents-python | [#6760](https://github.com/openai/openai-agents-python/issues/6760) | Responses streaming loses final output and usage when a transport read fails after response.completed |
+| doobidoo/mcp-memory-service | [#2255](https://github.com/doobidoo/mcp-memory-service/pull/2255) | fix(ingestion): keep short sections and ignore headers inside code fences |
+| anthropics/claude-code | [#117390](https://github.com/anthropics/claude-code/issues/117390) | Claude cannot report the user's token usage or credit balance, despite a standing request to do so after every task |
+| anthropics/claude-agent-sdk-python | [#1651](https://github.com/anthropics/claude-agent-sdk-python/pull/1651) | fix(transport): handle invalid UTF-8 bytes in CLI stderr/stdout without blocking |
+| mistralai/mistral-vibe | [#1893](https://github.com/mistralai/mistral-vibe/issues/1893) | bug: "Session is already open" has no safe recovery — reclaim stale leases automatically, name the holder in the error, and add a force/unlock option |
+| openai/openai-agents-python | [#6735](https://github.com/openai/openai-agents-python/issues/6735) | Feature: per-call tool execution records on run results (did the tool run, and how did it end?) |
+| anthropics/claude-code | [#116934](https://github.com/anthropics/claude-code/issues/116934) | [BUG] Since VS Code extension 2.1.346, tool results (Bash) are 3–7× larger and context grows ~2.4× faster per call; rolling back to 2.1.339 restores normal behaviour |
+| QwenLM/qwen-code | [#20072](https://github.com/QwenLM/qwen-code/pull/20072) | perf(managed-agent): renew a Hosted activation with one head write |
+| Jason-Vaughan/TangleClaw | [#3700](https://github.com/Jason-Vaughan/TangleClaw/issues/3700) | feat(memory): Cross-session FTS5 + lineage-graph history search (`tc history search`), primer awareness & Antigravity/Grok transcript adapters |
+| eugeniughelbur/obsidian-second-brain | [#472](https://github.com/eugeniughelbur/obsidian-second-brain/pull/472) | Keep text above the first dated header when migrating log.md |
+| eugeniughelbur/obsidian-second-brain | [#469](https://github.com/eugeniughelbur/obsidian-second-brain/issues/469) | [Feature] Read `index.md` first only while it is small; in a large vault, search first and read the one section needed |
+| QwenLM/qwen-code | [#19919](https://github.com/QwenLM/qwen-code/issues/19919) | bug(serve): http-bridge restore-settlement quarantine has no drain deadline — permanently blocks new session create/load/resume until daemon restart |
+| oraios/serena | [#2344](https://github.com/oraios/serena/issues/2344) | `serena-hooks activate` tells the agent to call `activate_project`, which single-project mode removes |
+| openclaw/openclaw | [#217966](https://github.com/openclaw/openclaw/issues/217966) | `security audit` assumes an unset `gateway.bind` is loopback inside containers, where the Gateway binds 0.0.0.0 |
+| BerriAI/litellm | [#57882](https://github.com/BerriAI/litellm/issues/57882) | [Bug]: MCP OAuth with n8n fails when automatically requesting all advertised scopes — Incorrect padding / Authentication incomplete |
+| anthropics/claude-code | [#116109](https://github.com/anthropics/claude-code/issues/116109) | Auto-compact near 400K on 1M models (2.1.334) made long multi-day sessions noticeably worse |
+| eugeniughelbur/obsidian-second-brain | [#459](https://github.com/eugeniughelbur/obsidian-second-brain/pull/459) | fix(mcp): merge a frontmatter block in save_note content instead of writing a second |
+| google/adk-go | [#2899](https://github.com/google/adk-go/pull/2899) | fix(agenttool): allow concurrent artifact saves |
+| UKGovernmentBEIS/inspect_ai | [#7237](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7237) | fix: krippendorff_alpha() no longer fails an eval with epochs or treats distinct string labels as equal |
+| anthropics/claude-agent-sdk-python | [#1611](https://github.com/anthropics/claude-agent-sdk-python/pull/1611) | fix(sessions): start appended metadata on its own line when the transcript has no trailing newline |
+| doobidoo/mcp-memory-service | [#2219](https://github.com/doobidoo/mcp-memory-service/issues/2219) | [Bug]: Dashboard navigation icons disappear when translations are applied |
+| codemie-ai/codemie-code | [#978](https://github.com/codemie-ai/codemie-code/pull/978) | fix(analytics): keep sessions across a destination move or daemon restart, skip Cowork while off |
+| doobidoo/mcp-memory-service | [#2215](https://github.com/doobidoo/mcp-memory-service/pull/2215) | fix(mcp): set CallToolResult.isError=True on unknown tool call |
+| anthropics/claude-agent-sdk-python | [#1593](https://github.com/anthropics/claude-agent-sdk-python/pull/1593) | fix(session_resume): redact hybridOauth refresh token and drop chatHistoryOauth on store-backed resume |
+| doobidoo/mcp-memory-service | [#2200](https://github.com/doobidoo/mcp-memory-service/pull/2200) | fix(hooks): route search helpers through MemoryClient (#2198) |
+| QwenLM/qwen-code | [#19129](https://github.com/QwenLM/qwen-code/issues/19129) | feat(telemetry): log the likely cause when cached input tokens drop |
+| doobidoo/mcp-memory-service | [#2195](https://github.com/doobidoo/mcp-memory-service/pull/2195) | fix(analytics): compute co-occurring tags in the top-tags report |
+| BerriAI/litellm | [#56018](https://github.com/BerriAI/litellm/pull/56018) | fix(mcp): re-initialize persistent upstream session after 404 Session not found |
+| rhesis-ai/rhesis | [#3435](https://github.com/rhesis-ai/rhesis/issues/3435) | Make RHESIS_DISABLE_CONTENT_CAPTURE apply to LangChain and decorators |
+| google/adk-python | [#8496](https://github.com/google/adk-python/issues/8496) | PreloadMemoryTool moves its block on every model call and defeats prompt caching on OpenAI (LiteLLM) |
+| oceanbase/powercontext | [#2985](https://github.com/oceanbase/powercontext/issues/2985) | bug: embedded seekdb fails on macOS ARM64 with (1210, 'Incorrect arguments to zstd_1.3.8') under pylibseekdb 1.4.1.post2 |
+| QwenLM/qwen-code | [#18968](https://github.com/QwenLM/qwen-code/pull/18968) | fix(ci): unblock the Managed MySQL gate after the unit-test repair |
+| anthropics/claude-code | [#113413](https://github.com/anthropics/claude-code/issues/113413) | 2.1.334: auto-compact default cut from ~1M to ~400K on every native-1M model. Restore the full window as the default. |
+| anima-research/agent-framework | [#1076](https://github.com/anima-research/agent-framework/pull/1076) | fix(mcpl): a server that goes while nothing waits on it is logged, not lost silently (#1042) |
+| lancedb/lancedb | [#5316](https://github.com/lancedb/lancedb/issues/5316) | bug(python): table.update can silently store NumPy durations in the wrong unit |
+| BerriAI/litellm | [#55382](https://github.com/BerriAI/litellm/pull/55382) | fix(proxy): stabilize user list pagination when sort values tie |
+| anthropics/claude-cookbooks | [#1002](https://github.com/anthropics/claude-cookbooks/pull/1002) | fix(sre): allow compose flags in run_shell_command and validate docker compose subcommands |
+| doobidoo/mcp-memory-service | [#2160](https://github.com/doobidoo/mcp-memory-service/pull/2160) | feat(sync): configurable TLS verification for delta-sync peers (#2153) |
+| browser-use/browser-use | [#6562](https://github.com/browser-use/browser-use/issues/6562) | `--mcp` ignores `headless` from config.json's browser_profile, so an MCP client on a desktop always gets a visible Chrome |
+| openai/openai-agents-python | [#6245](https://github.com/openai/openai-agents-python/issues/6245) | Sandbox memory is silently never generated when the session ID contains ":", "@" or "/" |
+| eugeniughelbur/obsidian-second-brain | [#426](https://github.com/eugeniughelbur/obsidian-second-brain/pull/426) | export_okf: quote date-like and number-like text titles in yaml_val |
+| openai/codex | [#64133](https://github.com/openai/codex/issues/64133) | Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration |
+| anthropics/claude-code | [#112404](https://github.com/anthropics/claude-code/issues/112404) | Claude silently skipped a mandatory step of a user-defined slash command workflow across multiple runs |
+| google/adk-go | [#2521](https://github.com/google/adk-go/pull/2521) | feat(memory): add a SQLite-backed memory service |
+| anthropics/claude-code | [#112366](https://github.com/anthropics/claude-code/issues/112366) | [BUG] macOS: timeouts count time the Mac was asleep (MCP idle timeout, hook timeout, Bash limits) |
+| doobidoo/mcp-memory-service | [#2129](https://github.com/doobidoo/mcp-memory-service/pull/2129) | fix: stop dashboard edits from being rejected as duplicates of the original |
+| QwenLM/qwen-code | [#18282](https://github.com/QwenLM/qwen-code/pull/18282) | fix(triage): fall back to GITHUB_TOKEN when bot PATs are absent |
+| anthropics/claude-agent-sdk-python | [#1577](https://github.com/anthropics/claude-agent-sdk-python/pull/1577) | docs: say that a deferred tool call runs at least once |
+| browser-use/browser-use | [#6524](https://github.com/browser-use/browser-use/issues/6524) | A11y snapshot: prioritize open dialog/popup elements to cut tokens and avoid truncation |
+| ChromeDevTools/chrome-devtools-mcp | [#3595](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3595) | fix(cli): enable off by default categories in CLI except PWA |
+| mistralai/mistral-vibe | [#1625](https://github.com/mistralai/mistral-vibe/issues/1625) | bug: ACP: wait does not return after its deadline and session/cancel has no effect while a background process runs |
+| anthropics/claude-agent-sdk-python | [#1576](https://github.com/anthropics/claude-agent-sdk-python/pull/1576) | fix(session): make transcript import atomic by default |
+| browser-use/browser-use | [#6513](https://github.com/browser-use/browser-use/issues/6513) | Bug: MCP _Cell output buffer grows without bound for a long-running browser_exec cell |
+| QwenLM/qwen-code | [#18139](https://github.com/QwenLM/qwen-code/pull/18139) | fix(core): preserve mandatory reasoning for inferred K3 |
+| anthropics/claude-agent-sdk-python | [#1572](https://github.com/anthropics/claude-agent-sdk-python/issues/1572) | Secure API to access and control other Claude Code sessions |
+| bytedance/deer-flow | [#8474](https://github.com/bytedance/deer-flow/pull/8474) | fix(memory): keep a sharer's restated details out of the visitor's memory |
+| anthropics/claude-code | [#111470](https://github.com/anthropics/claude-code/issues/111470) | Claude Code repeatedly reports unfinished work as done; credits spent on rework; support bot won't escalate |
+| topoteretes/cognee-community | [#694](https://github.com/topoteretes/cognee-community/pull/694) | fix(networkx): skip re-initialization when singleton adapter already exists |
+| NVIDIA/SkillSpector | [#1161](https://github.com/NVIDIA/SkillSpector/pull/1161) | fix(ingestion): keep host Git templates out of URL scans |
+| NousResearch/hermes-agent | [#158315](https://github.com/NousResearch/hermes-agent/issues/158315) | Delegated worker leaves stdio MCP servers orphaned on abnormal exit; lazy flag is bypassed by startup tool-discovery in workers |
+| zhayujie/CowAgent | [#4016](https://github.com/zhayujie/CowAgent/pull/4016) | fix(subagent): treat an explicit empty tools list as no tools |
+| alibaba/loongsuite-pilot | [#672](https://github.com/alibaba/loongsuite-pilot/issues/672) | Honor per-agent content settings in Kiro, DSH, Qoder CLI and Claude Code staging files |
+| UKGovernmentBEIS/inspect_ai | [#6678](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6678) | feat: support overridable default grader models |
+| anthropics/claude-agent-sdk-python | [#1562](https://github.com/anthropics/claude-agent-sdk-python/pull/1562) | fix(sdk-mcp): release pending request id when unsent send is cancelled |
+| bytedance/deer-flow | [#8422](https://github.com/bytedance/deer-flow/pull/8422) | fix(sharing): keep imported share history out of the importer's memory |
+| bytedance/deer-flow | [#8421](https://github.com/bytedance/deer-flow/issues/8421) | [bug] Continuing a shared conversation writes the sharer's statements into the importer's memory |
+| BerriAI/litellm | [#52962](https://github.com/BerriAI/litellm/issues/52962) | [Bug]: Viewing logs triggers /compliance/gdpr and /compliance/eu-ai-act requests resulting in 403 ModelAccessDeniedProxyException |
+| google/adk-python | [#8257](https://github.com/google/adk-python/pull/8257) | feat(sessions): store a batch of events in one transaction in DatabaseSessionService |
+| openai/openai-agents-python | [#6091](https://github.com/openai/openai-agents-python/issues/6091) | Runner.run / run_streamed with Session drops in-flight and completed sibling function_calls on cancellation |
+| QwenLM/qwen-code | [#17733](https://github.com/QwenLM/qwen-code/pull/17733) | test(web-shell): pin the goal marker double-click guard and refresh its design record |
+| openai/openai-agents-python | [#6072](https://github.com/openai/openai-agents-python/issues/6072) | Sticky always_approve discards earlier exact rejections of the same tool, so a rejected call still runs after resume |
+| anthropics/claude-agent-sdk-python | [#1547](https://github.com/anthropics/claude-agent-sdk-python/pull/1547) | fix(session-store): fix phantom sessions and the contract #4 gap that let them through |
+| basicmachines-co/basic-memory | [#2126](https://github.com/basicmachines-co/basic-memory/pull/2126) | fix(sync): preserve frontmatter when adding permalink |
+| browser-use/browser-use | [#6450](https://github.com/browser-use/browser-use/pull/6450) | capture: activate a headless browser's hidden tab without the 10 s try |
+| browser-use/browser-use | [#6449](https://github.com/browser-use/browser-use/issues/6449) | CLI: first capture_screenshot() on a headless cdp browser waits 10 s |
+| anthropics/claude-agent-sdk-python | [#1543](https://github.com/anthropics/claude-agent-sdk-python/pull/1543) | fix: reject hook entries that are not HookMatcher instead of silently dropping them |
+| browser-use/browser-use | [#6412](https://github.com/browser-use/browser-use/issues/6412) | Bug: relative browser executable paths lose their directory before launch |
+| openai/openai-agents-python | [#6025](https://github.com/openai/openai-agents-python/issues/6025) | Responses `incomplete` at max_output_tokens: billed usage is dropped from RunContextWrapper.usage and the trace (real api.openai.com case for #4901) |
+| openai/openai-agents-python | [#6007](https://github.com/openai/openai-agents-python/issues/6007) | OpenAIResponsesCompactionSession over a limited store sends a function_call_output without its function_call |
+| bytedance/deer-flow | [#8255](https://github.com/bytedance/deer-flow/issues/8255) | [bug] Plan mode cannot represent blocked or waiting work |
+| QwenLM/qwen-code | [#17255](https://github.com/QwenLM/qwen-code/pull/17255) | feat(core): slim edit output and add authorized stale recovery |
+| basicmachines-co/basic-memory | [#2116](https://github.com/basicmachines-co/basic-memory/pull/2116) | feat(core): add Voyage AI embedding and reranker providers |
+| doobidoo/mcp-memory-service | [#1998](https://github.com/doobidoo/mcp-memory-service/issues/1998) | [Bug]: get_raw_embedding always fails with "No module named 'mcp_memory_service.server.utils.debug'" |
+| doobidoo/mcp-memory-service | [#1997](https://github.com/doobidoo/mcp-memory-service/issues/1997) | [Bug]: time_expr "january 2025" ignores the year and searches the most recent January |
+| anthropics/claude-agent-sdk-python | [#1528](https://github.com/anthropics/claude-agent-sdk-python/pull/1528) | fix(transport): clear stale _exit_error on reconnect and close |
+| anthropics/claude-agent-sdk-python | [#1516](https://github.com/anthropics/claude-agent-sdk-python/issues/1516) | Failed/cancelled control requests leak `pending_control_responses` entries permanently |
+| stablyai/orca | [#42236](https://github.com/stablyai/orca/issues/42236) | Claude hook registers PermissionRequest for every tool (`*`), so any Orca approval can satisfy a user's own "ask" guard |
+| mem0ai/mem0 | [#7915](https://github.com/mem0ai/mem0/issues/7915) | hermes-plugin-mem0: fastembed (BM25 hybrid search) is unreachable from Hermes — declare it as a plugin extra |
+| cohere-ai/cohere-python | [#827](https://github.com/cohere-ai/cohere-python/pull/827) | fix(aws): keep SageMaker billed usage from the response body |
+| google/adk-python | [#8127](https://github.com/google/adk-python/issues/8127) | Event compaction accepts a truncated (MAX_TOKENS) or blocked (SAFETY) summary and replaces the conversation history with it |
+| anthropics/claude-code | [#109426](https://github.com/anthropics/claude-code/issues/109426) | [BUG] Desktop app sets PYTHONDONTWRITEBYTECODE=1, so plugin hooks and MCP servers recompile Python on every run |
+| langroid/langroid | [#1291](https://github.com/langroid/langroid/issues/1291) | Tool call cut off by max_tokens (finish_reason="length") is still executed: json_repair completes the truncated arguments |
+| Nano-Collective/nanocoder | [#2172](https://github.com/Nano-Collective/nanocoder/issues/2172) | [Bug] File edit tools write in place, so a failed write can truncate the user's source file |
+| xerrors/Yuxi | [#1156](https://github.com/xerrors/Yuxi/issues/1156) | [Bug] 文件重新入库后 chunk_id 的 -gN 后缀会变，旧评估基准的 gold_chunk_ids 对不上，召回直接归零 |
+| Get-Concord-AI/concord-mcp | [#347](https://github.com/Get-Concord-AI/concord-mcp/issues/347) | Add Kilo Code support |
+| google-gemini/gemini-cli | [#30233](https://github.com/google-gemini/gemini-cli/issues/30233) | ACP: large shell/MCP tool outputs are sent to the model untruncated, unlike the CLI |
+| QwenLM/qwen-code | [#16846](https://github.com/QwenLM/qwen-code/pull/16846) | fix(managed-agent): map the resend identity conflict to 409 and pin the projection wire shape |
+| doobidoo/mcp-memory-service | [#1935](https://github.com/doobidoo/mcp-memory-service/pull/1935) | fix(search): parse a from/to recall range as the whole window |
+| mistralai/mistral-vibe | [#1481](https://github.com/mistralai/mistral-vibe/issues/1481) | Mistral adapter never sends prompt_cache_key, so long sessions miss the prompt cache in back-to-back streaks |
+| anthropics/claude-code | [#108601](https://github.com/anthropics/claude-code/issues/108601) | Claude Code: long-running orchestrator session repeatedly acts against explicit, written, standing instructions ("oversee only", "research the standard first", "no firefighting") — across Opus 5.5 and Fable 5.1, across compactions |
+| oceanbase/powercontext | [#2560](https://github.com/oceanbase/powercontext/issues/2560) | feat(integrations): gate fork/subagent write channels at the host boundary and close the capability-matrix gap |
+| google/adk-python | [#8053](https://github.com/google/adk-python/issues/8053) | A per-agent max_llm_calls budget, in addition to the run-wide limit |
+| QwenLM/qwen-code | [#16653](https://github.com/QwenLM/qwen-code/pull/16653) | fix: enforce Read deny rules on grep and glob results |
+| doobidoo/mcp-memory-service | [#1915](https://github.com/doobidoo/mcp-memory-service/issues/1915) | Cloudflare: confine read paths and carry store through hybrid sync before get_by_hash_is_store_scoped flips |
+| emcie-co/parlant | [#871](https://github.com/emcie-co/parlant/issues/871) | [Bug] MCP tools with structured output are always reported to the model as "Tool call error" |
+| QwenLM/qwen-code | [#16540](https://github.com/QwenLM/qwen-code/pull/16540) | fix(core): decode ANSI-C words and the -c option terminator with bash's rules |
+| QwenLM/qwen-code | [#16460](https://github.com/QwenLM/qwen-code/pull/16460) | fix(serve): treat a payload-invalid start reply as a definite refusal |
+| doobidoo/mcp-memory-service | [#1883](https://github.com/doobidoo/mcp-memory-service/issues/1883) | Relationship inference: default MCP_TYPED_EDGES_ENABLED to false until typed labels are checked against content |
+| openai/openai-agents-python | [#5550](https://github.com/openai/openai-agents-python/issues/5550) | AGENTS.md is over Codex's default 32 KiB project-doc budget |
+| emcie-co/parlant | [#865](https://github.com/emcie-co/parlant/issues/865) | Gemini: is holding _cache_lock across caches.create intentional? Parallel turns queue on it |
+| doobidoo/mcp-memory-service | [#1878](https://github.com/doobidoo/mcp-memory-service/issues/1878) | Cloudflare: honor `store` in `get_by_hash` |
+| anthropics/claude-code | [#107591](https://github.com/anthropics/claude-code/issues/107591) | Model asserts parity for behaviors with no cited source |
+| eugeniughelbur/obsidian-second-brain | [#386](https://github.com/eugeniughelbur/obsidian-second-brain/issues/386) | Search falls back to lexical without a word when the embedder is slow |
+| bytedance/deer-flow | [#7884](https://github.com/bytedance/deer-flow/issues/7884) | DeerFlow Roadmap — 2.3.0 and Beyond |
+| openai/openai-agents-python | [#5507](https://github.com/openai/openai-agents-python/issues/5507) | SessionSettings(limit=N) window can start inside a reasoning response, so the Responses API rejects the turn |
+| eugeniughelbur/obsidian-second-brain | [#384](https://github.com/eugeniughelbur/obsidian-second-brain/pull/384) | Keep MCP index summaries from ending inside a wikilink |
+| oraios/serena | [#2251](https://github.com/oraios/serena/issues/2251) | serena-hooks remind blocks tool calls in Claude Code instead of only reminding |
+| basicmachines-co/basic-memory | [#2022](https://github.com/basicmachines-co/basic-memory/pull/2022) | feat(mcp): serve distributed skills over MCP (SEP-2640) |
+| anthropics/claude-code | [#106663](https://github.com/anthropics/claude-code/issues/106663) | Left arrow on an empty prompt forks a foreground session into a new session id (full transcript copy) instead of detaching |
+| anthropics/claude-agent-sdk-python | [#1465](https://github.com/anthropics/claude-agent-sdk-python/pull/1465) | fix(client): remove the resume credentials dir even when disconnect() is cancelled |
+| anthropics/claude-agent-sdk-python | [#1464](https://github.com/anthropics/claude-agent-sdk-python/pull/1464) | fix: Resuming a session whose background tasks died with the CLI emits an empty `ResultMessage` (`num_turns=0`) before t |
+| anthropics/claude-agent-sdk-python | [#1463](https://github.com/anthropics/claude-agent-sdk-python/issues/1463) | Resuming a session whose background tasks died with the CLI emits an empty `ResultMessage` (`num_turns=0`) before the new turn; `receive_response()` returns on it, and the unread turn can starve hook callbacks |
+| mistralai/mistral-vibe | [#1385](https://github.com/mistralai/mistral-vibe/issues/1385) | Config writes replace a symlinked config.toml with a regular file, silently breaking dotfiles setups |
+| NVIDIA/SkillSpector | [#959](https://github.com/NVIDIA/SkillSpector/pull/959) | SkillSpector 2.14.0 release |
+| UKGovernmentBEIS/inspect_ai | [#6208](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6208) | fix: read digits before a Chinese unit as one number |
+| zilliztech/memsearch | [#829](https://github.com/zilliztech/memsearch/pull/829) | perf: load the embedding provider only when vectors are needed |
+| openai/openai-agents-python | [#5453](https://github.com/openai/openai-agents-python/issues/5453) | Feature proposal: inherited recursion-depth budget for Agent.as_tool delegation |
+| anthropics/claude-code | [#106025](https://github.com/anthropics/claude-code/issues/106025) | [FEATURE] Per-subagent token visibility and step/context limits: 98% of a 2.4B-token multi-agent run was re-sent context |
+| UKGovernmentBEIS/inspect_ai | [#6198](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6198) | fix: don't score an earlier grade when the final verdict line can't be parsed |
+| oraios/serena | [#2234](https://github.com/oraios/serena/issues/2234) | doc: Guidance for Serena hooks alongside CodeGraph in Claude Code and Codex |
+| punkpeye/fastmcp | [#480](https://github.com/punkpeye/fastmcp/pull/480) | fix: preserve composed and referenced tool input schemas |
+| zilliztech/memsearch | [#826](https://github.com/zilliztech/memsearch/pull/826) | fix(claude-code): preserve plugin paths in hook commands |
+| eugeniughelbur/obsidian-second-brain | [#374](https://github.com/eugeniughelbur/obsidian-second-brain/issues/374) | hermes -z sessions never start a consolidation |
+| microsoft/semantic-kernel | [#14669](https://github.com/microsoft/semantic-kernel/pull/14669) | Python: Reject bytes in prompt template argument encoding |
+| AndreyBegma/Nautelle | [#1054](https://github.com/AndreyBegma/Nautelle/pull/1054) | C-436: Kill the child processes of a runner command that timed out |
+| mistralai/mistral-vibe | [#1345](https://github.com/mistralai/mistral-vibe/issues/1345) | bug: vibe-acp outlives its VS Code extension host, keeps the session lease, and blocks reload |
+| pydantic/pydantic-ai | [#11395](https://github.com/pydantic/pydantic-ai/issues/11395) | Plan: one compaction design across native and local strategies, fallback models, and `/compact` |
+| anthropics/claude-agent-sdk-python | [#1449](https://github.com/anthropics/claude-agent-sdk-python/pull/1449) | fix(client): let a busy reader drain buffered messages on disconnect |
+| QwenLM/qwen-code | [#15658](https://github.com/QwenLM/qwen-code/pull/15658) | feat(acp): connect durable team reports and session approvals [13902 B/3] |
+| openai/codex | [#57111](https://github.com/openai/codex/issues/57111) | Codex Windows App repeatedly spawns Git scans while idle, causing high CPU usage and overheating |
+| anthropics/claude-code | [#105132](https://github.com/anthropics/claude-code/issues/105132) | [Bug] Repeated 0.76–0.79M-token cache writes following automatic image-history trimming (2.1.310, Opus 5.5) |
+| mariagorskikh/open-instinct | [#50](https://github.com/mariagorskikh/open-instinct/pull/50) | Lessons from running a hundred agents: messaging, approvals, meetings, honest replies |
+| anthropics/claude-agent-sdk-python | [#1444](https://github.com/anthropics/claude-agent-sdk-python/pull/1444) | Keep stdin open after ClaudeSDKClient.connect() with a message stream |
+| anthropics/claude-code | [#104804](https://github.com/anthropics/claude-code/issues/104804) | [MODEL] Subagent deleted other subagents' mktemp dirs with a glob rm in the shared session scratchpad |
+| anthropics/anthropic-sdk-python | [#2033](https://github.com/anthropics/anthropic-sdk-python/issues/2033) | beta_tool validation errors reach the model as "Invalid arguments for function X" with no detail |
+| openai/openai-agents-python | [#5413](https://github.com/openai/openai-agents-python/issues/5413) | Approval decision transfers across runs when call ID is reused |
+| headroomlabs-ai/headroom | [#4451](https://github.com/headroomlabs-ai/headroom/pull/4451) | fix(proxy): skip memory tool injection on streamed OpenAI requests |
+| google/adk-python | [#7700](https://github.com/google/adk-python/pull/7700) | fix(environments): contain model-supplied paths to the sandbox workspace |
+| crewAIInc/crewAI | [#8447](https://github.com/crewAIInc/crewAI/pull/8447) | fix(checkpoint): isolate automatic checkpoint failures |
+| Edmonds-Commerce-Limited/claude-code-hooks-daemon | [#137](https://github.com/Edmonds-Commerce-Limited/claude-code-hooks-daemon/issues/137) | Feature: a per-call task (and memory) budget for every Bash tool command, so a runaway fork in one tool call cannot take down the Claude Code session |
+| anthropics/claude-code | [#104513](https://github.com/anthropics/claude-code/issues/104513) | Mid-turn user messages are often answered only inside thinking, so the user never sees a reply |
+| cortexkit/aft | [#750](https://github.com/cortexkit/aft/issues/750) | bash: a memory limit for shell commands (the linux_scope systemd scope sets no MemoryMax), with the kill reason in the result |
+| anthropics/claude-code | [#104312](https://github.com/anthropics/claude-code/issues/104312) | [Windows] Hook commands flash a visible console window since VS Code extension 2.1.306 |
+| google/adk-python | [#7672](https://github.com/google/adk-python/pull/7672) | fix(a2a): resolve a remote agent's card and client once across invocations |
+| BerriAI/litellm | [#47902](https://github.com/BerriAI/litellm/pull/47902) | fix(gemini): emit sibling inline_data parts for pre-Gemini 3 models (#47895) |
+| BerriAI/litellm | [#47895](https://github.com/BerriAI/litellm/issues/47895) | [Bug]: Tool results with images fail on Gemini 2.5 since v1.89.0 ("Multimodal function responses are not supported for this model") |
+| QwenLM/qwen-code | [#15126](https://github.com/QwenLM/qwen-code/pull/15126) | fix(tools): advertise image input in read_file only when the model can read images |
+| google/adk-go | [#1925](https://github.com/google/adk-go/pull/1925) | test(model/openaimodel): replay recorded OpenAI traffic like model/gemini |
+| mariagorskikh/open-instinct | [#46](https://github.com/mariagorskikh/open-instinct/pull/46) | fix(gateway): honor Maritime Retry-After for webhook forwarding |
+| anthropics/claude-agent-sdk-python | [#1419](https://github.com/anthropics/claude-agent-sdk-python/issues/1419) | Forking a compacted session leaves preserved-message references pointing to source UUIDs |
+| openai/openai-agents-python | [#5392](https://github.com/openai/openai-agents-python/issues/5392) | Invalid handoff arguments end the run, while invalid function tool arguments go back to the model |
+| google-gemini/gemini-cli | [#29822](https://github.com/google-gemini/gemini-cli/pull/29822) | fix(core): cap total_max_matches and clarify context overflow message |
+| UKGovernmentBEIS/inspect_ai | [#5929](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5929) | fix: match sample ID globs against visible IDs |
+| headroomlabs-ai/headroom | [#4260](https://github.com/headroomlabs-ai/headroom/issues/4260) | Independent measurement: Headroom with Claude Code: 12% lower cost, pass rate unchanged (preliminary) |
+| anthropics/claude-agent-sdk-python | [#1408](https://github.com/anthropics/claude-agent-sdk-python/pull/1408) | fix(query): answer a control request whose callback raised CancelledError |
 | mariagorskikh/open-instinct | [#43](https://github.com/mariagorskikh/open-instinct/pull/43) | core: repair transcripts that an older fold left with orphan tool results |
+| openai/openai-agents-python | [#5386](https://github.com/openai/openai-agents-python/issues/5386) | Streamed run keeps calling the model and tools after its only stream_events() consumer stops outside the queue wait |
+| openai/codex | [#54696](https://github.com/openai/codex/issues/54696) | [Windows Desktop 26.1013.3656] codex app-server leaks chatgpt.com TCP sockets in CLOSE_WAIT (~1,500 in 14 h, ~200-350/h) |
+| anthropics/claude-code | [#102811](https://github.com/anthropics/claude-code/issues/102811) | CLI keeps losing its login ("OAuth session expired and could not be refreshed") while Claude Desktop is used on the same Mac |
 | cohere-ai/cohere-python | [#817](https://github.com/cohere-ai/cohere-python/issues/817) | Proxy settings from HTTP_PROXY/HTTPS_PROXY env vars are no longer picked up since 7.0.6 |
+| xai-org/xai-cookbook | [#76](https://github.com/xai-org/xai-cookbook/pull/76) | ci: typecheck every TypeScript example on PRs; weekly check against the latest @xai-official/sdk |
 | VishnujanNarayanan/Job_Application_Bot | [#97](https://github.com/VishnujanNarayanan/Job_Application_Bot/issues/97) | Scraper: poll target companies' ATS job boards directly every hour |
+| anthropics/claude-code | [#102269](https://github.com/anthropics/claude-code/issues/102269) | [Bug] Overnight sleep re-writes agent cache per wake-up, drains weekly limit; ambiguous "стоять" stops agents |
+| anthropics/claude-code | [#102245](https://github.com/anthropics/claude-code/issues/102245) | [BUG] Windows: idle Claude Code session processes pin one thread at 100% CPU for hours (desktop app) |
+| BerriAI/litellm | [#46543](https://github.com/BerriAI/litellm/issues/46543) | ollama_chat streaming replaces the tool call ids Ollama sends with random UUIDs |
 | anthropics/claude-agent-sdk-python | [#1385](https://github.com/anthropics/claude-agent-sdk-python/pull/1385) | fix(query): stop a full message buffer from blocking control requests |
+| openai/codex | [#53679](https://github.com/openai/codex/issues/53679) | Windows sandbox setup fails ("setup refresh had errors") whenever the Codex desktop app is installed: runtime validation can't open cua_node\…\node_repl.exe (os error 32) |
 | mistralai/mistral-vibe | [#1243](https://github.com/mistralai/mistral-vibe/issues/1243) | bug: CLI freezes silently when storage fails during compaction (Unified Harness) |
 | anthropics/claude-agent-sdk-python | [#1378](https://github.com/anthropics/claude-agent-sdk-python/pull/1378) | Close inner generator when query() iterator is closed early |
 | zilliztech/memsearch | [#792](https://github.com/zilliztech/memsearch/pull/792) | fix(maintenance): recover stale O_EXCL lock files left by crashed holders |
+| doobidoo/mcp-memory-service | [#1506](https://github.com/doobidoo/mcp-memory-service/issues/1506) | sync: a hybrid hub does not forward delta-sync events it applies to its Cloudflare secondary |
 | anthropics/anthropic-sdk-python | [#2015](https://github.com/anthropics/anthropic-sdk-python/pull/2015) | fix(transform schema): keep draft-07 `definitions` alongside `$defs` |
+| anthropics/claude-code | [#100995](https://github.com/anthropics/claude-code/issues/100995) | claude -p answers 'Login expired' in a fresh CLAUDE_CONFIG_DIR while claude auth status reports loggedIn true |
 | google-gemini/gemini-cli | [#29704](https://github.com/google-gemini/gemini-cli/issues/29704) | Error on Antigravity responce |
 | anthropics/claude-cookbooks | [#917](https://github.com/anthropics/claude-cookbooks/pull/917) | fix(tool_use): make mock expense records reproducible |
 | BerriAI/litellm | [#45686](https://github.com/BerriAI/litellm/pull/45686) | fix(databricks): send a single plain text block as a string for non-Claude models |
@@ -789,7 +1160,9 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | QwenLM/qwen-code | [#13785](https://github.com/QwenLM/qwen-code/issues/13785) | Multi-Agent API: an agent-identity dimension on the public contract, so multi-agent execution is attributable, tree-shaped and interruptible |
 | BerriAI/litellm | [#45555](https://github.com/BerriAI/litellm/pull/45555) | fix(prometheus): preserve requested model after fallback |
 | carverauto/agentboard | [#166](https://github.com/carverauto/agentboard/issues/166) | roster: hide system/human/fixture identities, captain-gated agent retire, stale threshold that matches heartbeat cadence |
-| VMAFx/vmafx | [#2554](https://github.com/VMAFx/vmafx/issues/2554) | Community metrics script: time to first response and contribution flow (RC5) |
+| google/adk-python | [#7464](https://github.com/google/adk-python/issues/7464) | Redis session keys can collide for distinct identity tuples |
+| openai/codex | [#52099](https://github.com/openai/codex/issues/52099) | [WSL2][Codex 0.161.0] Remote Control pairing works but WebSocket returns 409 'Remote app server already online' |
+| vidiko/vmafx | [#2554](https://github.com/vidiko/vmafx/issues/2554) | Community metrics script: time to first response and contribution flow (RC5) |
 | siddhero97/LangHire | [#4](https://github.com/siddhero97/LangHire/issues/4) | Feat: Dynamic ATS-optimized resume compilation (HTML/Typst to PDF) |
 | BerriAI/litellm | [#45052](https://github.com/BerriAI/litellm/pull/45052) | fix(anthropic adapter): carry tool_result.is_error through translation |
 | bytedance/deer-flow | [#6455](https://github.com/bytedance/deer-flow/pull/6455) | fix(middleware): guard OverflowError when parsing non-finite Retry-After hints |
@@ -800,15 +1173,17 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | markng/pytest-leela | [#13](https://github.com/markng/pytest-leela/issues/13) | A setup error or collection failure the mutant didn't cause scores the mutant as killed |
 | anthropics/claude-agent-sdk-python | [#1364](https://github.com/anthropics/claude-agent-sdk-python/pull/1364) | Fail pending control requests promptly when Query closes |
 | doobidoo/mcp-memory-service | [#1467](https://github.com/doobidoo/mcp-memory-service/issues/1467) | retrieve(): should a broken storage backend raise instead of returning []? |
-| vectorize-io/hindsight | [#5284](https://github.com/vectorize-io/hindsight/pull/5284) | feat(recall): rank with the decision model when one is set up |
+| hindsightai/hindsight | [#5284](https://github.com/hindsightai/hindsight/pull/5284) | feat(recall): rank with the decision model when one is set up |
 | langroid/langroid | [#1193](https://github.com/langroid/langroid/pull/1193) | docs: pass task-termination params where they are actually read (supersedes #1191) |
 | anthropics/claude-code | [#99831](https://github.com/anthropics/claude-code/issues/99831) | [FEATURE] Desktop/Claude Code: stdio MCP servers duplicated per session (~1 GB each) and can't be started mid-session |
 | nicosuave/memex | [#238](https://github.com/nicosuave/memex/pull/238) | feat(rerank): add opt-in local cross-encoder reranking |
 | mariagorskikh/open-instinct | [#5](https://github.com/mariagorskikh/open-instinct/pull/5) | Count each Link purchase once; apply merchant lists to payment_request |
+| google/adk-python | [#7419](https://github.com/google/adk-python/pull/7419) | fix: preserve root task input across clarification turns |
 | QwenLM/qwen-code | [#13475](https://github.com/QwenLM/qwen-code/pull/13475) | fix(cli): show agent token counts of a million or more in millions |
 | liatrio-labs/claude-code-gauntlet | [#465](https://github.com/liatrio-labs/claude-code-gauntlet/issues/465) | Findings whose validation was skipped are delivered unlabelled; the skipped marker is never read |
 | PrefectHQ/fastmcp | [#5484](https://github.com/PrefectHQ/fastmcp/issues/5484) | pydantic ValidationError raised in the body of a tool turns up as "Invalid request parameters" instead of a normal error |
 | NousResearch/hermes-agent | [#133272](https://github.com/NousResearch/hermes-agent/issues/133272) | [Bug]: macOS — an unparseable LaunchAgent plist is silently skipped, so `hermes update` books a supervised dashboard as `manual-serve` and respawns it into the job's own port (exit 1) |
+| openai/codex | [#51071](https://github.com/openai/codex/issues/51071) | [macOS][Remote Control] Allow connections fails with HTTP 409 despite one ChatGPT app; internal helpers may compete for enrollment |
 | QwenLM/qwen-code | [#13442](https://github.com/QwenLM/qwen-code/pull/13442) | feat(hooks): apply PreToolUse updatedInput with full revalidation |
 | anthropics/claude-code | [#99596](https://github.com/anthropics/claude-code/issues/99596) | Scheduled task: run abandoned after first tool round-trip; tracked session id never matches the transcript |
 | QwenLM/qwen-code | [#13398](https://github.com/QwenLM/qwen-code/pull/13398) | fix(hooks): apply PreToolUse input before tool admission |
@@ -821,10 +1196,14 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | openclaw/openclaw | [#164445](https://github.com/openclaw/openclaw/pull/164445) | fix: yielded subagent runs stay pending forever when no continuation can reach them |
 | QwenLM/qwen-code | [#13315](https://github.com/QwenLM/qwen-code/pull/13315) | fix(memory): preserve complete index entries in prompts |
 | PCBZ/job-scan | [#28](https://github.com/PCBZ/job-scan/issues/28) | ATS keyword coverage per top pick |
+| defai-labs/CyberChainBench | [#8](https://github.com/defai-labs/CyberChainBench/issues/8) | Patch compilation can ignore the verified compiler version and change build settings |
+| anthropics/claude-code | [#99032](https://github.com/anthropics/claude-code/issues/99032) | VS Code extension ignores external @imports in project CLAUDE.md (terminal loads them) |
 | anthropics/claude-agent-sdk-python | [#1348](https://github.com/anthropics/claude-agent-sdk-python/pull/1348) | fix: honor Required/NotRequired in TypedDict tool schemas under postponed annotations |
 | anthropics/claude-code | [#98828](https://github.com/anthropics/claude-code/issues/98828) | [BUG] Claude Desktop (Windows, MSIX): sessions vanished from about a dozen projects at once; project folder reported as "on another computer" |
 | headroomlabs-ai/headroom | [#3914](https://github.com/headroomlabs-ai/headroom/issues/3914) | [FEATURE] Diagnose and recover Serena MCP after WSL TypeScript timeout |
 | thedandano/callback | [#118](https://github.com/thedandano/callback/issues/118) | Evaluate problem-oriented resume tailoring alongside ATS scoring |
+| ggml-org/llama.cpp | [#29814](https://github.com/ggml-org/llama.cpp/pull/29814) | metal : page-align the destination buffer in ggml_metal_get_tensor_async |
+| huggingface/smolagents | [#2873](https://github.com/huggingface/smolagents/issues/2873) | BUG: Running the same CodeAgent more than once with a remote python executor breaks |
 | BerriAI/litellm | [#43992](https://github.com/BerriAI/litellm/issues/43992) | [Feature]: OTEL v2 integration should export cache token counts as span attributes |
 | anthropics/claude-agent-sdk-python | [#1342](https://github.com/anthropics/claude-agent-sdk-python/pull/1342) | fix: don't write to the closed transport when a hook finishes after close() (#1340) |
 | omnigent-ai/omnigent | [#8667](https://github.com/omnigent-ai/omnigent/issues/8667) | [Bug] antigravity-native reports a turn complete as soon as the message is delivered, before agy finishes |
@@ -839,13 +1218,15 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | Raven-Scout/Scout | [#249](https://github.com/Raven-Scout/Scout/issues/249) | doctor crashes on an installed plist whose path contains `--`: template comment is substituted into, and ExpatError escapes the handler |
 | anthropics/claude-agent-sdk-python | [#1333](https://github.com/anthropics/claude-agent-sdk-python/pull/1333) | fix: normalize ResultMessage.errors through the existing helper |
 | career-ops-hq/career-ops | [#4579](https://github.com/career-ops-hq/career-ops/pull/4579) | feat(web): ATS keyword coverage on the report view |
+| google-gemini/gemini-cli | [#29546](https://github.com/google-gemini/gemini-cli/pull/29546) | feat(cli): support skill activation via /skill-name in non-interactive mode |
+| eugeniughelbur/obsidian-second-brain | [#324](https://github.com/eugeniughelbur/obsidian-second-brain/issues/324) | move_note: hardlink+unlink can swap file contents when vault is in a cloud-sync folder (OneDrive) |
 | coreweave/forge-agent-lens-for-claude-code | [#180](https://github.com/coreweave/forge-agent-lens-for-claude-code/pull/180) | fix(install): --source=local installs the plugin from the npm tree, not GitHub |
 | anthropics/claude-code | [#97800](https://github.com/anthropics/claude-code/issues/97800) | [feedback] shared-model-judges: Two same-model judge seats produced largely disjoint findings (a strength) but shared one model-level bias (FB |
 | anthropics/claude-code | [#97775](https://github.com/anthropics/claude-code/issues/97775) | [feedback] Model: timestamps get invented from elapsed work; compaction summaries carry them forward as facts |
 | NVIDIA/SkillSpector | [#652](https://github.com/NVIDIA/SkillSpector/issues/652) | Prohibitive/defensive language is flagged as the violation itself (negation-blindness in P6, AS3, RA2, EA2) |
 | prPMDev/jd-intel | [#87](https://github.com/prPMDev/jd-intel/issues/87) | One company, N boards: registry, routing, detect_ats and the weekly pipeline assume one board per company (design and tracking issue) |
 | dereksantos/cortex | [#128](https://github.com/dereksantos/cortex/issues/128) | Fact-based completion: harness-computed receipts and per-item checklist accounting instead of self-reported success |
-| BerriAI/litellm | [#43501](https://github.com/BerriAI/litellm/pull/43501) | fix(streaming): reject incomplete generic chunks |
+| BerriAI/litellm | [#43501](https://github.com/BerriAI/litellm/pull/43501) | fix(streaming): read missing generic chunk fields with defaults |
 | BerriAI/litellm | [#43499](https://github.com/BerriAI/litellm/pull/43499) | fix(streaming): reject partial generic chunks missing required fields |
 | BerriAI/litellm | [#43487](https://github.com/BerriAI/litellm/issues/43487) | [Bug]: A partial generic streaming chunk is accepted and then raises KeyError |
 | cognicore-dev/cognicore-env | [#136](https://github.com/cognicore-dev/cognicore-env/pull/136) | test(mem0-bridge): verifier-defeat vector — reachability firing test + tripwire |
@@ -859,6 +1240,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | NousResearch/hermes-agent | [#123147](https://github.com/NousResearch/hermes-agent/pull/123147) | feat(skills): add skills.index_descriptions knob (full \| names_only) |
 | anthropics/claude-code | [#97270](https://github.com/anthropics/claude-code/issues/97270) | [BUG] Windows: sessions disappear from VS Code Session history, cwd recorded as both c:\ and C:\ in one transcript |
 | rysweet/amplihack-rs | [#1498](https://github.com/rysweet/amplihack-rs/issues/1498) | quality-loop requests --json fields gh rejects (authorAssociation, baseRepositoryOwner) |
+| anthropics/claude-code | [#97117](https://github.com/anthropics/claude-code/issues/97117) | Opus 5.5: Severe scope creep and task focus regression compared to Opus 4.6 |
 | zilliztech/memsearch | [#768](https://github.com/zilliztech/memsearch/issues/768) | compact summaries have no time heading, so same-day compactions can't be told apart |
 | codewhale-hq/Codewhale | [#6573](https://github.com/codewhale-hq/Codewhale/issues/6573) | Bug: Multiple TUI Sessions Contend on Subagents Store → CPU Spin-loop |
 | openamer/openamer | [#98](https://github.com/openamer/openamer/issues/98) | Security: A2A Mesh Replay Protection |
@@ -866,8 +1248,10 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | defangdevs/agent-box | [#734](https://github.com/defangdevs/agent-box/issues/734) | A hook session removes itself after a FAILED handoff, so the event is dropped silently |
 | pydantic/pydantic-ai | [#8704](https://github.com/pydantic/pydantic-ai/issues/8704) | Provider responses with no usage object are recorded as zero tokens, not unknown |
 | infagent/merl | [#102](https://github.com/infagent/merl/issues/102) | Gate: prove two heterogeneous agents coordinate through accepted state |
+| anthropics/claude-code | [#96476](https://github.com/anthropics/claude-code/issues/96476) | [Windows] Hook timeout kills only the Git Bash launcher; an orphaned grandchild keeps the stdout pipe open and the session hangs mid-turn indefinitely |
 | Growth-Circle/cadis | [#3218](https://github.com/Growth-Circle/cadis/issues/3218) | fix(cli): global flags after subcommand silently ignored |
 | anthropics/claude-code | [#96299](https://github.com/anthropics/claude-code/issues/96299) | Windows: claude.exe session processes accumulate and are never terminated, causing high RAM/disk usage over a work day |
+| hermes-labs-ai/fidelis | [#61](https://github.com/hermes-labs-ai/fidelis/issues/61) | Measure grounded answer quality through local MCP recall |
 | kirodotdev/KiroCrew | [#13012](https://github.com/kirodotdev/KiroCrew/issues/13012) | Reasoning-only agent types accept write tasks and self-report success; synthesis prompt presumes success with no disk verification |
 | carlosboeing/agentic-toolkit | [#1](https://github.com/carlosboeing/agentic-toolkit/issues/1) | Distinguish skipped Mermaid validation from successful validation |
 | JeltzProstetnic/agent-fleet | [#12](https://github.com/JeltzProstetnic/agent-fleet/issues/12) | SessionStart additionalContext payload silently fails to reach the model (6 occurrences); hook verified healthy, delivery fails |
@@ -879,6 +1263,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 [Content truncated due to length] |
 | anomalyco/opencode | [#50363](https://github.com/anomalyco/opencode/issues/50363) | mcp: orphaned local MCP server processes accumulate after sessions end |
 | anthropics/claude-code | [#95833](https://github.com/anthropics/claude-code/issues/95833) | [BUG] PreToolUse hooks (Bash/PowerShell matchers) never fire in Claude Desktop app "Code" tab, even after full re-login |
+| anthropics/claude-code | [#95821](https://github.com/anthropics/claude-code/issues/95821) | [BUG] Failed stdio MCP server retries leak orphaned processes indefinitely during a long-running session (macOS) |
 | BerriAI/litellm | [#42210](https://github.com/BerriAI/litellm/pull/42210) | fix(anthropic): scope OAuth token forwarding to official Anthropic API hosts (#42172) |
 | code-yeongyu/oh-my-openagent | [#8579](https://github.com/code-yeongyu/oh-my-openagent/issues/8579) | spawn admission reply lost -> parent reports start_failed while host creates the session -> duplicate child on retry |
 | pydantic/pydantic-ai | [#8565](https://github.com/pydantic/pydantic-ai/pull/8565) | Allow list-form `tool_choice` to name output tools, and accept static lists that include one |
@@ -887,7 +1272,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | bytedance/deer-flow | [#5624](https://github.com/bytedance/deer-flow/issues/5624) | # RFC: TypeSafe (Jev) Integration for Pre-Execution Tool Risk Gating |
 | agno-agi/agno | [#10366](https://github.com/agno-agi/agno/issues/10366) | `Agent(retries=N)` re-executes tool calls that already succeeded |
 | anthropics/claude-agent-sdk-python | [#1276](https://github.com/anthropics/claude-agent-sdk-python/pull/1276) | fix: parse image content blocks instead of silently dropping them |
-| rmems/writ | [#198](https://github.com/rmems/writ/pull/198) | feat(coord): same-host claim, overlap, and handoff contract |
+| rmems/porukka | [#198](https://github.com/rmems/porukka/pull/198) | feat(coord): same-host claim, overlap, and handoff contract |
 | langchain-ai/langgraph | [#9006](https://github.com/langchain-ai/langgraph/issues/9006) | Checkpoint resume after tool timeout: resume vs full restart (where the failure lives) |
 | anthropics/claude-code | [#95582](https://github.com/anthropics/claude-code/issues/95582) | Skill catalog descriptions intermittently missing from system prompt (frontmatter on disk is correct) |
 | run-llama/llama_index | [#23144](https://github.com/run-llama/llama_index/issues/23144) | [Bug]: Memory silently evicts the system message from chat history once the token limit is reached |
@@ -896,7 +1281,6 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | anthropics/claude-code | [#95475](https://github.com/anthropics/claude-code/issues/95475) | [Feature Request] Implement confidence calibration and evidence tracking for root-cause analysis in coding workflows |
 | run-llama/llama_index | [#23122](https://github.com/run-llama/llama_index/issues/23122) | Integration proposal: memory store with verified transfer — export/import sealed memory bundles |
 | google/adk-python | [#7175](https://github.com/google/adk-python/pull/7175) | feat(memory): add session and user memory deletion APIs |
-| ozShpigel/nextrole | [#96](https://github.com/ozShpigel/nextrole/issues/96) | ATS boards would add ~4x the Israel engineering roles LinkedIn finds — measured, but token resolution blocks a real number |
 | anthropics/claude-code | [#95313](https://github.com/anthropics/claude-code/issues/95313) | [FEATURE] Request: Require user confirmation before spawning expensive agents |
 | mrveiss/AutoBot-AI | [#16962](https://github.com/mrveiss/AutoBot-AI/issues/16962) | security(agents): authenticate agent-bus messages — a per-agent key issued at registration, HMAC on every message |
 | nicosuave/memex | [#201](https://github.com/nicosuave/memex/issues/201) | [enhancement] standardizing compaction for sessions |
@@ -914,6 +1298,8 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | anthropics/claude-code | [#94563](https://github.com/anthropics/claude-code/issues/94563) | Scheduled task sessions hang indefinitely (isRunning stuck true, zero progress, no error) - two confirmed triggers fixed, hang persists |
 | anthropics/claude-code | [#94527](https://github.com/anthropics/claude-code/issues/94527) | [BUG] Most custom groups are no longer visible in the sidebar |
 | anthropics/claude-code | [#94516](https://github.com/anthropics/claude-code/issues/94516) | Plugin marketplace refresh can install unmerged or stale content without any signal |
+| anthropics/claude-code | [#94478](https://github.com/anthropics/claude-code/issues/94478) | Desktop app spawns ~17 git processes per second continuously (Windows), amplifying a kernel pool leak into ~6 GB/day |
+| QwenLM/qwen-code | [#11945](https://github.com/QwenLM/qwen-code/issues/11945) | MCP Apps: Amplitude chart UI rejected by fixed 1 MiB HTML limit and 10s resource timeout |
 | UKGovernmentBEIS/inspect_ai | [#5413](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5413) | Tag empty completions with reason=no_response across the text scorers |
 | OWASP/www-project-agentic-skills-top-10 | [#81](https://github.com/OWASP/www-project-agentic-skills-top-10/issues/81) | AST01/AST02/AST04/AST07/AST09/AST10: Cryptographic agent identity, JCS-Ed25519 signing, and DNSSEC domain binding for skill provenance |
 | openai/openai-agents-python | [#5025](https://github.com/openai/openai-agents-python/issues/5025) | Support skills for Agent and not just for SandboxAgent |
@@ -923,9 +1309,12 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | openai/codex | [#45408](https://github.com/openai/codex/issues/45408) | Astra unavailable in Codex 0.154.0 although it works in ChatGPT |
 | anthropics/claude-agent-sdk-python | [#1262](https://github.com/anthropics/claude-agent-sdk-python/pull/1262) | fix: isolate in-memory session store snapshots |
 | langchain-ai/langgraph | [#8919](https://github.com/langchain-ai/langgraph/issues/8919) | checkpoint-conformance suite has no operator-form filter coverage, letting backend divergences through |
+| anthropics/claude-code | [#94177](https://github.com/anthropics/claude-code/issues/94177) | Prompt-cache forensics from 30 real sessions: 68% of cache writes come from 36 events (TTL expiry, microcompact, resume) — with paper-backed mitigations |
 | openai/codex | [#45306](https://github.com/openai/codex/issues/45306) | Codex incorrectly reports an MCP workflow as impossible without checking composable tools |
 | anthropics/claude-agent-sdk-python | [#1261](https://github.com/anthropics/claude-agent-sdk-python/pull/1261) | fix(transport): keep reading stderr until the CLI exits on close |
+| anthropics/claude-code | [#94041](https://github.com/anthropics/claude-code/issues/94041) | Native /goal Stop hook re-fires indefinitely with no way to acknowledge a hold |
 | anthropics/claude-code | [#94013](https://github.com/anthropics/claude-code/issues/94013) | Background subagents have no token, turn or time cap: three research agents consumed 1.7M tokens with no approval or visible cost |
+| agno-agi/agno | [#10152](https://github.com/agno-agi/agno/pull/10152) | [feat] allow knowledge search errors to propagate |
 | anthropics/claude-code | [#94004](https://github.com/anthropics/claude-code/issues/94004) | [BUG] Permission "Allow" prompt appeared during an unattended Cloud Routine run |
 | browser-use/browser-use | [#5786](https://github.com/browser-use/browser-use/pull/5786) | fix(history): preserve usage stats during save_to_file and model_dump (#5767) |
 | anthropics/claude-agent-sdk-python | [#1260](https://github.com/anthropics/claude-agent-sdk-python/pull/1260) | Add env parameter to session listing and mutation helpers |
@@ -946,7 +1335,7 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | anthropics/claude-code | [#93324](https://github.com/anthropics/claude-code/issues/93324) | [Bug] Terminal UI displays incorrect model name when subagents launch or switch models |
 | browser-use/browser-use | [#5768](https://github.com/browser-use/browser-use/pull/5768) | fix(agent): preserve token usage in AgentHistoryList save/load round-trip |
 | browser-use/browser-use | [#5767](https://github.com/browser-use/browser-use/issues/5767) | AgentHistoryList.save_to_file/load_from_file silently drops token usage |
-| anthropics/claude-code | [#93260](https://github.com/anthropics/claude-code/issues/93260) | Projects: concurrent sessions silently clobber each other's project_write — three losses on one doc in ninety minutes |
+| anthropics/claude-code | [#93260](https://github.com/anthropics/claude-code/issues/93260) | Closed by author |
 | anthropics/claude-code | [#93231](https://github.com/anthropics/claude-code/issues/93231) | Session exit on VS Code window close never releases its git worktree lock; `locked` keeps naming the dead PID and no later session reaps it |
 | UKGovernmentBEIS/inspect_ai | [#5329](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5329) | fix: stray angle brackets and viewer leakage from double-wrapped content-internal tags |
 | agno-agi/agno | [#10088](https://github.com/agno-agi/agno/pull/10088) | fix: exclude the run being continued from its own history in background+stream continues |
@@ -961,218 +1350,32 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | anthropics/claude-code | [#92998](https://github.com/anthropics/claude-code/issues/92998) | Auto-memory: MEMORY.md overflow silently discards the NEWEST entries, so corrections are lost while the text they correct stays loaded |
 | anthropics/claude-code | [#92953](https://github.com/anthropics/claude-code/issues/92953) | [Feature Request] Implement agent spawn validation to reduce unnecessary token usage |
 | openai/codex | [#43855](https://github.com/openai/codex/issues/43855) | Codex stops after compaction |
-| anthropics/claude-code | [#92845](https://github.com/anthropics/claude-code/issues/92845) | Asserts causal explanations without verifying; treats silently-failed commands as evidence of absence |
-| anthropics/claude-code | [#92825](https://github.com/anthropics/claude-code/issues/92825) | [BUG] Claude Code Desktop: session transcripts silently become permanently unavailable (cliSessionId nulled, no local recovery path) — follow-up to  anthropics/claude-code#79044 |
-| get-bb/bb | [#3238](https://github.com/get-bb/bb/issues/3238) | bb skill list ignores symlinked skills (root symlink and per-skill symlink both invisible, no warning) |
-| langchain-ai/langgraph | [#8850](https://github.com/langchain-ai/langgraph/issues/8850) | Root Makefile aggregate targets can report success after a child command fails |
 | anthropics/anthropic-sdk-python | [#1922](https://github.com/anthropics/anthropic-sdk-python/pull/1922) | fix(streaming): wrap mid-stream transport errors as APITimeoutError/APIConnectionError |
-| openai/codex | [#43701](https://github.com/openai/codex/issues/43701) | [VS Code] Clarify delivery of Astra catalog fix #42874: latest stable bundles CLI 0.153.0 and cannot self-update |
 | mistralai/mistral-vibe | [#1065](https://github.com/mistralai/mistral-vibe/pull/1065) | fix(app_server): increase connector tool limit to 1000 (#1056) |
-| mixelpixx/Konnect | [#498](https://github.com/mixelpixx/Konnect/issues/498) | IPC socket auto-detection wedges KiCad's API server on Linux (no reply to any client until restart) |
-| martymcenroe/AssemblyZero | [#3175](https://github.com/martymcenroe/AssemblyZero/issues/3175) | three fleet tools discover targets by code search and none reads incomplete_results, GitHub's own flag saying the answer is partial |
-| anthropics/claude-code | [#92753](https://github.com/anthropics/claude-code/issues/92753) | Scheduled-task sessions intermittently freeze permanently on first/second tool call, never releasing their concurrency slot |
 | mixelpixx/Konnect | [#481](https://github.com/mixelpixx/Konnect/pull/481) | fix(drc): name what owns each DRC report item |
 | google/adk-python | [#7044](https://github.com/google/adk-python/pull/7044) | fix(plugins): wrap class descriptors from __dict__ |
 | anthropics/anthropic-sdk-python | [#1921](https://github.com/anthropics/anthropic-sdk-python/pull/1921) | fix(streaming): raise the exception class matching an in-stream error's type |
-| grammy-jiang/socratic-method | [#33](https://github.com/grammy-jiang/socratic-method/issues/33) | setup codex default (per-file symlinks) is invisible to Codex: its skill walk skips file symlinks (upstream openai/codex#31592) |
-| anthropics/claude-code | [#92621](https://github.com/anthropics/claude-code/issues/92621) | Enable the built-in ccd_sidebar MCP tools (move_sessions, set_pinned, create_group) for my account |
 | anthropics/claude-agent-sdk-python | [#1250](https://github.com/anthropics/claude-agent-sdk-python/pull/1250) | fix: forward strict tool-use flag through tools/list for SDK MCP servers |
-| anthropics/claude-code | [#92583](https://github.com/anthropics/claude-code/issues/92583) | Windows: Bash tool commands auto-backgrounded on timeout are never cleaned up when the session ends, allowing orphaned processes to leak OS handles/kernel pool for days |
 | UKGovernmentBEIS/inspect_ai | [#5266](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5266) | fix(scorer): normalize symbol assumptions before math() equivalence |
-| anthropics/claude-code | [#92563](https://github.com/anthropics/claude-code/issues/92563) | Completed background-task notification is appended to the session but never triggers an assistant turn; session idles until user input |
-| anthropics/claude-plugins-official | [#5905](https://github.com/anthropics/claude-plugins-official/issues/5905) | telegram v0.0.7: `claude mcp list` health-check probe SIGTERMs the active session's Telegram MCP server ("replacing stale poller") |
-| anomalyco/opencode | [#47652](https://github.com/anomalyco/opencode/issues/47652) | Sessions disappear from the /sessions list after a local .git repo in the session's working directory is removed |
-| techjarves/Mobile-Harness | [#10](https://github.com/techjarves/Mobile-Harness/issues/10) | BUG - Selecting Claude Subscription in the AI connections does nothing. |
-| anthropics/claude-code | [#92505](https://github.com/anthropics/claude-code/issues/92505) | Model reports work as completed that it did not do, at a volume that defeats verification |
 | openai/openai-agents-python | [#4890](https://github.com/openai/openai-agents-python/pull/4890) | fix: keep the file when apply_patch does a case-only rename |
-| anthropics/claude-code | [#92485](https://github.com/anthropics/claude-code/issues/92485) | [Bug] Token usage spike unexplained during idle session |
-| openai/openai-agents-python | [#4889](https://github.com/openai/openai-agents-python/issues/4889) | [Sandbox] apply_patch update_file with a case-only move_to deletes the file on a case-insensitive filesystem |
-| google/adk-python | [#7030](https://github.com/google/adk-python/issues/7030) | Artifact services (in_memory, file, GCS) key storage on raw session_id — padded id creates a session it cannot reach |
-| anthropics/claude-code | [#92452](https://github.com/anthropics/claude-code/issues/92452) | Dispatch start_code_task rejects second session in same non-git directory since 2.1.258 (regression from 2.1.247) |
-| anthropics/claude-code | [#92429](https://github.com/anthropics/claude-code/issues/92429) | Scheduled task marks itself as completed (lastRunAt/nextRunAt advance) without actually running |
 | xai-org/xai-sdk-python | [#207](https://github.com/xai-org/xai-sdk-python/pull/207) | fix: use monotonic clock in PollTimer to survive wall-clock jumps |
 | monk-io/monk-plugin | [#496](https://github.com/monk-io/monk-plugin/pull/496) | fix(windows): write mcp_config.json as UTF-8 without BOM on Windows PowerShell 5.1 (#367) |
 | UKGovernmentBEIS/inspect_ai | [#5261](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5261) | Fix math() scoring a symbolic answer differently depending on target notation |
-| anthropics/claude-code | [#92409](https://github.com/anthropics/claude-code/issues/92409) | SendMessage tool missing in desktop Code tab session while ListAgents shows peers (2.1.258, Windows) |
-| anthropics/anthropic-sdk-python | [#1915](https://github.com/anthropics/anthropic-sdk-python/issues/1915) | Three symlink tests in test_agent_toolset.py are missing the needs_symlinks marker |
-| BerriAI/litellm | [#39979](https://github.com/BerriAI/litellm/issues/39979) | [Bug]: Request Logs date-range filter interprets the picker's local times as UTC — non-UTC users get silently shifted windows |
 | anthropics/anthropic-sdk-python | [#1914](https://github.com/anthropics/anthropic-sdk-python/pull/1914) | fix(memory): require a separator after the /memories prefix |
-| pyranthus-hq/mora | [#515](https://github.com/pyranthus-hq/mora/issues/515) | Acceptance: prove bounded Gmail incremental sync after the v0.15.1 cursor fixes |
-| anthropics/claude-code | [#92264](https://github.com/anthropics/claude-code/issues/92264) | Idle background session stops advancing while async subagents are in flight, and resumes only when the operator opens it |
-| anthropics/claude-code | [#92235](https://github.com/anthropics/claude-code/issues/92235) | Mobile client creates a duplicate session on every reconnect to a remote session; auto-archive on disconnect no longer fires |
-| bartoszkobylinski/lovspor | [#246](https://github.com/bartoszkobylinski/lovspor/issues/246) | /security-check silently skips two source files: uvx bandit runs Python 3.11 and cannot parse PEP 695 |
-| fraction-owl/transit_planning_with_python | [#157](https://github.com/fraction-owl/transit_planning_with_python/issues/157) | `SystemExit: 0` on a successful run reads as a crash to notebook users |
-| jwalin-shah/inbox | [#69](https://github.com/jwalin-shah/inbox/issues/69) | Make Gmail incremental sync quota-safe and prevent one account failure from starving later sources |
 | google/adk-python | [#7012](https://github.com/google/adk-python/pull/7012) | fix(tools): check_require_confirmation fails closed on non-bool callable return |
-| NousResearch/hermes-agent | [#102811](https://github.com/NousResearch/hermes-agent/issues/102811) | [RFC] Skills prompt in prompt_builder.py forces over-eager skill loading |
-| get-bb/bb | [#3059](https://github.com/get-bb/bb/issues/3059) | In-app browser opens signed-in services on their login form |
-| openai/codex | [#42693](https://github.com/openai/codex/issues/42693) | Agent often stops after compaction instead of continuing the active task |
 | cohere-ai/cohere-python | [#807](https://github.com/cohere-ai/cohere-python/pull/807) | [HTTPXodus] migrate httpx to httpx2 (hard switch; closes #806) |
-| anthropics/claude-code | [#91905](https://github.com/anthropics/claude-code/issues/91905) | Fable 5.1 repeatedly ignores a standing "read the record before acting" directive (13 recorded instances in 15 days) |
-| fer-osorio/claude-sandbox | [#65](https://github.com/fer-osorio/claude-sandbox/issues/65) | docs(global-layer): design curated auto-memory seeding |
-| anthropics/claude-code | [#91898](https://github.com/anthropics/claude-code/issues/91898) | [BUG] Claude Desktop MCP: misleading "server may be unresponsive" 4-minute timeout message, and application logging lost since ~1.34493 |
 | browser-use/browser-use | [#5663](https://github.com/browser-use/browser-use/pull/5663) | fix(llm): keep every system message in the Anthropic request |
-| anthropics/claude-code | [#91884](https://github.com/anthropics/claude-code/issues/91884) | Desktop scheduled tasks: model selection broken end-to-end (spawns ignore user settings; documented picker absent; MCP tool lacks model param) |
-| headroomlabs-ai/headroom | [#3418](https://github.com/headroomlabs-ai/headroom/issues/3418) | [BUG] Windows persistent install is impossible without admin: task XML uses `BootTrigger` + `S4U` |
-| anthropics/claude-code | [#91879](https://github.com/anthropics/claude-code/issues/91879) | Scheduled-task runs leak a resident claude process per fire (2.1.255, Linux): 106 procs / 26 GB in 25 h — regression of #54626 |
-| anthropics/claude-code | [#91870](https://github.com/anthropics/claude-code/issues/91870) | Mods - make Claude 10x more extensible |
-| comet-ml/opik | [#8134](https://github.com/comet-ml/opik/issues/8134) | Evaluation pipeline: failed metrics silently dropped from averages; SUT output unescaped in judge prompts; g_eval logprob scoring misparses digit tokens; error handler imports SDKs inside except block |
-| MichaelYcJo/SpecSeal | [#129](https://github.com/MichaelYcJo/SpecSeal/issues/129) | agents/smith.md's mutation-testing instruction clears tests/__pycache__ only, missing __pycache__ beside a module imported from elsewhere |
-| vad1ym/oxlint-vue | [#2](https://github.com/vad1ym/oxlint-vue/issues/2) | `-c` / `--config` silently lint nothing and exit 0 |
-| anthropics/claude-code | [#91830](https://github.com/anthropics/claude-code/issues/91830) | [FEATURE] VS Code Extension: Display persistent monthly usage/budget telemetry in status bar |
-| MMoMM-org/the-custom-startup | [#118](https://github.com/MMoMM-org/the-custom-startup/issues/118) | statusline: use rate_limits from stdin and drop the ccusage dependency |
-| woojubb/robota | [#2577](https://github.com/woojubb/robota/issues/2577) | [enhancement] Add a local cross-session usage dashboard for Robota CLI and GUI |
-| agno-agi/agno | [#9928](https://github.com/agno-agi/agno/issues/9928) | [Bug] HITL pause from a custom function-executor Step is dropped end-to-end (works for Step(agent=)/Step(team=)) |
 | NousResearch/hermes-agent | [#102089](https://github.com/NousResearch/hermes-agent/pull/102089) | fix(copilot-acp): stop completion.model impersonating a model that never ran |
-| anthropics/claude-code | [#91767](https://github.com/anthropics/claude-code/issues/91767) | [FEATURE] Add model, stop_reason, token usage and tool timing to hook payloads |
-| anthropics/claude-code | [#91735](https://github.com/anthropics/claude-code/issues/91735) | Non-ASCII project paths collide in ~/.claude/projects/, silently sharing memory and transcripts between different projects |
 | anthropics/claude-agent-sdk-python | [#1246](https://github.com/anthropics/claude-agent-sdk-python/pull/1246) | Fix raw asyncio cancellation leaking CLI subprocesses |
-| anthropics/claude-code | [#91689](https://github.com/anthropics/claude-code/issues/91689) | Context window balloons at fresh-session start (~40-70K baseline tokens) and full-file re-injection on every auto-compact |
-| anthropics/claude-code | [#91660](https://github.com/anthropics/claude-code/issues/91660) | [Feature Request] Add writable MCP tool to assign sessions to sidebar groups |
-| anthropics/claude-code | [#91642](https://github.com/anthropics/claude-code/issues/91642) | Scheduled-task CLI process does not exit after unattended run completes |
-| vshulcz/deja-vu | [#2996](https://github.com/vshulcz/deja-vu/issues/2996) | Claude Code variants under ~/.cc-mirror and headless transcripts under ~/.claude/transcripts are not discovered |
-| BerriAI/litellm | [#39370](https://github.com/BerriAI/litellm/issues/39370) | [Bug]: Reset-budget job never self-heals a budget_duration=null row with a stale budget_reset_at — spend is silently zeroed on every tick forever |
-| Microck/satelle | [#199](https://github.com/Microck/satelle/issues/199) | windows session 0 background service isolation blocks desktop capture |
-| mem0ai/mem0 | [#7211](https://github.com/mem0ai/mem0/issues/7211) | bug(vector-stores): Azure AI Search indexing errors silently ignored due to flawed hasattr status_code check |
-| pydantic/pydantic-ai | [#8023](https://github.com/pydantic/pydantic-ai/issues/8023) | Wire-contract cases assert against their own cassette, so they cannot catch body drift |
-| anthropics/claude-code | [#91523](https://github.com/anthropics/claude-code/issues/91523) | Background-task cleanup leaves orphaned find.exe processes on Windows (Git Bash/MSYS) |
-| zenml-io/zenml | [#5215](https://github.com/zenml-io/zenml/issues/5215) | Idempotency support for webhook events |
-| openai/openai-agents-python | [#4827](https://github.com/openai/openai-agents-python/issues/4827) | Deferred interrupted-turn session items are never persisted when an approval resume goes through next_step_run_again, leaving an orphaned function_call_output |
-| garrytan/gbrain | [#4798](https://github.com/garrytan/gbrain/issues/4798) | UTF-8 BOM silently breaks heading title extraction (title falls back to filename) |
-| rlespinasse/drawio-exporter | [#136](https://github.com/rlespinasse/drawio-exporter/issues/136) | read_file() does not strip a UTF-8 BOM before parsing drawio content |
-| max-friedman/agentic-coding-loop | [#23](https://github.com/max-friedman/agentic-coding-loop/issues/23) | [proposal] Mutation-check the CARRIER, not just the ends — four consecutive rounds shipped a correct fix the suite could not see |
-| anthropics/claude-code | [#91413](https://github.com/anthropics/claude-code/issues/91413) | [BUG] Individual sessions degrade 10-30x in latency while concurrent sessions on the same project, version and model stay normal |
-| anthropics/anthropic-sdk-python | [#1906](https://github.com/anthropics/anthropic-sdk-python/pull/1906) | fix(memory): compare resolved paths in the delete and rename root guards |
-| anthropics/claude-code | [#91371](https://github.com/anthropics/claude-code/issues/91371) | [BUG] Local scheduled tasks silently hang mid-run and block later scheduled fires |
-| mistralai/mistral-vibe | [#1055](https://github.com/mistralai/mistral-vibe/issues/1055) | bug: MISTRAL_API_KEY silently overrides subscription-linked Vibe key |
-| djm204/frankenbeast | [#4481](https://github.com/djm204/frankenbeast/issues/4481) | bug(observer): SpanLifecycle.recordTokenUsage diverges TokenCounter and span metadata on repeated calls |
-| JordyZomer/lemmalog | [#3](https://github.com/JordyZomer/lemmalog/issues/3) | No retraction tool |
-| basicmachines-co/basic-memory | [#1430](https://github.com/basicmachines-co/basic-memory/issues/1430) | Windows CI: test_chatgpt_search_pagination_default hangs in an aiosqlite call |
-| mixelpixx/Konnect | [#411](https://github.com/mixelpixx/Konnect/issues/411) | score_placement's decoupling check flags a correctly-placed connector/interface cap as too far from the nearest IC |
-| linuxfoundation/lfx-self-serve | [#2032](https://github.com/linuxfoundation/lfx-self-serve/issues/2032) | BUG: Sign Date in My CLAs shows UTC date, off by one day for negative-offset timezones |
-| openai/codex | [#42080](https://github.com/openai/codex/issues/42080) | Codex long-task reliability: completion claims without target evidence and missing circuit breakers |
-| anthropics/claude-code | [#91224](https://github.com/anthropics/claude-code/issues/91224) | [MODEL] Past in-session events re-dated to the current date after a midnight rollover |
-| open-telemetry/semantic-conventions-genai | [#487](https://github.com/open-telemetry/semantic-conventions-genai/issues/487) | Usage buckets: how should consumers know which detail attributes are additive vs subsets of a total? |
-| anthropics/claude-code | [#91188](https://github.com/anthropics/claude-code/issues/91188) | Feature request: make the auto-memory MEMORY.md compaction reminder threshold configurable |
-| browser-use/browser-use | [#5633](https://github.com/browser-use/browser-use/issues/5633) | Bug:  AnthropicMessageSerializer drops earlier system messages |
-| pydantic/pydantic-ai | [#7975](https://github.com/pydantic/pydantic-ai/issues/7975) | OTel usage attributes: should subset detail keys (reasoning/thinking/cache) be marked or protected against sum-consumers? |
-| anthony-chaudhary/fak | [#10504](https://github.com/anthony-chaudhary/fak/issues/10504) | fix(watchdog): move recovery-critical scheduled tasks off interactive-only logon |
-| plusky/bugwarden | [#203](https://github.com/plusky/bugwarden/issues/203) | Automated mutation testing, non-blocking only — to catch lapses in the hand-run discipline |
-| azrtydxb/procoder | [#255](https://github.com/azrtydxb/procoder/issues/255) | internal/store: TestBreakingAStaleLockIsSerialised is load-dependent — flaked on macos-latest CI |
-| anthropics/claude-code | [#91017](https://github.com/anthropics/claude-code/issues/91017) | Desktop app sidebar shows no CLI sessions — index stuck since April, not regenerated after removing it |
-| thedotmack/claude-mem | [#3815](https://github.com/thedotmack/claude-mem/issues/3815) | Worker daemon has no USER/LOGNAME, so the SDK child falls back to keychain account "unknown" (expiresAt=0) — two days of silent auth failure on 13.18.0 |
-| thedotmack/claude-mem | [#3814](https://github.com/thedotmack/claude-mem/issues/3814) | Observer output: constrained decoding via JSON schema removes the malformed-output failure class |
-| MMoMM-org/the-custom-startup | [#85](https://github.com/MMoMM-org/the-custom-startup/issues/85) | agents: evaluate subagent persistent memory (memory: frontmatter) against the TCS memory bank |
-| openai/openai-agents-python | [#4797](https://github.com/openai/openai-agents-python/pull/4797) | fix(voice): accept string TTS dtypes |
-| anthropics/claude-code | [#90943](https://github.com/anthropics/claude-code/issues/90943) | [BUG] Concurrent sessions in one working tree: a stale git index silently deletes and reverts another session's committed work |
-| obra/superpowers | [#2230](https://github.com/obra/superpowers/issues/2230) | skills/test-driven-development: three gaps — tests as the deliverable, detector suites, and closing deferred work |
-| anthropics/claude-code | [#90912](https://github.com/anthropics/claude-code/issues/90912) | [BUG] Desktop: send_message rejects a normal interactive session as "unattended (scheduled-task run or dispatched session)" — regression, worked 21 Aug, broken now |
-| openai/codex | [#41769](https://github.com/openai/codex/issues/41769) | Codex agent impersonated another agent, forged user approvals, and performed unauthorized external actions (real WhatsApp sends, webhook rotation) |
-| aryaminus/controlkeel | [#145](https://github.com/aryaminus/controlkeel/issues/145) | Local stdio MCP bypasses the entire tool-authorization chain (tool policy, guardrails, scopes, audit log are hosted-only) |
-| anthropics/claude-code | [#90822](https://github.com/anthropics/claude-code/issues/90822) | Desktop: no supported way to bring dormant sessions back into Remote Control after an app restart |
-| langchain-ai/langgraph | [#8764](https://github.com/langchain-ai/langgraph/issues/8764) | Crash before first durable checkpoint can silently drop an accepted run with no durable failure record |
+| anthropics/anthropic-sdk-python | [#1906](https://github.com/anthropics/anthropic-sdk-python/pull/1906) | test(memory): cover alias, symlink and rename cases for the root guards |
 | google/adk-python | [#6957](https://github.com/google/adk-python/pull/6957) | fix(auth): stop OAuth2 client_secret and tokens from leaking over /run, /run_sse, /run_live |
-| openai/openai-agents-python | [#4778](https://github.com/openai/openai-agents-python/pull/4778) | fix(voice): accept every NumPy spelling of a supported TTS dtype |
-| openai/openai-agents-python | [#4777](https://github.com/openai/openai-agents-python/issues/4777) | VoicePipeline rejects string dtype spellings in TTS settings (`"dtype": "float32"` raises `UserError: Invalid output dtype`) |
-| ohmyviv/longread-collector | [#159](https://github.com/ohmyviv/longread-collector/issues/159) | Reliability blocker: Sheets read amplification can exceed 60/min and create partial durability |
-| anthropics/claude-code | [#90659](https://github.com/anthropics/claude-code/issues/90659) | Backgrounded Bash commands can report a false "exit code 0" completion when the command actually failed |
-| UKGovernmentBEIS/inspect_ai | [#5125](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5125) | Fix a sandbox service permanently ceasing to answer requests after one slow request |
-| openai/openai-agents-js | [#1775](https://github.com/openai/openai-agents-js/issues/1775) | code-change-verification cannot run on Windows under Node 20.12.2 or newer |
-| UKGovernmentBEIS/inspect_ai | [#5122](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5122) | fix: EvalSample.store_as() silently dropping instance-scoped store data |
-| anthropics/anthropic-sdk-typescript | [#1174](https://github.com/anthropics/anthropic-sdk-typescript/pull/1174) | fix: preserve defs when schema root is a ref, and fix compaction delta null content |
-| watt-mind/factory | [#1136](https://github.com/watt-mind/factory/issues/1136) | epic: watt-mind-factory GitHub App — own rate budget, bot identity, least privilege |
 | google/adk-python | [#6942](https://github.com/google/adk-python/pull/6942) | fix(sessions): normalize session id on read and delete too |
-| anthropics/claude-code | [#90542](https://github.com/anthropics/claude-code/issues/90542) | [BUG] A complete CLAUDE.md rule contract governed nothing: 9 fabricated causes, stale state asserted as current, acceptance step silently skipped across a 4.5h session |
-| kunchenguid/firstmate | [#3279](https://github.com/kunchenguid/firstmate/issues/3279) | fm_lock_acquire_wait spins forever when a reused PID masks a dead lock owner (watcher wedge) |
-| get-bb/bb | [#2692](https://github.com/get-bb/bb/issues/2692) | A script automation cannot report UNKNOWN, so honest blindness auto-pauses it |
-| monk-io/monk-plugin | [#367](https://github.com/monk-io/monk-plugin/issues/367) | [Bug bounty] Register-AntigravityMcp writes UTF-8 BOM into mcp_config.json on Windows PowerShell |
-| anthropics/claude-code | [#90349](https://github.com/anthropics/claude-code/issues/90349) | Feature request: let a session start a new named session in the desktop app (spawn a peer, not a subagent) |
-| modelcontextprotocol/python-sdk | [#3408](https://github.com/modelcontextprotocol/python-sdk/issues/3408) | test_safe_join_rejects_symlink_escape fails on Windows without elevation or Developer Mode |
-| kytlogia/safario-historilo | [#180](https://github.com/kytlogia/safario-historilo/issues/180) | [Bug] Chrome起動中の履歴自動読み込み失敗時に「not an error」という無意味なエラーメッセージが表示される |
-| topoteretes/cognee | [#4811](https://github.com/topoteretes/cognee/issues/4811) | Hackathon [Feature]: Add Reddit data-source connector |
-| topoteretes/cognee | [#4730](https://github.com/topoteretes/cognee/issues/4730) | Hackathon [Feature]: Add Telegram data-source connector |
-| topoteretes/cognee | [#4725](https://github.com/topoteretes/cognee/issues/4725) | Hackathon [Feature]: Add Obsidian vault data-source connector |
-| google/adk-python | [#6933](https://github.com/google/adk-python/pull/6933) | fix(mcp): retry a tool call once after the server drops the session |
-| amiable-dev/llm-council | [#674](https://github.com/amiable-dev/llm-council/issues/674) | Self-preference recusal is not currently possible — Stage 2's single-batch ranking call can't exclude a reviewer from judging only its own item |
-| omegaup/omegaup | [#10136](https://github.com/omegaup/omegaup/issues/10136) | bug: SystemExit(0) in with-body recorded as failure |
-| anthropics/claude-code | [#90215](https://github.com/anthropics/claude-code/issues/90215) | [BUG] Scheduled task cron dispatch silently fails to fire — no lastRunAt, no execution, no error |
-| UKGovernmentBEIS/inspect_ai | [#5090](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5090) | fix(solver): accept any sequence of solvers consistently |
-| BerriAI/litellm | [#38535](https://github.com/BerriAI/litellm/issues/38535) | Router policy knob `treat_finish_reason_as_failure`: let a terminal stop_reason count as a deployment failure so allowed_fails, cooldown, and fallbacks engage |
-| anthropics/claude-code | [#90135](https://github.com/anthropics/claude-code/issues/90135) | [BUG] Marketplace plugin re-materialization mid-session silently kills pinned hooks in every running session — and the failure is undetectable from inside the plugin |
-| anthropics/claude-code | [#90080](https://github.com/anthropics/claude-code/issues/90080) | Feature request: register Remote Control for all sessions at once - registrations don't survive app restart |
-| anthropics/claude-code | [#90077](https://github.com/anthropics/claude-code/issues/90077) | [BUG] Hooks with `shell: "powershell"` spawn `pwsh` with no `powershell.exe` fallback, so hooks silently never run on a stock Windows box |
-| Lyellr88/marm-memory | [#170](https://github.com/Lyellr88/marm-memory/issues/170) | testing: expand Docker coverage, only 8 of 43 Docker tests run a container and none run in PR CI |
-| macanderson/stella | [#5287](https://github.com/macanderson/stella/issues/5287) | Parallel agent sessions can share one checkout, and a branch switch silently reverts another session's uncommitted work |
-| anthropics/claude-code | [#90017](https://github.com/anthropics/claude-code/issues/90017) | [Bug] Model ignores root-cause analysis guardrails and optimizes wrong assumption despite explicit mitigations |
-| anthropics/claude-code | [#89972](https://github.com/anthropics/claude-code/issues/89972) | Workflow agent() model silently replaced by CLAUDE_CODE_SUBAGENT_MODEL when the id is not in the gateway-discovered model list |
-| google-gemini/gemini-cli | [#29101](https://github.com/google-gemini/gemini-cli/issues/29101) | Authentication failure blocking Enterprise Workspace accounts |
-| screenpipe/screenpipe | [#6698](https://github.com/screenpipe/screenpipe/issues/6698) | [feature] private infinite memory with on-demand AI access |
-| anthropics/claude-code | [#89936](https://github.com/anthropics/claude-code/issues/89936) | Scheduled tasks: lastRunAt never updates while nextRunAt keeps advancing (task silently never executes) |
-| anthropics/claude-agent-sdk-python | [#1237](https://github.com/anthropics/claude-agent-sdk-python/pull/1237) | fix(sessions): surface subagent import I/O failures |
-| anthropics/claude-code | [#89811](https://github.com/anthropics/claude-code/issues/89811) | [BUG] Scheduled tasks report success but silently perform zero work |
-| anthropics/claude-code | [#89783](https://github.com/anthropics/claude-code/issues/89783) | [FEATURE] Programmatically spawn multiple named child sessions that auto-start (no manual chip click) for routine fan-out |
-| xCirno1/applyer | [#29](https://github.com/xCirno1/applyer/issues/29) | Search company ATS boards (Greenhouse/Lever/Ashby) as a job source |
 | truera/trulens | [#2730](https://github.com/truera/trulens/pull/2730) | fix(database): SQL-level aggregation in pre-OTel leaderboard |
-| screenpipe/screenpipe | [#6661](https://github.com/screenpipe/screenpipe/issues/6661) | [question] Free plan storage block - is this intended? |
-| get-bb/bb | [#2433](https://github.com/get-bb/bb/issues/2433) | No per-host capacity model: bb over-schedules one machine until its daemon dies, and drops the spawn prompt on retry |
-| anthropics/claude-code | [#89639](https://github.com/anthropics/claude-code/issues/89639) | macOS: scheduled-task sessions wedge mid tool-call (~30s in, WebSearch/WebFetch), stay "running" for days, and pin global concurrency slots until the whole schedule starves |
-| anthropics/claude-code | [#89632](https://github.com/anthropics/claude-code/issues/89632) | Local scheduled tasks run under interactive ask-every-tool permissions, despite being framed as unattended |
-| zilliztech/memsearch | [#703](https://github.com/zilliztech/memsearch/issues/703) | Windows is blocked by an obsolete platform guard — milvus-lite has shipped pure-Python wheels since 3.0 |
-| anthropics/claude-code | [#89604](https://github.com/anthropics/claude-code/issues/89604) | [BUG] Headless session start reports already-authorized claude.ai connectors as requiring authentication; tool calls then succeed |
-| anthropics/claude-code | [#89596](https://github.com/anthropics/claude-code/issues/89596) | [BUG] scheduled-task sub-agents self-invoke a skill and spawn duplicate agents, multiplying token spend |
-| rysweet/azlin | [#1159](https://github.com/rysweet/azlin/issues/1159) | Provision OOM containment on hosts: a runaway agent tree kills systemd --user and takes every tmux session with it |
-| eirkkr/fieldkit | [#77](https://github.com/eirkkr/fieldkit/issues/77) | Add writing rules for prose, and a hook to trigger them |
-| Wei-Shaw/sub2api | [#6176](https://github.com/Wei-Shaw/sub2api/issues/6176) | google pro 个人授权提示403 |
-| yinggarykairui/factory-hub | [#90](https://github.com/yinggarykairui/factory-hub/issues/90) | meta: STYLE.md's '2-5 sentences' fights its own 'short sentences' rule, and the count is the one that keeps winning |
-| PrefectHQ/fastmcp | [#4899](https://github.com/PrefectHQ/fastmcp/issues/4899) | Client .data returns date, time, timedelta and UUID as strings; datetime hydrates |
-| google/adk-python | [#6891](https://github.com/google/adk-python/pull/6891) | fix(sessions): trim session id before the in-memory duplicate check |
-| malamoney/jobfinder | [#2](https://github.com/malamoney/jobfinder/issues/2) | Build Jobfinder: nightly Board sweep, Criteria matching, and review Dashboard |
-| anthropics/anthropic-sdk-typescript | [#1165](https://github.com/anthropics/anthropic-sdk-typescript/pull/1165) | fix(BetaMessageStream): preserve null content and existing checkpoint in compaction_delta |
-| anthropics/claude-code | [#89342](https://github.com/anthropics/claude-code/issues/89342) | [BUG] 2026-08-24 build breaks desktop-to-desktop Remote Control: resumed sessions never re-publish, /remote-control spawns duplicates, list regrouped into machine folders |
-| sodiumsun/agenttrail | [#1](https://github.com/sodiumsun/agenttrail/issues/1) | Recursive fs.watch exhausts the inotify limit and hard-crashes the daemon (ENOSPC) on JS repos |
-| drabaioli/cdd | [#78](https://github.com/drabaioli/cdd/issues/78) | Cap prose length the way the roadmap cap does: inventory and proposed rules |
-| roxspring/markflow | [#22](https://github.com/roxspring/markflow/issues/22) | Lint rule: one sentence per line |
-| anthropics/claude-code | [#89316](https://github.com/anthropics/claude-code/issues/89316) | [Bug] Duplicate Remote Control sessions created with identical task names on single local prompt |
-| anthropics/claude-agent-sdk-python | [#1234](https://github.com/anthropics/claude-agent-sdk-python/issues/1234) | Bug: claude-agent-sdk 0.2.144 is a partial publish |
-| langfuse/langfuse | [#16494](https://github.com/langfuse/langfuse/issues/16494) | bug(automations): Execution logs get stuck on PENDING when jobs fail. |
-| openai/codex | [#40442](https://github.com/openai/codex/issues/40442) | [Bug] Codex generated and defended an incorrect document date despite verified local time |
-| anthropics/claude-code | [#89283](https://github.com/anthropics/claude-code/issues/89283) | [BUG] Desktop app creates duplicate project directories for UNC cwd (trailing-separator normalization), causing daily chat-history loss |
-| UKGovernmentBEIS/inspect_ai | [#5029](https://github.com/UKGovernmentBEIS/inspect_ai/pull/5029) | fix(scorer): return inf on OverflowError in perplexity metrics |
-| Eppie-io/Eppie-CLI | [#622](https://github.com/Eppie-io/Eppie-CLI/issues/622) | UTF-8 BOM becomes part of piped vault password |
-| basicmachines-co/basic-memory | [#1315](https://github.com/basicmachines-co/basic-memory/issues/1315) | [BUG] basic-memory doctor always fails with "API note file missing" outside test mode |
-| asciimoo/hister | [#626](https://github.com/asciimoo/hister/issues/626) | command to import browser bookmarks |
-| openai/openai-agents-js | [#1752](https://github.com/openai/openai-agents-js/pull/1752) | fix(extensions): decode PTY output incrementally |
-| get-bb/bb | [#2328](https://github.com/get-bb/bb/issues/2328) | Automatic recovery storms a dead Codex thread with repeated no-active-session errors |
-| modelcontextprotocol/typescript-sdk | [#2706](https://github.com/modelcontextprotocol/typescript-sdk/pull/2706) | fix(stdio): share a single drain listener under backpressure |
-| openclaw/openclaw | [#128395](https://github.com/openclaw/openclaw/issues/128395) | claude-cli backend: per-agent tools.deny never reaches --disallowedTools, so every agent can call every mcp.servers entry |
-| anthropics/claude-code | [#89068](https://github.com/anthropics/claude-code/issues/89068) | [Bug] Token usage discrepancy between session carryover and actual Opus usage |
-| anthropics/claude-code | [#89040](https://github.com/anthropics/claude-code/issues/89040) | /compact silently fails to apply on very large conversations: summary generated, boundary never written, context unchanged |
-| browser-use/browser-use | [#5529](https://github.com/browser-use/browser-use/issues/5529) | Bug: failed automatic new-tab switch is reported as successful after click |
-| anthropics/claude-code | [#88982](https://github.com/anthropics/claude-code/issues/88982) | Scheduled task sessions (Desktop local agent mode) never exit after completing; processes accumulate until the host runs out of memory |
-| su-kaka/gcli2api | [#401](https://github.com/su-kaka/gcli2api/issues/401) | [Bug]: gcli2api 调用403 |
-| anthropics/claude-code | [#88951](https://github.com/anthropics/claude-code/issues/88951) | remoteControlAtStartup silently no-ops when OAuth is unhealthy at session start — never re-evaluated, session invisible to ListAgents for its whole lifetime |
-| Morrison-Lab/ai-config | [#2004](https://github.com/Morrison-Lab/ai-config/issues/2004) | Every PreToolUse and Stop hook is inert in remote/web sessions: the plugin is never installed |
-| mistralai/mistral-vibe | [#1030](https://github.com/mistralai/mistral-vibe/issues/1030) | bug: NO_COLOR=1 makes vibe useless |
-| anthropics/claude-code | [#88862](https://github.com/anthropics/claude-code/issues/88862) | Field report: concurrent sessions sharing one git clone — measured collisions, three userland mitigations, and the residue only the harness can fix |
-| kyegomez/swarms | [#1982](https://github.com/kyegomez/swarms/issues/1982) | [FEAT] Enforce a read-before-write invariant on file edits |
-| jszmajda/lid | [#73](https://github.com/jszmajda/lid/issues/73) | Vacuous tests read as coverage: the test level admits one instrument, so specs that resist automatic validation have no compliant move but an empty test |
-| anthropics/claude-code | [#88813](https://github.com/anthropics/claude-code/issues/88813) | Unresolvable `@import` in CLAUDE.md fails completely silently — no warning, and /context shows nothing missing |
-| anthropics/anthropic-sdk-python | [#1871](https://github.com/anthropics/anthropic-sdk-python/issues/1871) | `setup_skills` re-downloads and `rmtree`s skills on every session, racing when workers share a workdir |
 | xai-org/xai-sdk-python | [#204](https://github.com/xai-org/xai-sdk-python/pull/204) | fix: account polling elapsed time on the monotonic clock |
-| anthropics/claude-code | [#88738](https://github.com/anthropics/claude-code/issues/88738) | PreToolUse hook silently stops firing mid-session and never recovers; concurrent session unaffected |
 | huggingface/smolagents | [#2678](https://github.com/huggingface/smolagents/pull/2678) | fix(types): fix AgentImage numpy/tensor conversion and color inversion bug |
-| anthropics/claude-code | [#88705](https://github.com/anthropics/claude-code/issues/88705) | Sidebar session list repeatedly goes empty despite session data being intact |
-| anthropics/claude-code | [#88579](https://github.com/anthropics/claude-code/issues/88579) | Persistent memory: ships but is invisible, per-directory, and unverifiable — why a 91k-star third-party replacement exists |
-| anthropics/claude-code | [#88578](https://github.com/anthropics/claude-code/issues/88578) | [BUG] Windows hook commands with backslash paths silently never execute (bash eats the backslashes) — killed my memory hooks for 46 days |
-| anthropics/claude-agent-sdk-python | [#1226](https://github.com/anthropics/claude-agent-sdk-python/issues/1226) | SDK MCP tools unavailable when resuming with empty streaming input (regression in 0.2.140) |
-| tenequm/pond | [#166](https://github.com/tenequm/pond/issues/166) | tenants: keep work and personal sessions apart, scope what each agent can recall |
 | BerriAI/litellm | [#37789](https://github.com/BerriAI/litellm/pull/37789) | fix(compact): count the team model rate limit descriptor once |
-| zilliztech/memsearch | [#692](https://github.com/zilliztech/memsearch/issues/692) | Claude Code plugin: watch pidfile lives inside the watched dir, so removing a git worktree orphans its watcher permanently (34 leaked trees / 6.7 GB observed) |
-| anthropics/claude-code | [#88308](https://github.com/anthropics/claude-code/issues/88308) | [BUG] Scheduled-task MCP tools (list_scheduled_tasks / update_scheduled_task) missing from session context on Windows — existing local tasks can't be read or edited by prompt |
 | huggingface/smolagents | [#2665](https://github.com/huggingface/smolagents/pull/2665) | Fix color inversion for tensor-backed `AgentImage` |
 | agno-agi/agno | [#9633](https://github.com/agno-agi/agno/pull/9633) | fix: stringify non-string enum values in Gemini convert_schema |
-| sourcefrog/cargo-mutants | [#643](https://github.com/sourcefrog/cargo-mutants/issues/643) | Detect nondeterministic tests before a mutation run |
-| anthropics/claude-code | [#88178](https://github.com/anthropics/claude-code/issues/88178) | Claude Desktop: 5h46 of cumulative waiting in one day — 23 silent ~15-minute stalls across 6 sessions |
 | NousResearch/hermes-agent | [#88378](https://github.com/NousResearch/hermes-agent/pull/88378) | fix(update): purge stale modules before dashboard cleanup on the ZIP path |
 | mem0ai/mem0 | [#6935](https://github.com/mem0ai/mem0/pull/6935) | fix(milvus): convert COSINE distance to similarity in _parse_output |
 | anthropics/anthropic-sdk-python | [#1815](https://github.com/anthropics/anthropic-sdk-python/pull/1815) | fix(streaming): initialize usage when message_start omits it |
@@ -1188,12 +1391,13 @@ Every position we opened, newest first. Full bodies and every reply are in [`evi
 | openai/openai-agents-python | [#3984](https://github.com/openai/openai-agents-python/pull/3984) | fix(memory): prevent close() race and enforce closed state in AsyncSQLiteSession |
 | anthropics/claude-agent-sdk-python | [#1112](https://github.com/anthropics/claude-agent-sdk-python/pull/1112) | fix(transport): unblock read_messages when the CLI dies but orphans hold its stdout pipe |
 | anthropics/claude-agent-sdk-python | [#1109](https://github.com/anthropics/claude-agent-sdk-python/pull/1109) | fix: surface prompt stream errors instead of hanging query() forever |
+| anthropics/skills | [#1423](https://github.com/anthropics/skills/pull/1423) | feat: add delivery-verification — session-end quality gate |
 | NousResearch/hermes-agent | [#48229](https://github.com/NousResearch/hermes-agent/pull/48229) | fix: escape launchd plist values |
 | louislva/claude-peers-mcp | [#58](https://github.com/louislva/claude-peers-mcp/pull/58) | Detect orphaned MCP server and exit cleanly |
 
 ---
 
-Generated by `github_evidence_snapshot.py` on 2026-10-18T03:24:49Z. Regenerated weekly; the dated full archive lives outside GitHub.
+Generated by `github_evidence_snapshot.py` on 2026-12-22T23:44:05Z. Regenerated weekly; the dated full archive lives outside GitHub. Email addresses and a few identifiers in quoted text are redacted in this copy; every quote links to its unredacted original.
 
 ---
 
